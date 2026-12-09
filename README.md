@@ -1,6 +1,6 @@
 # Leonida mini
 
-Open-world 2.5D Vice City action-driving sandbox.
+Realistic open world Vice action sandbox
 
 ## Quick Start
 Open `index.html` in any modern desktop or mobile browser. No build step, server, or internet connection required.
