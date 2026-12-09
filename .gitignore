@@ -1,0 +1,14 @@
+node_modules/
+client/dist/
+api-node/leaderboard.json
+engine-rust/target/
+server-go/server-go
+tools-c/mapgen
+tools-c/mapgen.exe
+tools-cpp/pathfinder
+tools-cpp/pathfinder.exe
+tools-csharp/bin/
+tools-csharp/obj/
+.vercel/
+.env
+.env.local
