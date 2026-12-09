@@ -1,6 +1,9 @@
 package-lock.json linguist-generated=true
+dist/** linguist-generated=true
 client/dist/** linguist-generated=true
-**/node_modules/** linguist-vendored=true
+node_modules/** linguist-vendored=true
+client/node_modules/** linguist-vendored=true
+api-node/node_modules/** linguist-vendored=true
 *.ts linguist-detectable=true
 *.tsx linguist-detectable=true
 *.rs linguist-detectable=true
@@ -9,3 +12,5 @@ client/dist/** linguist-generated=true
 *.cpp linguist-detectable=true
 *.cs linguist-detectable=true
 *.sh linguist-detectable=true
+*.js linguist-detectable=true
+*.html linguist-detectable=true
