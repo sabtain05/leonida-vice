@@ -1,16 +1,5 @@
-export type PresetKey = 'low' | 'balanced' | 'ultra';
-
-export interface PresetConfig {
-  label: string;
-  dprCap: number;
-  maxTraffic: number;
-  maxPeds: number;
-  maxParticles: number;
-}
-
 export interface HudSnapshot {
   fps: number;
-  preset: PresetKey;
   cash: number;
   hp: number;
   armor: number;
