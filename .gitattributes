@@ -1,0 +1,11 @@
+package-lock.json linguist-generated=true
+client/dist/** linguist-generated=true
+**/node_modules/** linguist-vendored=true
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+*.rs linguist-detectable=true
+*.go linguist-detectable=true
+*.c linguist-detectable=true
+*.cpp linguist-detectable=true
+*.cs linguist-detectable=true
+*.sh linguist-detectable=true
