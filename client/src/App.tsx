@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { LeonidaEngine, PRESETS } from './engine/game';
 import { HudSnapshot, PresetKey } from './engine/types';
+import { LeonidaLogo } from './components/LeonidaLogo';
 
 export default function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
