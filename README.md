@@ -1,6 +1,6 @@
 # Leonida Vice
 
-Lightweight 2.5D open world action sandbox.
+Polyglot 2.5D open world action sandbox
 
 ## Architecture
 - `client/` — React + TypeScript 2.5D Canvas engine & Web Audio synthesizer
