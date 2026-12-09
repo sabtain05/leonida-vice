@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { LeonidaEngine, PRESETS } from './engine/game';
-import { HudSnapshot, PresetKey } from './engine/types';
 import { LeonidaLogo } from './components/LeonidaLogo';
+import { LeonidaEngine } from './engine/game';
+import { HudSnapshot } from './engine/types';
 
 export default function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -26,7 +26,7 @@ export default function App() {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               <div style={{ background: 'rgba(12,11,20,0.86)', border: '1px solid rgba(0,240,255,0.4)', borderRadius: 999, padding: '5px 12px', fontSize: 12, fontWeight: 700, color: '#00f0ff', width: 'fit-content' }}>
-                {hud.fps} FPS • {PRESETS[hud.preset].label}
+                {hud.fps} FPS
               </div>
               <div style={{ background: 'rgba(12,11,20,0.86)', borderLeft: '3px solid #ffb800', borderRadius: 10, padding: '8px 12px', maxWidth: 280 }}>
                 <div style={{ fontSize: 10, color: '#ffb800', fontWeight: 800 }}>{hud.missionTag}</div>
@@ -78,19 +78,10 @@ export default function App() {
 
       {hud?.paused && (
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(8,8,16,0.88)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 18 }}>
-          <div style={{ width: '100%', maxWidth: 520, background: 'rgba(14,13,22,0.96)', border: '1px solid rgba(255,255,255,0.2)', borderRadius: 20, padding: 26, textAlign: 'center' }}>
+          <div style={{ width: '100%', maxWidth: 420, background: 'rgba(14,13,22,0.96)', border: '1px solid rgba(255,255,255,0.18)', borderRadius: 20, padding: '30px 26px', textAlign: 'center' }}>
             <LeonidaLogo />
-            <div style={{ fontSize: 11, color: '#00f0ff', fontWeight: 800, letterSpacing: '0.2em' }}>POLYGLOT CROSS-PLATFORM EDITION</div>
-            <p style={{ fontSize: 13, color: '#b3a7c9', margin: '10px 0 16px' }}>React + TypeScript Client • Rust Physics • Go Telemetry • Node/Express API • C/C++/C# Tooling</p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8, marginBottom: 16 }}>
-              {(['low', 'balanced', 'ultra'] as PresetKey[]).map(k => (
-                <button key={k} type="button" onClick={() => engineRef.current?.setPreset(k)} style={{ ...btnStyle, padding: 10, borderColor: hud.preset === k ? '#ff2e93' : 'rgba(255,255,255,0.2)' }}>
-                  {PRESETS[k].label}
-                </button>
-              ))}
-            </div>
-            <button type="button" onClick={() => engineRef.current?.setPaused(false)} style={{ width: '100%', padding: 14, border: 'none', borderRadius: 12, background: 'linear-gradient(90deg,#ff2e93,#ff7a3d)', color: '#fff', fontWeight: 900, fontSize: 15, cursor: 'pointer' }}>
-              ENTER LEONIDA
+            <button type="button" onClick={() => engineRef.current?.setPaused(false)} style={{ width: '100%', marginTop: 10, padding: 14, border: 'none', borderRadius: 12, background: 'linear-gradient(90deg,#ff2e93,#ff7a3d)', color: '#fff', fontWeight: 900, fontSize: 15, letterSpacing: '0.08em', cursor: 'pointer' }}>
+              ENTER LEONIDA CITY
             </button>
           </div>
         </div>
