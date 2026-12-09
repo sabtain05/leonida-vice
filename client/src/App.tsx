@@ -5,6 +5,7 @@ import { HudSnapshot } from './engine/types';
 
 export default function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const miniRef = useRef<HTMLCanvasElement | null>(null);
   const engineRef = useRef<LeonidaEngine | null>(null);
   const [muted, setMuted] = useState(false);
   const [hud, setHud] = useState<HudSnapshot | null>(null);
@@ -12,10 +13,17 @@ export default function App() {
   useEffect(() => {
     if (!canvasRef.current) return;
     const eng = new LeonidaEngine(canvasRef.current, setHud);
+    eng.attachMinimap(miniRef.current);
     engineRef.current = eng;
     eng.start();
     return () => eng.destroy();
   }, []);
+
+  useEffect(() => {
+    if (engineRef.current && miniRef.current) {
+      engineRef.current.attachMinimap(miniRef.current);
+    }
+  }, [hud?.paused]);
 
   return (
     <div style={{ position: 'relative', width: '100vw', height: '100vh', overflow: 'hidden', fontFamily: 'system-ui, sans-serif' }}>
@@ -41,7 +49,7 @@ export default function App() {
                 <button type="button" onClick={() => setMuted(Boolean(engineRef.current?.toggleMute()))} style={btnStyle}>Audio: {muted ? 'Off' : 'On'}</button>
                 <button type="button" onClick={() => engineRef.current?.setPaused(!hud.paused)} style={btnStyle}>Pause</button>
               </div>
-              <div style={{ background: 'rgba(12,11,20,0.86)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 12, padding: '10px 14px', minWidth: 210 }}>
+              <div style={{ background: 'rgba(12,11,20,0.86)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 12, padding: '10px 14px', minWidth: 215 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 900 }}>
                   <span style={{ color: '#4ade80', fontSize: 19 }}>${hud.cash.toLocaleString()}</span>
                   <span style={{ color: '#00f0ff', fontSize: 12 }}>{hud.clock}</span>
@@ -49,7 +57,13 @@ export default function App() {
                 <div style={{ textAlign: 'right', color: '#ffb800', margin: '4px 0' }}>
                   {'★'.repeat(hud.wanted)}{'☆'.repeat(5 - hud.wanted)}
                 </div>
-                <div style={{ fontSize: 12, display: 'flex', justifyContent: 'space-between', marginTop: 6 }}>
+                <div style={{ height: 7, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden', marginBottom: 4 }}>
+                  <div style={{ height: '100%', width: `${hud.hp}%`, background: 'linear-gradient(90deg,#dc2626,#ef4444)' }} />
+                </div>
+                <div style={{ height: 7, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden' }}>
+                  <div style={{ height: '100%', width: `${hud.armor}%`, background: 'linear-gradient(90deg,#0284c7,#38bdf8)' }} />
+                </div>
+                <div style={{ fontSize: 12, display: 'flex', justifyContent: 'space-between', marginTop: 7 }}>
                   <span>{hud.weaponName}</span>
                   <span style={{ color: '#ffb800' }}>{hud.weaponAmmo}</span>
                 </div>
@@ -58,9 +72,13 @@ export default function App() {
           </div>
 
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
-            <div style={{ background: 'rgba(12,11,20,0.86)', border: '1px solid rgba(255,255,255,0.2)', borderRadius: 10, padding: '8px 14px', fontSize: 12, fontWeight: 800 }}>
-              {hud.district}
+            <div style={{ position: 'relative', width: 152, height: 152, borderRadius: 14, border: '2px solid rgba(255,255,255,0.35)', overflow: 'hidden', background: '#090c16' }}>
+              <canvas ref={miniRef} width={152} height={152} style={{ width: '100%', height: '100%', display: 'block' }} />
+              <div style={{ position: 'absolute', bottom: 5, left: 5, right: 5, textAlign: 'center', background: 'rgba(10,10,16,0.85)', borderRadius: 6, padding: '2px 6px', fontSize: 10, fontWeight: 800 }}>
+                {hud.district}
+              </div>
             </div>
+
             <div style={{ background: 'rgba(12,11,20,0.86)', border: '1px solid rgba(255,255,255,0.2)', borderRadius: 12, padding: '8px 14px', textAlign: 'right' }}>
               <div style={{ fontSize: 22, fontWeight: 900 }}>{hud.gear} • {hud.speedKmh} KM/H</div>
               <div style={{ fontSize: 11, color: '#f472b6', fontWeight: 700 }}>{hud.vehicleName}</div>
@@ -81,7 +99,7 @@ export default function App() {
           <div style={{ width: '100%', maxWidth: 420, background: 'rgba(14,13,22,0.96)', border: '1px solid rgba(255,255,255,0.18)', borderRadius: 20, padding: '30px 26px', textAlign: 'center' }}>
             <LeonidaLogo />
             <button type="button" onClick={() => engineRef.current?.setPaused(false)} style={{ width: '100%', marginTop: 10, padding: 14, border: 'none', borderRadius: 12, background: 'linear-gradient(90deg,#ff2e93,#ff7a3d)', color: '#fff', fontWeight: 900, fontSize: 15, letterSpacing: '0.08em', cursor: 'pointer' }}>
-              ENTER LEONIDA CITY
+              {hud.gameOver ? 'RESPAWN AT VICE BEACH' : 'ENTER LEONIDA'}
             </button>
           </div>
         </div>
