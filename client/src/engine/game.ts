@@ -344,18 +344,41 @@ export class LeonidaEngine {
   }
 
   private syncScore(): void {
-    fetch('http://localhost:4000/api/score', {
+    const payload = { player: 'Player', cash: this.player.cash, missions: this.missionsDone };
+    try {
+      const saved = JSON.parse(localStorage.getItem('leonida_vice_scores') || '[]');
+      saved.push({ ...payload, timestamp: new Date().toISOString() });
+      saved.sort((a: { cash: number }, b: { cash: number }) => b.cash - a.cash);
+      localStorage.setItem('leonida_vice_scores', JSON.stringify(saved.slice(0, 20)));
+    } catch {}
+
+    const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    const apiBase = import.meta.env.VITE_API_URL || (isLocal ? 'http://localhost:4000' : '');
+    if (!apiBase) return;
+
+    fetch(`${apiBase}/api/score`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ player: 'Sabtain', cash: this.player.cash, missions: this.missionsDone })
+      body: JSON.stringify(payload)
     }).catch(() => {});
   }
 
   private sendTelemetry(): void {
-    fetch('http://localhost:8080/telemetry', {
+    const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    const telemetryBase = import.meta.env.VITE_TELEMETRY_URL || (isLocal ? 'http://localhost:8080' : '');
+    if (!telemetryBase) return;
+
+    fetch(`${telemetryBase}/telemetry`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ player: 'Sabtain', x: this.player.x, y: this.player.y, district: this.getDistrict(), wanted: this.player.wanted, cash: this.player.cash })
+      body: JSON.stringify({
+        player: 'Player',
+        x: this.player.x,
+        y: this.player.y,
+        district: this.getDistrict(),
+        wanted: this.player.wanted,
+        cash: this.player.cash
+      })
     }).catch(() => {});
   }
 
