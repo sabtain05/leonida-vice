@@ -1,3 +1,5 @@
+export type EngineProfile = 'v10' | 'v8' | 'suv' | 'diesel';
+
 export class RealisticSoundEngine {
   private ctx: AudioContext | null = null;
   private master: GainNode | null = null;
@@ -18,7 +20,9 @@ export class RealisticSoundEngine {
   private sirenGain: GainNode | null = null;
   private sirenPhase = 0;
   private crackleTimer = 0;
+  private popTimer = 0;
   private lastGear = 1;
+  private prevThrottle = 0;
   public muted = false;
 
   init(): void {
@@ -75,7 +79,7 @@ export class RealisticSoundEngine {
 
     this.engFilter = this.ctx.createBiquadFilter();
     this.engFilter.type = 'lowpass';
-    this.engFilter.Q.value = 2.6;
+    this.engFilter.Q.value = 2.8;
     this.engGain = this.ctx.createGain();
     this.engGain.gain.value = 0;
 
@@ -93,7 +97,7 @@ export class RealisticSoundEngine {
     engNoise.start();
 
     const growlGain = this.ctx.createGain();
-    growlGain.gain.value = 0.25;
+    growlGain.gain.value = 0.26;
     this.engMain.connect(this.engFilter);
     this.engSub.connect(this.engFilter);
     this.engGrowl.connect(growlGain);
@@ -196,7 +200,7 @@ export class RealisticSoundEngine {
     osc.stop(now + dur + 0.01);
   }
 
-  updateCar(active: boolean, speedRatio: number, basePitch: number, throttle: number, slip: number, gear: number): void {
+  updateCar(active: boolean, speedRatio: number, profile: EngineProfile, throttle: number, slip: number, gear: number, dt: number): void {
     if (!this.ctx || !this.engGain || !this.engMain || !this.engSub || !this.engGrowl || !this.engFilter || !this.engNoiseGain || !this.screechGain || !this.screechFilter) return;
     const now = this.ctx.currentTime;
     if (!active || this.muted) {
@@ -205,24 +209,46 @@ export class RealisticSoundEngine {
       this.screechGain.gain.setTargetAtTime(0, now, 0.05);
       return;
     }
-    const ranges = [0.26, 0.52, 0.78, 1.05];
+
+    const baseMap: Record<EngineProfile, { base: number; mult: number; filter: number; subRatio: number; growlRatio: number }> = {
+      v10: { base: 72, mult: 2.35, filter: 680, subRatio: 0.5, growlRatio: 1.5 },
+      v8: { base: 44, mult: 1.85, filter: 420, subRatio: 0.5, growlRatio: 1.25 },
+      suv: { base: 52, mult: 1.95, filter: 480, subRatio: 0.5, growlRatio: 1.5 },
+      diesel: { base: 36, mult: 1.45, filter: 280, subRatio: 0.5, growlRatio: 2.0 }
+    };
+    const cfg = baseMap[profile];
+    const ranges = [0.24, 0.48, 0.74, 1.05];
     const prev = gear > 1 ? ranges[gear - 2] : 0;
     const cur = ranges[Math.min(3, gear - 1)];
     const gearNorm = Math.max(0, Math.min(1, (speedRatio - prev * 0.72) / Math.max(0.18, cur - prev * 0.72)));
 
     if (gear > this.lastGear && throttle > 0.2) {
-      this.noiseBurst(this.whiteBuf, 'bandpass', 2200, 750, 2.8, 0.08, 0.06, 0, true);
-      this.tone(90, 40, 0.07, 'sine', 0.08);
+      if (profile === 'v10' || profile === 'suv') {
+        this.noiseBurst(this.whiteBuf, 'bandpass', 3200, 1100, 4.2, 0.11, 0.07, 0, true);
+      }
+      this.tone(95, 38, 0.08, 'sine', 0.1);
     }
     this.lastGear = gear;
 
-    const rpm = basePitch * (0.85 + gearNorm * 2.0 + (throttle > 0.1 ? 0.15 : 0));
+    if (this.prevThrottle > 0.2 && throttle <= 0.05 && speedRatio > 0.35 && (profile === 'v10' || profile === 'v8')) {
+      this.popTimer = 0.08;
+    }
+    this.prevThrottle = throttle;
+    if (this.popTimer > 0) {
+      this.popTimer -= dt;
+      if (this.popTimer <= 0) {
+        this.noiseBurst(this.brownBuf, 'lowpass', 380, 90, 1.2, 0.07, 0.16, 0, true);
+        this.noiseBurst(this.brownBuf, 'lowpass', 320, 85, 1.2, 0.06, 0.12, 0.09, true);
+      }
+    }
+
+    const rpm = cfg.base * (0.85 + gearNorm * cfg.mult + (throttle > 0.1 ? 0.14 : 0));
     this.engMain.frequency.setTargetAtTime(rpm, now, 0.045);
-    this.engSub.frequency.setTargetAtTime(rpm * 0.5, now, 0.045);
-    this.engGrowl.frequency.setTargetAtTime(rpm * 1.5, now, 0.045);
-    this.engFilter.frequency.setTargetAtTime(160 + gearNorm * 520 + (throttle > 0.1 ? 180 : 0), now, 0.05);
-    this.engGain.gain.setTargetAtTime(0.05 + gearNorm * 0.045 + (throttle > 0.1 ? 0.025 : 0), now, 0.05);
-    this.engNoiseGain.gain.setTargetAtTime(0.025 + speedRatio * 0.045, now, 0.06);
+    this.engSub.frequency.setTargetAtTime(rpm * cfg.subRatio, now, 0.045);
+    this.engGrowl.frequency.setTargetAtTime(rpm * cfg.growlRatio, now, 0.045);
+    this.engFilter.frequency.setTargetAtTime(160 + gearNorm * cfg.filter + (throttle > 0.1 ? 180 : 0), now, 0.05);
+    this.engGain.gain.setTargetAtTime(0.055 + gearNorm * 0.048 + (throttle > 0.1 ? 0.025 : 0), now, 0.05);
+    this.engNoiseGain.gain.setTargetAtTime(0.025 + speedRatio * 0.05, now, 0.06);
 
     this.screechFilter.frequency.setTargetAtTime(1480 + speedRatio * 720, now, 0.05);
     this.screechGain.gain.setTargetAtTime(Math.max(0, Math.min(1, slip)) * 0.095, now, 0.04);
@@ -274,11 +300,6 @@ export class RealisticSoundEngine {
         this.noiseBurst(this.whiteBuf, 'bandpass', 2600, 3600, 4.5, 0.05, 0.12, 0.31);
       }
     }
-  }
-
-  playRicochet(): void {
-    if (Math.random() > 0.35) return;
-    this.tone(2200 + Math.random() * 1200, 700 + Math.random() * 500, 0.11, 'sine', 0.04);
   }
 
   playExplosion(): void {
