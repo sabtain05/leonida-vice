@@ -1,19 +1,24 @@
 export class RealisticSoundEngine {
   private ctx: AudioContext | null = null;
   private master: GainNode | null = null;
+  private reverbSend: GainNode | null = null;
   private whiteBuf: AudioBuffer | null = null;
   private brownBuf: AudioBuffer | null = null;
   private engMain: OscillatorNode | null = null;
   private engSub: OscillatorNode | null = null;
+  private engGrowl: OscillatorNode | null = null;
   private engFilter: BiquadFilterNode | null = null;
   private engGain: GainNode | null = null;
+  private engNoiseGain: GainNode | null = null;
   private screechGain: GainNode | null = null;
+  private screechFilter: BiquadFilterNode | null = null;
   private fireGain: GainNode | null = null;
   private oceanGain: GainNode | null = null;
   private sirenOsc: OscillatorNode | null = null;
   private sirenGain: GainNode | null = null;
   private sirenPhase = 0;
   private crackleTimer = 0;
+  private lastGear = 1;
   public muted = false;
 
   init(): void {
@@ -25,7 +30,7 @@ export class RealisticSoundEngine {
     if (!AC) return;
     this.ctx = new AC();
     this.master = this.ctx.createGain();
-    this.master.gain.value = this.muted ? 0 : 0.85;
+    this.master.gain.value = this.muted ? 0 : 0.88;
     this.master.connect(this.ctx.destination);
 
     const sr = this.ctx.sampleRate;
@@ -42,33 +47,74 @@ export class RealisticSoundEngine {
       bd[i] = Math.max(-1, Math.min(1, last * 3.4));
     }
 
+    const irLen = Math.floor(sr * 0.75);
+    const irBuf = this.ctx.createBuffer(2, irLen, sr);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = irBuf.getChannelData(ch);
+      for (let i = 0; i < irLen; i++) {
+        d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / irLen, 3.2);
+      }
+    }
+    const convolver = this.ctx.createConvolver();
+    convolver.buffer = irBuf;
+    const revLP = this.ctx.createBiquadFilter();
+    revLP.type = 'lowpass';
+    revLP.frequency.value = 1800;
+    this.reverbSend = this.ctx.createGain();
+    this.reverbSend.gain.value = 0.28;
+    this.reverbSend.connect(convolver);
+    convolver.connect(revLP);
+    revLP.connect(this.master);
+
     this.engMain = this.ctx.createOscillator();
     this.engMain.type = 'sawtooth';
     this.engSub = this.ctx.createOscillator();
     this.engSub.type = 'triangle';
+    this.engGrowl = this.ctx.createOscillator();
+    this.engGrowl.type = 'square';
+
     this.engFilter = this.ctx.createBiquadFilter();
     this.engFilter.type = 'lowpass';
-    this.engFilter.Q.value = 2.2;
+    this.engFilter.Q.value = 2.6;
     this.engGain = this.ctx.createGain();
     this.engGain.gain.value = 0;
+
+    const engNoise = this.ctx.createBufferSource();
+    engNoise.buffer = this.brownBuf;
+    engNoise.loop = true;
+    const engNoiseFlt = this.ctx.createBiquadFilter();
+    engNoiseFlt.type = 'bandpass';
+    engNoiseFlt.frequency.value = 135;
+    this.engNoiseGain = this.ctx.createGain();
+    this.engNoiseGain.gain.value = 0;
+    engNoise.connect(engNoiseFlt);
+    engNoiseFlt.connect(this.engNoiseGain);
+    this.engNoiseGain.connect(this.master);
+    engNoise.start();
+
+    const growlGain = this.ctx.createGain();
+    growlGain.gain.value = 0.25;
     this.engMain.connect(this.engFilter);
     this.engSub.connect(this.engFilter);
+    this.engGrowl.connect(growlGain);
+    growlGain.connect(this.engFilter);
     this.engFilter.connect(this.engGain);
     this.engGain.connect(this.master);
     this.engMain.start();
     this.engSub.start();
+    this.engGrowl.start();
 
     const sc = this.ctx.createBufferSource();
     sc.buffer = this.whiteBuf;
     sc.loop = true;
-    const sf = this.ctx.createBiquadFilter();
-    sf.type = 'bandpass';
-    sf.frequency.value = 1650;
-    sf.Q.value = 7.5;
+    this.screechFilter = this.ctx.createBiquadFilter();
+    this.screechFilter.type = 'bandpass';
+    this.screechFilter.frequency.value = 1680;
+    this.screechFilter.Q.value = 8.0;
     this.screechGain = this.ctx.createGain();
     this.screechGain.gain.value = 0;
-    sc.connect(sf);
-    sf.connect(this.screechGain);
+    sc.connect(this.screechFilter);
+    this.screechFilter.connect(this.screechGain);
     this.screechGain.connect(this.master);
     sc.start();
 
@@ -110,11 +156,11 @@ export class RealisticSoundEngine {
   setMuted(m: boolean): void {
     this.muted = m;
     if (this.master && this.ctx) {
-      this.master.gain.setTargetAtTime(m ? 0 : 0.85, this.ctx.currentTime, 0.04);
+      this.master.gain.setTargetAtTime(m ? 0 : 0.88, this.ctx.currentTime, 0.04);
     }
   }
 
-  private noiseBurst(buf: AudioBuffer | null, type: BiquadFilterType, freq: number, endFreq: number, q: number, dur: number, vol: number, delay = 0): void {
+  private noiseBurst(buf: AudioBuffer | null, type: BiquadFilterType, freq: number, endFreq: number, q: number, dur: number, vol: number, delay = 0, echo = false): void {
     if (!this.ctx || !buf || !this.master || this.muted) return;
     const now = this.ctx.currentTime + delay;
     const src = this.ctx.createBufferSource();
@@ -130,6 +176,7 @@ export class RealisticSoundEngine {
     src.connect(flt);
     flt.connect(g);
     g.connect(this.master);
+    if (echo && this.reverbSend) g.connect(this.reverbSend);
     src.start(now, Math.random(), dur + 0.02);
   }
 
@@ -149,78 +196,115 @@ export class RealisticSoundEngine {
     osc.stop(now + dur + 0.01);
   }
 
-  updateCar(active: boolean, speedRatio: number, basePitch: number, slip: number): void {
-    if (!this.ctx || !this.engGain || !this.engMain || !this.engSub || !this.engFilter || !this.screechGain) return;
+  updateCar(active: boolean, speedRatio: number, basePitch: number, throttle: number, slip: number, gear: number): void {
+    if (!this.ctx || !this.engGain || !this.engMain || !this.engSub || !this.engGrowl || !this.engFilter || !this.engNoiseGain || !this.screechGain || !this.screechFilter) return;
     const now = this.ctx.currentTime;
     if (!active || this.muted) {
       this.engGain.gain.setTargetAtTime(0, now, 0.07);
+      this.engNoiseGain.gain.setTargetAtTime(0, now, 0.07);
       this.screechGain.gain.setTargetAtTime(0, now, 0.05);
       return;
     }
-    const rpm = basePitch * (0.9 + (speedRatio % 0.34) * 4.5 + speedRatio * 0.8);
+    const ranges = [0.26, 0.52, 0.78, 1.05];
+    const prev = gear > 1 ? ranges[gear - 2] : 0;
+    const cur = ranges[Math.min(3, gear - 1)];
+    const gearNorm = Math.max(0, Math.min(1, (speedRatio - prev * 0.72) / Math.max(0.18, cur - prev * 0.72)));
+
+    if (gear > this.lastGear && throttle > 0.2) {
+      this.noiseBurst(this.whiteBuf, 'bandpass', 2200, 750, 2.8, 0.08, 0.06, 0, true);
+      this.tone(90, 40, 0.07, 'sine', 0.08);
+    }
+    this.lastGear = gear;
+
+    const rpm = basePitch * (0.85 + gearNorm * 2.0 + (throttle > 0.1 ? 0.15 : 0));
     this.engMain.frequency.setTargetAtTime(rpm, now, 0.045);
     this.engSub.frequency.setTargetAtTime(rpm * 0.5, now, 0.045);
-    this.engFilter.frequency.setTargetAtTime(180 + speedRatio * 560, now, 0.05);
-    this.engGain.gain.setTargetAtTime(0.055 + speedRatio * 0.05, now, 0.05);
-    this.screechGain.gain.setTargetAtTime(Math.max(0, Math.min(1, slip)) * 0.09, now, 0.04);
+    this.engGrowl.frequency.setTargetAtTime(rpm * 1.5, now, 0.045);
+    this.engFilter.frequency.setTargetAtTime(160 + gearNorm * 520 + (throttle > 0.1 ? 180 : 0), now, 0.05);
+    this.engGain.gain.setTargetAtTime(0.05 + gearNorm * 0.045 + (throttle > 0.1 ? 0.025 : 0), now, 0.05);
+    this.engNoiseGain.gain.setTargetAtTime(0.025 + speedRatio * 0.045, now, 0.06);
+
+    this.screechFilter.frequency.setTargetAtTime(1480 + speedRatio * 720, now, 0.05);
+    this.screechGain.gain.setTargetAtTime(Math.max(0, Math.min(1, slip)) * 0.095, now, 0.04);
   }
 
   updateAmbient(dt: number, fireProx: number, beachProx: number, copProx: number, t: number): void {
     if (!this.ctx || !this.fireGain || !this.oceanGain || !this.sirenOsc || !this.sirenGain) return;
     const now = this.ctx.currentTime;
-    const fv = this.muted ? 0 : Math.max(0, Math.min(1, fireProx)) * 0.22;
+    const fv = this.muted ? 0 : Math.max(0, Math.min(1, fireProx)) * 0.24;
     this.fireGain.gain.setTargetAtTime(fv, now, 0.08);
-    if (fv > 0.02) {
+    if (fv > 0.015) {
       this.crackleTimer -= dt;
       if (this.crackleTimer <= 0) {
-        this.crackleTimer = 0.05 + Math.random() * 0.14;
-        this.noiseBurst(this.whiteBuf, 'highpass', 2400, 1400, 2.4, 0.03, fv * 0.7);
+        this.crackleTimer = 0.04 + Math.random() * 0.14;
+        this.noiseBurst(this.whiteBuf, 'highpass', 2200 + Math.random() * 1800, 1200, 2.4, 0.03, fv * 0.8);
       }
     }
-    const ov = this.muted ? 0 : Math.max(0, Math.min(1, beachProx)) * 0.07 * (0.55 + 0.45 * Math.sin(t));
-    this.oceanGain.gain.setTargetAtTime(ov, now, 0.12);
+    const ov = this.muted ? 0 : Math.max(0, Math.min(1, beachProx)) * 0.075 * (0.55 + 0.45 * Math.sin(t * 0.95));
+    this.oceanGain.gain.setTargetAtTime(ov, now, 0.14);
     if (copProx > 0.02 && !this.muted) {
       this.sirenPhase += dt * 3.1;
       this.sirenOsc.frequency.setTargetAtTime(660 + (Math.sin(this.sirenPhase) * 0.5 + 0.5) * 440, now, 0.03);
-      this.sirenGain.gain.setTargetAtTime(Math.min(1, copProx) * 0.06, now, 0.06);
+      this.sirenGain.gain.setTargetAtTime(Math.min(1, copProx) * 0.065, now, 0.06);
     } else {
       this.sirenGain.gain.setTargetAtTime(0, now, 0.08);
     }
   }
 
-  playShot(weaponIdx: number): void {
+  playShot(weaponIdx: number, isEnemy = false): void {
+    const s = isEnemy ? 0.55 : 1.0;
     if (weaponIdx === 0) {
-      this.noiseBurst(this.brownBuf, 'lowpass', 300, 90, 1, 0.08, 0.2);
-      this.tone(130, 42, 0.08, 'sine', 0.16);
+      this.noiseBurst(this.brownBuf, 'lowpass', 320, 90, 1, 0.09, 0.22 * s);
+      this.tone(135, 42, 0.08, 'sine', 0.18 * s);
     } else if (weaponIdx === 1) {
-      this.noiseBurst(this.whiteBuf, 'bandpass', 2100, 520, 1.1, 0.085, 0.34);
-      this.tone(210, 48, 0.065, 'triangle', 0.22);
-      this.noiseBurst(this.whiteBuf, 'bandpass', 1100, 420, 0.8, 0.1, 0.06, 0.09);
+      this.noiseBurst(this.whiteBuf, 'bandpass', 2300, 520, 1.0, 0.09, 0.42 * s, 0, true);
+      this.noiseBurst(this.brownBuf, 'lowpass', 580, 100, 0.9, 0.12, 0.34 * s);
+      this.tone(220, 46, 0.07, 'triangle', 0.24 * s);
+      this.tone(4200, 2800, 0.025, 'sine', 0.05 * s, 0.11);
     } else if (weaponIdx === 2) {
-      this.noiseBurst(this.whiteBuf, 'bandpass', 2600, 720, 1.3, 0.055, 0.24);
-      this.tone(175, 58, 0.045, 'sawtooth', 0.14);
+      this.noiseBurst(this.whiteBuf, 'bandpass', 2700, 740, 1.2, 0.06, 0.28 * s, 0, true);
+      this.tone(185, 56, 0.045, 'sawtooth', 0.16 * s);
+      this.tone(4600, 3100, 0.02, 'sine', 0.04 * s, 0.07);
     } else {
-      this.noiseBurst(this.brownBuf, 'lowpass', 420, 75, 0.8, 0.32, 0.55);
-      this.noiseBurst(this.whiteBuf, 'bandpass', 1350, 280, 0.9, 0.24, 0.44);
-      this.tone(145, 28, 0.22, 'sine', 0.38);
-      this.noiseBurst(this.whiteBuf, 'bandpass', 3200, 1800, 4.0, 0.045, 0.09, 0.22);
-      this.noiseBurst(this.whiteBuf, 'bandpass', 2600, 3600, 4.5, 0.05, 0.11, 0.31);
+      this.noiseBurst(this.brownBuf, 'lowpass', 420, 70, 0.8, 0.34, 0.62 * s, 0, true);
+      this.noiseBurst(this.whiteBuf, 'bandpass', 1450, 260, 0.9, 0.26, 0.5 * s, 0, true);
+      this.tone(150, 26, 0.24, 'sine', 0.42 * s);
+      if (!isEnemy) {
+        this.noiseBurst(this.whiteBuf, 'bandpass', 3200, 1800, 4.0, 0.045, 0.1, 0.22);
+        this.noiseBurst(this.whiteBuf, 'bandpass', 2600, 3600, 4.5, 0.05, 0.12, 0.31);
+      }
     }
   }
 
+  playRicochet(): void {
+    if (Math.random() > 0.35) return;
+    this.tone(2200 + Math.random() * 1200, 700 + Math.random() * 500, 0.11, 'sine', 0.04);
+  }
+
   playExplosion(): void {
-    this.tone(105, 22, 0.65, 'sine', 0.48);
-    this.noiseBurst(this.brownBuf, 'lowpass', 780, 85, 0.8, 1.15, 0.65);
-    this.noiseBurst(this.whiteBuf, 'bandpass', 1600, 220, 0.9, 0.48, 0.42);
+    this.tone(105, 20, 0.72, 'sine', 0.52);
+    this.noiseBurst(this.brownBuf, 'lowpass', 820, 80, 0.8, 1.2, 0.72, 0, true);
+    this.noiseBurst(this.whiteBuf, 'bandpass', 1650, 210, 0.9, 0.52, 0.46, 0, true);
   }
 
   playCrash(intensity: number): void {
     const v = Math.max(0.15, Math.min(1, intensity));
-    this.tone(115, 34, 0.18, 'triangle', 0.24 * v);
-    this.noiseBurst(this.brownBuf, 'lowpass', 480, 110, 1.0, 0.22, 0.32 * v);
+    this.tone(115, 34, 0.18, 'triangle', 0.26 * v);
+    this.noiseBurst(this.brownBuf, 'lowpass', 480, 110, 1.0, 0.22, 0.34 * v, 0, true);
+    this.noiseBurst(this.whiteBuf, 'bandpass', 1900, 600, 2.2, 0.14, 0.24 * v);
+  }
+
+  playDoorSlam(enter: boolean): void {
+    this.noiseBurst(this.brownBuf, 'lowpass', 260, 80, 1.2, 0.09, 0.24);
+    this.tone(enter ? 95 : 120, 45, 0.07, 'sine', 0.16);
+    if (enter) this.tone(68, 118, 0.18, 'sawtooth', 0.07, 0.12);
   }
 
   playPickup(): void {
     this.tone(587, 880, 0.11, 'sine', 0.09);
+  }
+
+  playMissionPass(): void {
+    [440, 554.37, 659.25, 880].forEach((f, i) => this.tone(f, f * 1.01, 0.26, 'triangle', 0.1, i * 0.095));
   }
 }
