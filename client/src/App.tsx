@@ -78,10 +78,10 @@ export default function App() {
 
       {hud?.paused && (
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(8,8,16,0.88)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 18 }}>
-          <div style={{ width: '100%', maxWidth: 520, background: 'rgba(14,13,22,0.96)', border: '1px solid rgba(255,255,255,0.2)', borderRadius: 20, padding: 26 }}>
+          <div style={{ width: '100%', maxWidth: 520, background: 'rgba(14,13,22,0.96)', border: '1px solid rgba(255,255,255,0.2)', borderRadius: 20, padding: 26, textAlign: 'center' }}>
+            <LeonidaLogo />
             <div style={{ fontSize: 11, color: '#00f0ff', fontWeight: 800, letterSpacing: '0.2em' }}>POLYGLOT CROSS-PLATFORM EDITION</div>
-            <h1 style={{ fontSize: 34, margin: '6px 0 8px', color: '#ff2e93' }}>LEONIDA VICE</h1>
-            <p style={{ fontSize: 13, color: '#b3a7c9', marginBottom: 14 }}>React + TypeScript Client • Rust Physics • Go Telemetry • Node/Express API • C/C++/C# Tooling</p>
+            <p style={{ fontSize: 13, color: '#b3a7c9', margin: '10px 0 16px' }}>React + TypeScript Client • Rust Physics • Go Telemetry • Node/Express API • C/C++/C# Tooling</p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8, marginBottom: 16 }}>
               {(['low', 'balanced', 'ultra'] as PresetKey[]).map(k => (
                 <button key={k} type="button" onClick={() => engineRef.current?.setPreset(k)} style={{ ...btnStyle, padding: 10, borderColor: hud.preset === k ? '#ff2e93' : 'rgba(255,255,255,0.2)' }}>
