@@ -244,3 +244,6 @@ pub extern "C" fn step_hypercar_physics(
     state.body_roll += (target_roll - state.body_roll) * susp_blend;
     state.body_pitch += (target_pitch - state.body_pitch) * susp_blend;
 
+    let new_gear = compute_hypercar_gear(state.speed, spec.max_speed);
+    let sr = clamp_f32(state.speed.abs() / spec.max_speed.max(1.0), 0.0, 1.0);
+    state.rpm_ratio = clamp_f32((sr * 6.0 - f32::from(new_gear - 1)) * 0.8 + 0.2, 0.15, 1.0);
