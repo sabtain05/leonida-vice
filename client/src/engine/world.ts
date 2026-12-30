@@ -337,3 +337,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   g.add(cabin);
 
   const visor = new THREE.Mesh(new THREE.BoxGeometry(3.92, 0.9, 5.2), glassMat);
+  visor.position.set(0, 3.05, 0.2);
+  g.add(visor);
+
