@@ -307,3 +307,6 @@ mod tests {
             body_pitch: 0.0,
             gear: 1,
             rpm_ratio: 0.2,
+            exhaust_pop: 0,
+        };
+        let mut saw_pop = false;
