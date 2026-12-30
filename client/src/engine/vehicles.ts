@@ -349,3 +349,6 @@ export function buildSculptedCar(
       bevelSegments: 3,
       steps: 1,
       bevelSize: 0.09,
+      bevelThickness: 0.09
+    });
+    canopyGeo.translate(0, 0, -0.72);
