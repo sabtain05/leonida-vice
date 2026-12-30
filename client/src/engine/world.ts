@@ -205,3 +205,6 @@ function createPalmTree(
   const curve = new THREE.CatmullRomCurve3([
     new THREE.Vector3(0, 0, 0),
     new THREE.Vector3(leanX * 0.35, height * 0.35, leanZ * 0.35),
+    new THREE.Vector3(leanX * 0.78, height * 0.72, leanZ * 0.78),
+    new THREE.Vector3(leanX, height, leanZ)
+  ]);
