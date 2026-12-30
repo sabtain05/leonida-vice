@@ -670,3 +670,6 @@ export class LeonidaEngine {
       const targetSpeed = fwd * 6.8 * sprint;
       p.speed += (targetSpeed - p.speed) * Math.min(1, 12 * dt);
 
+      p.x = Math.max(-335, Math.min(WATER_X - 3, p.x + Math.sin(p.angle) * p.speed * dt));
+      p.z = Math.max(-335, Math.min(335, p.z + Math.cos(p.angle) * p.speed * dt));
+      this.resolveBuildings(p, 0.7);
