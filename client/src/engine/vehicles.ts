@@ -13,3 +13,6 @@ export interface CarSpec {
   accentColor: number;
   caliperColor: number;
   maxSpeed: number;
+  accel: number;
+  profile: EngineProfile;
+  hasWing?: boolean;
