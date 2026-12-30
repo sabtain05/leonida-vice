@@ -277,3 +277,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 }
 
 export function animateHumanRig(
+  rig: HumanRig,
+  stridePhase: number,
+  speedRatio: number,
