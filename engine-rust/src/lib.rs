@@ -178,3 +178,6 @@ pub extern "C" fn step_hypercar_physics(
     spec: HypercarSpec,
     throttle: f32,
     steer_input: f32,
+    drifting: u8,
+    dt: f32,
+) -> HypercarState {
