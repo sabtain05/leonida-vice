@@ -265,3 +265,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
       post.position.set(px, 1.6, pz);
       post.castShadow = true;
       g.add(post);
+    }
+  }
+
