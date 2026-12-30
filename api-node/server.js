@@ -58,3 +58,6 @@ app.get('/api/hypercars', (_req, res) => {
 app.get('/api/districts', (_req, res) => {
   res.json({ count: FLORIDA_DISTRICTS.length, districts: FLORIDA_DISTRICTS });
 });
+
+app.get('/api/leaderboard', (_req, res) => {
+  const scores = readScores().sort((a, b) => b.cash - a.cash).slice(0, 25);
