@@ -466,3 +466,6 @@ export class LeonidaEngine {
   };
 
   private findNearestCar(maxDist: number): CarRig | null {
+    const p = this.player;
+    let best: CarRig | null = null;
+    let bestD = maxDist;
