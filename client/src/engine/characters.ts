@@ -112,3 +112,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   const chest = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.18, 0.3, 14), shirtMat);
   chest.position.y = 1.36;
   chest.scale.set(1.18, 1, 0.76);
+  chest.castShadow = true;
+  bodyPivot.add(chest);
+
