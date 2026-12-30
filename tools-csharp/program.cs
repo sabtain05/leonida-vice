@@ -70,3 +70,6 @@ async Task ShowHypercarsAsync()
         {
             Console.WriteLine($"  • {c.Name,-24} [{c.Category,-20}] Top: {c.TopSpeedKmh} KM/H");
         }
+    }
+    catch (Exception ex)
+    {
