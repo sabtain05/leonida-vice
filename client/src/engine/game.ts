@@ -166,3 +166,6 @@ export class LeonidaEngine {
       shirtColor: 0x0f172a,
       pantsColor: 0x334155,
       shoeColor: 0xf1f5f9,
+      hairColor: 0x1c1917,
+      hasSunglasses: true,
+      isPlayer: true,
