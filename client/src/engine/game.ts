@@ -415,3 +415,6 @@ export class LeonidaEngine {
     this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
+  };
+
+  private onKeyDown = (e: KeyboardEvent): void => {
