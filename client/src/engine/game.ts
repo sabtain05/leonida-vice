@@ -73,3 +73,6 @@ export class LeonidaEngine {
   private paused = true;
   private gameOver = false;
   private keys: Record<string, boolean> = {};
+  private mouseDown = false;
+  private orbiting = false;
+  private lastPointerX = 0;
