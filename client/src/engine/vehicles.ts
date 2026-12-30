@@ -433,3 +433,6 @@ export function buildSculptedCar(
     const blueMat = new THREE.MeshStandardMaterial({ color: 0x0ea5e9, emissive: new THREE.Color(0x0ea5e9), emissiveIntensity: 3.0 });
     const barBase = new THREE.Mesh(new THREE.BoxGeometry(1.3, 0.08, 0.24), carbonMat);
     barBase.position.set(0, 1.44, -0.15);
+    const rLed = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.11, 0.22), redMat);
+    rLed.position.set(-0.32, 1.5, -0.15);
+    const bLed = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.11, 0.22), blueMat);
