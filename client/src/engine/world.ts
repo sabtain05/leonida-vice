@@ -607,3 +607,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         awning.castShadow = true;
         scene.add(awning);
       } else {
+        const baseH = isDowntown ? 38 + ((blockIdx * 17) % 44) : 22 + ((blockIdx * 13) % 24);
+        const towerMat = towerMats[blockIdx % towerMats.length];
+
