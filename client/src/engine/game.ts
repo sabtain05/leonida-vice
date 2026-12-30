@@ -979,3 +979,6 @@ export class LeonidaEngine {
       bannerVisible: this.banner.timer > 0
     });
   }
+
+  private loop = (now: number): void => {
+    this.rafId = requestAnimationFrame(this.loop);
