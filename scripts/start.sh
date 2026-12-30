@@ -22,3 +22,6 @@ PIDS+=($!)
 if command -v go >/dev/null 2>&1; then
   (cd "$ROOT_DIR/server-go" && go run .) &
   PIDS+=($!)
+fi
+
+(cd "$ROOT_DIR/client" && npm run dev) &
