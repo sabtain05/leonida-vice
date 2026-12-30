@@ -127,3 +127,6 @@ export const TIME_PRESETS: TimePreset[] = [
 
 export interface FloridaWorld {
   buildings: BuildingBox[];
+  sky: Sky;
+  oceanUniforms: {
+    uTime: { value: number };
