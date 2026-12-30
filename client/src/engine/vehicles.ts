@@ -19,3 +19,6 @@ export interface CarSpec {
   isPolice?: boolean;
 }
 
+export const HYPERCAR_SPECS: CarSpec[] = [
+  {
+    id: 'chiron',
