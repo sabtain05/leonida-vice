@@ -142,3 +142,6 @@ pub extern "C" fn integrate_drift_velocity(
     vx: f32,
     vy: f32,
     angle: f32,
+    speed: f32,
+    drifting: u8,
+    dt: f32,
