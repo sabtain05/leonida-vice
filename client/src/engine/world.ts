@@ -715,3 +715,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const loungerMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.6 });
 
   for (let i = 0; i < 22; i++) {
+    const ux = BEACH_X + 16 + (i % 3) * 7.5;
+    const uz = -245 + i * 23;
+    const umb = new THREE.Group();
