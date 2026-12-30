@@ -49,3 +49,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
     const bv = 95 + ((i * 41) % 75);
     bg.fillStyle = `rgb(${bv},${bv},${bv})`;
     bg.fillRect(x, y, sz, sz);
+  }
+
+  g.strokeStyle = 'rgba(14,16,20,0.45)';
