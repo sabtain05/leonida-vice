@@ -73,3 +73,6 @@ int main(void) {
         first = 0;
         printf("{\"x\":%.1f,\"z\":%d,\"h\":%.2f,\"leanX\":%.2f,\"leanZ\":%.2f}",
                beach_x + 5.5, z, h, lean_x, lean_z);
+    }
+    printf("],");
+
