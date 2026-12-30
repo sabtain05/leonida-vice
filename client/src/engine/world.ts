@@ -361,3 +361,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   sky.scale.setScalar(4500);
   scene.add(sky);
 
+  const asphaltMat = new THREE.MeshStandardMaterial({
+    map: mats.asphaltMap,
+    bumpMap: mats.asphaltBump,
