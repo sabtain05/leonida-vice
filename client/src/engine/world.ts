@@ -622,3 +622,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         shaft.receiveShadow = true;
         scene.add(shaft);
         buildings.push({ x: bx, z: bz, w: cw, d: cd, h: baseH + 6.8 });
+
+        const upperH = 9 + (blockIdx % 10);
+        const upper = new THREE.Mesh(new THREE.BoxGeometry(cw * 0.62, upperH, cd * 0.62), towerMat);
