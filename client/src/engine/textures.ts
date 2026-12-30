@@ -106,3 +106,6 @@ function createSidewalkTexture(): THREE.CanvasTexture {
 function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTexture } {
   const [c, g] = makeCanvas(512, 512);
   const [bc, bg] = makeCanvas(512, 512);
+  g.fillStyle = '#ead8b1';
+  g.fillRect(0, 0, 512, 512);
+  bg.fillStyle = '#808080';
