@@ -508,3 +508,6 @@ export class LeonidaEngine {
   private resolveBuildings(ent: { x: number; z: number }, rad: number): boolean {
     let hit = false;
     for (const b of this.world.buildings) {
+      const hw = b.w * 0.5 + rad;
+      const hd = b.d * 0.5 + rad;
+      const dx = ent.x - b.x;
