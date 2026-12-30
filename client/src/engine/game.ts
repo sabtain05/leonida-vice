@@ -103,3 +103,6 @@ export class LeonidaEngine {
     weapons: WEAPONS.map(w => ({ ...w })),
     fireCd: 0,
     car: null as CarRig | null,
+    lastGear: 1
+  };
+
