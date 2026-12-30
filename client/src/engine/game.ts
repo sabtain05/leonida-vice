@@ -457,3 +457,6 @@ export class LeonidaEngine {
 
   private onMouseMove = (e: MouseEvent): void => {
     if (!this.orbiting || this.paused) return;
+    const dx = e.clientX - this.lastPointerX;
+    const dy = e.clientY - this.lastPointerY;
+    this.lastPointerX = e.clientX;
