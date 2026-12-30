@@ -238,3 +238,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
       const gunGroup = new THREE.Group();
       const gunMat = new THREE.MeshStandardMaterial({ color: 0x1e2430, metalness: 0.85, roughness: 0.28 });
       const slide = new THREE.Mesh(new THREE.BoxGeometry(0.042, 0.065, 0.26), gunMat);
+      slide.position.set(0, 0.03, 0.11);
+      const grip = new THREE.Mesh(new THREE.BoxGeometry(0.038, 0.1, 0.06), gunMat);
+      grip.position.set(0, -0.03, 0.02);
