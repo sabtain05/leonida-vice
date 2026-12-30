@@ -364,3 +364,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const asphaltMat = new THREE.MeshStandardMaterial({
     map: mats.asphaltMap,
     bumpMap: mats.asphaltBump,
+    bumpScale: 0.14,
+    roughness: 0.84,
+    metalness: 0.04
