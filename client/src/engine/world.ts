@@ -52,3 +52,6 @@ export const TIME_PRESETS: TimePreset[] = [
     fogDensity: 0.00125,
     sunColor: 0xffb878,
     sunIntensity: 2.05,
+    hemiSky: 0xffcaa0,
+    hemiGround: 0x352e3f,
+    hemiIntensity: 0.68,
