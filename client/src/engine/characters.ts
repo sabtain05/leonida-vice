@@ -37,3 +37,6 @@ export interface PedestrianEnt {
   targetAngle: number;
   walkSpeed: number;
   speed: number;
+  hp: number;
+  isCop: boolean;
+  isBeachgoer: boolean;
