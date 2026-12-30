@@ -214,3 +214,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     const shoulder = new THREE.Group();
     shoulder.position.set(xOff, 1.44, 0);
     bodyPivot.add(shoulder);
+
+    const upperArm = new THREE.Mesh(new THREE.CapsuleGeometry(0.056, 0.22, 6, 10), shirtMat);
+    upperArm.position.y = -0.15;
