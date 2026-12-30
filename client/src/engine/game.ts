@@ -436,3 +436,6 @@ export class LeonidaEngine {
   };
 
   private onContextMenu = (e: MouseEvent): void => {
+    e.preventDefault();
+  };
+
