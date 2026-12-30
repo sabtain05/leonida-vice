@@ -19,3 +19,6 @@ export interface HumanRig {
   bodyPivot: THREE.Group;
   headGroup: THREE.Group;
   leftHip: THREE.Group;
+  leftKnee: THREE.Group;
+  rightHip: THREE.Group;
+  rightKnee: THREE.Group;
