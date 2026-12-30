@@ -160,3 +160,6 @@ function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   s.closePath();
   return s;
 }
+
+function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
+  const s = new THREE.Shape();
