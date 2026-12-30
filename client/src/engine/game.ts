@@ -916,3 +916,6 @@ export class LeonidaEngine {
     mc.fillStyle = '#38bdf8';
     for (const c of this.cars) {
       if (c === p.car) continue;
+      mc.fillRect((c.x - p.x) * sc - 1.5, (c.z - p.z) * sc - 1.5, 3, 3);
+    }
+
