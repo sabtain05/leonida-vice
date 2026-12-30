@@ -25,3 +25,6 @@ export interface HumanRig {
   leftShoulder: THREE.Group;
   leftElbow: THREE.Group;
   rightShoulder: THREE.Group;
+  rightElbow: THREE.Group;
+  gunMesh?: THREE.Object3D;
+}
