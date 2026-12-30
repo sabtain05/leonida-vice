@@ -34,3 +34,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     hasWing: true
   },
   {
+    id: 'revuelto',
+    name: 'Pegassi Revuelto SVJ',
+    category: 'HYPERCAR • V12',
