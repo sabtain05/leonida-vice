@@ -130,3 +130,6 @@ export class LeonidaEngine {
       antialias: true,
       powerPreference: 'high-performance'
     });
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+    this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    this.renderer.toneMappingExposure = 0.78;
