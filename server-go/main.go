@@ -85,3 +85,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		t.TimeOfDay = "Miami Golden Hour"
 	}
 	t.Updated = time.Now().UnixMilli()
+
+	h.mu.Lock()
+	h.players[t.Player] = t
