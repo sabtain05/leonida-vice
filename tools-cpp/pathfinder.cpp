@@ -49,3 +49,6 @@ static double road_traffic_cost(int col, int row) {
 
 static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal) {
     auto heuristic = [&](int c, int r) {
+        return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row));
+    };
+
