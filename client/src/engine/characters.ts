@@ -28,3 +28,6 @@ export interface HumanRig {
   rightElbow: THREE.Group;
   gunMesh?: THREE.Object3D;
 }
+
+export interface PedestrianEnt {
+  rig: HumanRig;
