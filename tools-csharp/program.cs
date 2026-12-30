@@ -91,3 +91,6 @@ async Task ShowFleetAsync()
         {
             Console.WriteLine("  No active drivers connected right now.");
             return;
+        }
+        foreach (var d in fleet.Drivers)
+        {
