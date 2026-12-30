@@ -55,3 +55,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
     std::priority_queue<SearchNode, std::vector<SearchNode>, std::greater<SearchNode>> open;
     std::unordered_map<int, double> best_g;
     std::unordered_map<int, int> parent;
+
+    int start_k = state_key(start.col, start.row);
+    int goal_k = state_key(goal.col, goal.row);
