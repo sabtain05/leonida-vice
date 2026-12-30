@@ -238,3 +238,6 @@ export class LeonidaEngine {
     for (let i = 0; i < 16; i++) {
       const roadIdx = (i % 7) - 3;
       const isVertical = i % 2 === 0;
+      const dir = i % 4 < 2 ? 1 : -1;
+      if (isVertical) {
+        const rx = roadIdx * BLOCK + (dir > 0 ? 5.2 : -5.2);
