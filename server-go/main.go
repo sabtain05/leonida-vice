@@ -73,3 +73,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		t.Player = "Driver"
 	}
 	if t.District == "" {
+		t.District = classifyDistrict(t.X, t.Z)
+	}
+	if t.Vehicle == "" {
