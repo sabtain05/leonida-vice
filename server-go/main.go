@@ -157,3 +157,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		_ = json.NewEncoder(w).Encode(map[string]any{
 			"activeCount": len(active),
 			"byDistrict":  byDistrict,
+			"topSpeed": map[string]any{
+				"kmh":     recSpeed,
+				"driver":  recDriver,
