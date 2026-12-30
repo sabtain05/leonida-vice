@@ -22,3 +22,6 @@ export interface TimePreset {
   elevation: number;
   azimuth: number;
   turbidity: number;
+  rayleigh: number;
+  mieCoefficient: number;
+  mieDirectionalG: number;
