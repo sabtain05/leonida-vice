@@ -667,3 +667,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
     if (z % 44 === 0) {
       const palm2 = createPalmTree(BEACH_X - 11.5, z + 9, 9.5 + (z % 3), -0.9, 0.7, barkMat, frondGeo, frondMat, coconutMat);
+      scene.add(palm2.group);
+      palmCrowns.push(palm2.crown);
+    }
