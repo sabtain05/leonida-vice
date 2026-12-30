@@ -34,3 +34,6 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 - `tools-csharp/` — C# (.NET) Florida Operations CLI (`summary`, `leaderboard`, `hypercars`, `fleet`, `pursuits`)
 - `scripts/` — Automated polyglot setup, test & launch shell scripts
 
+## Local Run
+```bash
+bash scripts/setup.sh
