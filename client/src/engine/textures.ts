@@ -280,3 +280,6 @@ function createSoftShadowTexture(): THREE.CanvasTexture {
 export function createMaterialLibrary(): MaterialLibrary {
   const asphalt = createAsphaltTextures();
   const sand = createSandTextures();
+  return {
+    asphaltMap: asphalt.map,
+    asphaltBump: asphalt.bump,
