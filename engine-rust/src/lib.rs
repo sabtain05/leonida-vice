@@ -145,3 +145,6 @@ pub extern "C" fn integrate_drift_velocity(
     speed: f32,
     drifting: u8,
     dt: f32,
+) -> Vec2 {
+    let target_vx = angle.cos() * speed;
+    let target_vy = angle.sin() * speed;
