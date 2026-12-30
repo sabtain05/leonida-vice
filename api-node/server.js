@@ -31,3 +31,6 @@ app.use(express.json());
 function readScores() {
   try {
     if (!fs.existsSync(DATA_FILE)) return [];
+    return JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+  } catch {
+    return [];
