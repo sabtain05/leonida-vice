@@ -58,3 +58,6 @@ export class LeonidaEngine {
   private sunLight: THREE.DirectionalLight;
   private hemiLight: THREE.HemisphereLight;
   private mats: MaterialLibrary;
+  private world: FloridaWorld;
+  private minimap: HTMLCanvasElement | null = null;
+  private miniCtx: CanvasRenderingContext2D | null = null;
