@@ -880,3 +880,6 @@ export class LeonidaEngine {
       );
       const desiredLook = new THREE.Vector3(
         p.x + Math.sin(yaw) * 8,
+        p.car ? 1.15 : 1.55,
+        p.z + Math.cos(yaw) * 8
+      );
