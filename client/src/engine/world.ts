@@ -457,3 +457,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   });
 
   const oceanMesh = new THREE.Mesh(new THREE.PlaneGeometry(760, WORLD_SIZE + 600, 72, 72), oceanMat);
+  oceanMesh.rotation.x = -Math.PI / 2;
+  oceanMesh.position.set(WATER_X + 372, -0.02, 0);
+  scene.add(oceanMesh);
