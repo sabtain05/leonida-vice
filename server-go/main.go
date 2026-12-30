@@ -109,3 +109,6 @@ func (h *Hub) activePlayers() []Telemetry {
 	}
 	sort.Slice(list, func(i, j int) bool {
 		return list[i].SpeedKmh > list[j].SpeedKmh
+	})
+	return list
+}
