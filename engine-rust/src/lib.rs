@@ -31,3 +31,6 @@ pub struct BuildingBox3D {
     pub depth: f32,
     pub height: f32,
 }
+
+#[repr(C)]
+#[derive(Clone, Copy, Debug)]
