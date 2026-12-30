@@ -160,3 +160,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
   const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.136, 14, 12, 0, Math.PI * 2, 0, Math.PI * 0.58), hairMat);
   hairCap.scale.set(0.95, 1.08, 1.02);
+  hairCap.position.set(0, 0.025, -0.01);
+  headGroup.add(hairCap);
+
