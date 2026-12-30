@@ -475,3 +475,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   scene.add(wallCap);
 
   const yellowLineMat = new THREE.MeshStandardMaterial({ color: 0xf5b728, roughness: 0.65 });
+  const whiteLineMat = new THREE.MeshStandardMaterial({ color: 0xebeef2, roughness: 0.65 });
+
+  for (let x = -336; x <= BEACH_X - 24; x += BLOCK) {
