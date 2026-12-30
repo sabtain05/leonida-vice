@@ -355,3 +355,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const yachts: { group: THREE.Group; baseY: number; phase: number }[] = [];
   const lampGlows: THREE.Mesh[] = [];
   const neonSigns: THREE.MeshStandardMaterial[] = [];
+  const beaconLights: THREE.MeshBasicMaterial[] = [];
+
+  const sky = new Sky();
