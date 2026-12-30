@@ -778,3 +778,6 @@ export class LeonidaEngine {
     for (let i = this.bullets.length - 1; i >= 0; i--) {
       const b = this.bullets[i];
       b.x += b.vx * dt;
+      b.z += b.vz * dt;
+      b.life -= dt;
+      b.mesh.position.set(b.x, b.y, b.z);
