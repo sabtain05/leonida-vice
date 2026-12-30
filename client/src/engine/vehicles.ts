@@ -343,3 +343,6 @@ export function buildSculptedCar(
     bodyGroup.add(dash);
   } else {
     const canopyShape = buildCanopyProfileShape(spec.style);
+    const canopyGeo = new THREE.ExtrudeGeometry(canopyShape, {
+      depth: 1.44,
+      bevelEnabled: true,
