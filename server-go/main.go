@@ -25,3 +25,6 @@ type Telemetry struct {
 	TimeOfDay       string  `json:"timeOfDay"`
 	Wanted          int     `json:"wanted"`
 	Cash            int     `json:"cash"`
+	Hp              int     `json:"hp"`
+	Armor           int     `json:"armor"`
+	Updated         int64   `json:"updated"`
