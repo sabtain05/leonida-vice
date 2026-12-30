@@ -10,3 +10,6 @@ static double next_rand(void) {
 }
 
 int main(void) {
+    const int world_size = 760;
+    const int block_size = 84;
+    const int road_width = 24;
