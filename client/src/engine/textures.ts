@@ -28,3 +28,6 @@ function configureRepeat(tex: THREE.CanvasTexture, rx: number, ry: number, srgb 
   tex.repeat.set(rx, ry);
   if (srgb) tex.colorSpace = THREE.SRGBColorSpace;
   tex.anisotropy = 8;
+  return tex;
+}
+
