@@ -118,3 +118,6 @@ async Task ShowPursuitsAsync()
         {
             Console.WriteLine($"  [ALERT {p.Wanted}★] {p.Player} in {p.Vehicle} ({p.SpeedKmh} KM/H) @ {p.District}");
         }
+    }
+    catch (Exception ex)
+    {
