@@ -109,3 +109,6 @@ function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTex
   g.fillStyle = '#ead8b1';
   g.fillRect(0, 0, 512, 512);
   bg.fillStyle = '#808080';
+  bg.fillRect(0, 0, 512, 512);
+
+  for (let y = 0; y < 512; y += 3) {
