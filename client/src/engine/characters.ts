@@ -196,3 +196,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     const knee = new THREE.Group();
     knee.position.set(0, -0.42, 0);
     hip.add(knee);
+
+    const calf = new THREE.Mesh(new THREE.CapsuleGeometry(0.058, 0.3, 6, 10), pantsMat);
+    calf.position.y = -0.2;
