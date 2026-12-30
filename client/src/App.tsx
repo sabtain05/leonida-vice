@@ -121,3 +121,6 @@ export default function App() {
 
       {hud?.paused && (
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(7, 10, 18, 0.62)', backdropFilter: 'blur(6px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 18 }}>
+          <div style={{ width: '100%', maxWidth: 440, background: 'rgba(12, 16, 28, 0.92)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 22, padding: '30px 28px', textAlign: 'center', boxShadow: '0 24px 64px rgba(0,0,0,0.6)' }}>
+            <LeonidaLogo />
+            <div style={{ fontSize: 12, color: '#cbd5e1', marginTop: 6, lineHeight: 1.55 }}>
