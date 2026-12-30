@@ -25,3 +25,6 @@ if command -v gcc >/dev/null 2>&1; then
   echo "[5/7] Compiling C 3D Florida city generator..."
   gcc -Wall -Wextra -O2 "$ROOT_DIR/tools-c/mapgen.c" -lm -o "$ROOT_DIR/tools-c/mapgen"
 fi
+
+if command -v g++ >/dev/null 2>&1; then
+  echo "[6/7] Compiling C++17 VCPD pursuit pathfinder..."
