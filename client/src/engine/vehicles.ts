@@ -319,3 +319,6 @@ export function buildSculptedCar(
     const mirrorCap = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.1, 0.15), paintMat);
     mirrorCap.position.set(fx * 1.18, 1.02, 0.62);
     bodyGroup.add(mirrorArm, mirrorCap);
+  }
+
+  if (spec.style === 'convertible') {
