@@ -16,3 +16,6 @@ const HYPERCARS = [
   { id: 'gt3rs', name: 'Pfister Comet GT3 RS', category: 'SUPERCAR • FLAT-6', topSpeedKmh: 324, accel: 56, style: 'track', color: '#facc15' },
   { id: 'portofino', name: 'Enus Vice Spyder', category: 'LUXURY • DROP-TOP', topSpeedKmh: 304, accel: 50, style: 'convertible', color: '#ec4899' },
   { id: 'vcpd', name: 'VCPD Vice Interceptor', category: 'PURSUIT • HYPER', topSpeedKmh: 352, accel: 62, style: 'police', color: '#0f172a' }
+];
+
+const FLORIDA_DISTRICTS = [
