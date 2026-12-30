@@ -289,3 +289,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   roof.castShadow = true;
   g.add(roof);
 
+  const ramp = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.18, 4.2), woodMat);
+  ramp.position.set(0, 1.55, -3.5);
+  ramp.rotation.x = 0.72;
