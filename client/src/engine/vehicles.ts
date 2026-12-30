@@ -286,3 +286,6 @@ export function buildSculptedCar(
   const bodyGeo = new THREE.ExtrudeGeometry(lowerShape, {
     depth: 1.94,
     bevelEnabled: true,
+    bevelSegments: 3,
+    steps: 1,
+    bevelSize: 0.12,
