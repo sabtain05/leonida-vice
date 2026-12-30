@@ -571,3 +571,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         crown.position.set(bx, h + 1.6, bz);
         crown.castShadow = true;
         scene.add(crown);
+
+        const trimCol = neonPalette[blockIdx % neonPalette.length];
+        const neonMat = new THREE.MeshStandardMaterial({
