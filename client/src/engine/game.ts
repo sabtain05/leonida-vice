@@ -124,3 +124,6 @@ export class LeonidaEngine {
   constructor(canvas: HTMLCanvasElement, onHud: (hud: HudSnapshot) => void) {
     this.containerCanvas = canvas;
     this.onHud = onHud;
+
+    this.renderer = new THREE.WebGLRenderer({
+      canvas,
