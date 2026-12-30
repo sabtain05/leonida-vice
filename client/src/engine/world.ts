@@ -373,3 +373,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   roadBase.receiveShadow = true;
   scene.add(roadBase);
 
+  const sandMat = new THREE.MeshStandardMaterial({
+    map: mats.sandMap,
+    bumpMap: mats.sandBump,
