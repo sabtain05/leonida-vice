@@ -508,3 +508,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         cw1.position.set(x + s, 0.03, z + 13.5);
         const cw2 = cw1.clone();
         cw2.position.set(x + s, 0.03, z - 13.5);
+        scene.add(cw1, cw2);
+      }
+    }
