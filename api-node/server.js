@@ -19,3 +19,6 @@ const HYPERCARS = [
 ];
 
 const FLORIDA_DISTRICTS = [
+  { id: 'ocean-drive', name: 'OCEAN DRIVE', vibe: 'Art Deco Neon Hotels & Exotic Showcase Strip', spawn: { x: 248, z: 4 } },
+  { id: 'vice-beach', name: 'VICE BEACH SHORELINE', vibe: 'Golden Florida Sand, Lifeguard Towers, Pier & Atlantic Yachts', spawn: { x: 292, z: 40 } },
+  { id: 'brickell', name: 'BRICKELL DOWNTOWN', vibe: 'Reflective Glass Skyscrapers, Spires & High-Speed Avenues', spawn: { x: -42, z: -84 } },
