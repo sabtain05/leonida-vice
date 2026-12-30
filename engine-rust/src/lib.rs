@@ -49,3 +49,6 @@ pub struct HypercarState {
     pub x: f32,
     pub z: f32,
     pub heading: f32,
+    pub speed: f32,
+    pub steer_angle: f32,
+    pub body_roll: f32,
