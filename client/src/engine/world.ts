@@ -853,3 +853,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   return {
     buildings,
+    sky,
+    oceanUniforms,
+    palmCrowns,
