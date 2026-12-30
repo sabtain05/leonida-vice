@@ -49,3 +49,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'jesko',
     name: 'Overflod Jesko Absolut',
+    category: 'MEGACAR • V8 TT',
+    style: 'hypercar',
+    color: 0xd8e0eb,
