@@ -271,3 +271,6 @@ mod tests {
     #[test]
     fn pushes_circle_outside_building() {
         let out = resolve_circle_aabb(105.0, 110.0, 12.0, 100.0, 100.0, 50.0, 50.0);
+        assert!(out.x <= 100.0 || out.y <= 100.0);
+    }
+
