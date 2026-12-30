@@ -376,3 +376,6 @@ export class LeonidaEngine {
     const p = this.player;
     const idx = Math.floor(Math.random() * 6);
     const spec = HYPERCAR_SPECS[idx];
+    const built = buildSculptedCar(this.scene, spec, this.mats);
+    const sx = Math.min(BEACH_X - 8, p.x + Math.sin(p.angle) * 5.2 + Math.cos(p.angle) * 2.2);
+    const sz = p.z + Math.cos(p.angle) * 5.2 - Math.sin(p.angle) * 2.2;
