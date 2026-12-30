@@ -679,3 +679,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       palmCrowns.push(palm.crown);
     }
   }
+
+  const poleMat = new THREE.MeshStandardMaterial({ color: 0x2c3542, metalness: 0.75, roughness: 0.32 });
+  const lampHeadMat = new THREE.MeshBasicMaterial({ color: 0xfff0c2 });
