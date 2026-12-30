@@ -91,3 +91,6 @@ function createSidewalkTexture(): THREE.CanvasTexture {
   for (let i = 0; i < 6500; i++) {
     const x = (i * 83) % 512;
     const y = (i * 149) % 512;
+    g.fillStyle = i % 2 === 0 ? 'rgba(255,255,255,0.07)' : 'rgba(60,52,44,0.07)';
+    g.fillRect(x, y, 2, 2);
+  }
