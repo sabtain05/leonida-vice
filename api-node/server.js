@@ -79,3 +79,6 @@ app.get('/api/stats', (_req, res) => {
 });
 
 app.post('/api/score', (req, res) => {
+  const player = String(req.body?.player || 'Anonymous').trim().slice(0, 24) || 'Anonymous';
+  const cash = Math.max(0, Math.floor(Number(req.body?.cash || 0)));
+  const missions = Math.max(0, Math.floor(Number(req.body?.missions || 0)));
