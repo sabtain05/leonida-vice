@@ -142,3 +142,6 @@ export class LeonidaEngine {
 
     this.hemiLight = new THREE.HemisphereLight(0xffcaa0, 0x352e3f, 0.68);
     this.scene.add(this.hemiLight);
+
+    this.sunLight = new THREE.DirectionalLight(0xffb878, 2.05);
+    this.sunLight.castShadow = true;
