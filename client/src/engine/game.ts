@@ -310,3 +310,6 @@ export class LeonidaEngine {
       fireCd: 0,
       car: null,
       lastGear: 1
+    };
+    this.playerRig.root.visible = true;
+    this.playerRig.root.position.set(this.player.x, 0, this.player.z);
