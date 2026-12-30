@@ -988,3 +988,6 @@ export class LeonidaEngine {
     const dt = Math.min(0.05, Math.max(0.001, raw));
     if (raw > 0.001) this.fpsSmooth += (Math.min(120, 1 / raw) - this.fpsSmooth) * 0.1;
 
+    if (!this.paused && !this.gameOver) {
+      this.update(dt);
+    } else {
