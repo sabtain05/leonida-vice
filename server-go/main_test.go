@@ -16,3 +16,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 	req := httptest.NewRequest(http.MethodPost, "/telemetry", bytes.NewReader(body))
 	rec := httptest.NewRecorder()
 	mux.ServeHTTP(rec, req)
+	if rec.Code != http.StatusOK {
+		t.Fatalf("expected 200, got %d", rec.Code)
+	}
