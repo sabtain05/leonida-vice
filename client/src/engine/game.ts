@@ -934,3 +934,6 @@ export class LeonidaEngine {
     mc.fill();
     mc.restore();
   }
+
+  private emitHud(): void {
+    const p = this.player;
