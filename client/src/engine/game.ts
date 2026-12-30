@@ -901,3 +901,6 @@ export class LeonidaEngine {
     mc.fillStyle = '#0e1422';
     mc.fillRect(0, 0, mw, mh);
     mc.save();
+    mc.translate(mw * 0.5, mh * 0.5);
+
+    mc.fillStyle = '#c5b089';
