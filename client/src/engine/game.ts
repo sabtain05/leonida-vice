@@ -931,3 +931,6 @@ export class LeonidaEngine {
     mc.lineTo(-4.2, 4.5);
     mc.lineTo(4.2, 4.5);
     mc.closePath();
+    mc.fill();
+    mc.restore();
+  }
