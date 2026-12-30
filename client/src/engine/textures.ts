@@ -292,3 +292,6 @@ export function createMaterialLibrary(): MaterialLibrary {
     glassTowerMaps: [
       createGlassTowerTexture('#5aa3c8', '#f5cb86', 1),
       createGlassTowerTexture('#4c8ab0', '#ffd8a8', 2),
+      createGlassTowerTexture('#63a9b8', '#f6c78c', 3)
+    ],
+    artDecoMaps: [
