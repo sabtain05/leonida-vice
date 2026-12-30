@@ -46,3 +46,6 @@ async Task ShowLeaderboardAsync()
         }
         int rank = 1;
         foreach (var e in data.Leaderboard)
+        {
+            var car = string.IsNullOrWhiteSpace(e.Vehicle) ? "ON FOOT" : e.Vehicle;
+            var dist = string.IsNullOrWhiteSpace(e.District) ? "OCEAN DRIVE" : e.District;
