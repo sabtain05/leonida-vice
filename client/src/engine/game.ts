@@ -52,3 +52,6 @@ interface ParticleEnt {
 
 export class LeonidaEngine {
   private containerCanvas: HTMLCanvasElement;
+  private renderer: THREE.WebGLRenderer;
+  private scene: THREE.Scene;
+  private camera: THREE.PerspectiveCamera;
