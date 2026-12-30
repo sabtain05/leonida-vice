@@ -388,3 +388,6 @@ export function buildSculptedCar(
     bodyGroup.add(pipe);
   }
 
+  const grille = new THREE.Mesh(new THREE.BoxGeometry(1.52, 0.22, 0.14), carbonMat);
+  grille.position.set(0, 0.44, 2.66);
+  bodyGroup.add(grille);
