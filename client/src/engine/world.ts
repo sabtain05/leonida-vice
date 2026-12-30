@@ -739,3 +739,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   pierDeck.castShadow = true;
   pierDeck.receiveShadow = true;
   scene.add(pierDeck);
+
+  const pilingGeo = new THREE.CylinderGeometry(0.24, 0.28, 3.6, 8);
+  for (let px = WATER_X - 4; px <= WATER_X + 58; px += 8) {
