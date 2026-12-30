@@ -577,3 +577,6 @@ export class LeonidaEngine {
 
   private update(dt: number): void {
     const p = this.player;
+    this.worldTime += dt;
+    this.world.updateWorld(this.worldTime);
+
