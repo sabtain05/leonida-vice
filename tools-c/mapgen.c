@@ -43,3 +43,6 @@ int main(void) {
                 : (is_downtown ? (44.8 + (double)((idx * 17) % 44)) : (28.8 + (double)((idx * 13) % 24)));
             const char *district = is_ocean_drive
                 ? "OCEAN DRIVE"
+                : (is_downtown ? "BRICKELL DOWNTOWN" : "PORT LEONIDA");
+            const char *style = is_ocean_drive
+                ? "art_deco_hotel"
