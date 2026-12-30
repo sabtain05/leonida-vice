@@ -64,3 +64,6 @@ export const TIME_PRESETS: TimePreset[] = [
     label: 'Tropical Noon',
     clock: '13:20',
     elevation: 44,
+    azimuth: 138,
+    turbidity: 2.4,
+    rayleigh: 1.85,
