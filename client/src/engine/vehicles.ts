@@ -268,3 +268,6 @@ export function buildSculptedCar(
     roughness: 0.24,
     clearcoat: 0.85
   });
+  const chromeMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.95, roughness: 0.12 });
+  const drlMat = new THREE.MeshStandardMaterial({
+    color: 0xf8fafc,
