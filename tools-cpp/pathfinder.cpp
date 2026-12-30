@@ -76,3 +76,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
             int nk = state_key(nc, nr);
             double turn_penalty = (cur.dir != -1 && cur.dir != d) ? 0.35 : 0.0;
             double ng = cur.g + road_traffic_cost(nc, nr) + turn_penalty;
+            if (!best_g.count(nk) || ng < best_g[nk]) {
+                best_g[nk] = ng;
+                parent[nk] = ck;
