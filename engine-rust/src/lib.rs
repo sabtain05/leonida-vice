@@ -169,3 +169,6 @@ pub extern "C" fn compute_hypercar_gear(speed: f32, max_speed: f32) -> u8 {
         6
     } else {
         gear
+    }
+}
+
