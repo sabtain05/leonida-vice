@@ -238,3 +238,6 @@ export function buildSculptedCar(
   lightBar?: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial];
 } {
   const root = new THREE.Group();
+  const bodyGroup = new THREE.Group();
+  root.add(bodyGroup);
+
