@@ -892,3 +892,6 @@ export class LeonidaEngine {
 
   private renderMinimap(): void {
     if (!this.minimap || !this.miniCtx) return;
+    const mc = this.miniCtx;
+    const mw = this.minimap.width;
+    const mh = this.minimap.height;
