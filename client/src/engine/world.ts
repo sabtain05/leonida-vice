@@ -412,3 +412,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       void main() {
         vec4 wp = modelMatrix * vec4(position, 1.0);
         float w1 = sin(wp.z * 0.075 + uTime * 1.45 + wp.x * 0.04) * 0.24;
+        float w2 = cos(wp.x * 0.11 - uTime * 1.9 + wp.z * 0.05) * 0.14;
+        float w3 = sin((wp.x + wp.z) * 0.22 + uTime * 2.5) * 0.06;
+        wp.y += (w1 + w2 + w3);
