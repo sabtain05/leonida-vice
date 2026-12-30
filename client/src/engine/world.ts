@@ -424,3 +424,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       uniform float uTime;
       uniform vec3 uSunDir;
       uniform vec3 uShallow;
+      uniform vec3 uDeep;
+      uniform vec3 uSunColor;
+      varying vec3 vWorldPos;
