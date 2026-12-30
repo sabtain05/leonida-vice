@@ -487,3 +487,6 @@ export class LeonidaEngine {
       p.z = p.car.z + Math.sin(p.car.angle) * 2.8;
       p.car = null;
       this.playerRig.root.visible = true;
+      this.audio.playDoorSlam(false);
+      return;
+    }
