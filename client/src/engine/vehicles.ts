@@ -151,3 +151,6 @@ function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   const deckY = style === 'convertible' ? 0.94 : 0.96;
 
   s.moveTo(-2.58, 0.3);
+  s.lineTo(2.48, 0.3);
+  s.quadraticCurveTo(2.74, 0.38, 2.64, noseLow);
+  s.quadraticCurveTo(2.1, 0.84, 1.15, deckY);
