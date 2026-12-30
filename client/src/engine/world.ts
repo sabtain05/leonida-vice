@@ -202,3 +202,6 @@ function createPalmTree(
   coconutMat: THREE.MeshStandardMaterial
 ): { group: THREE.Group; crown: THREE.Group } {
   const group = new THREE.Group();
+  const curve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(0, 0, 0),
+    new THREE.Vector3(leanX * 0.35, height * 0.35, leanZ * 0.35),
