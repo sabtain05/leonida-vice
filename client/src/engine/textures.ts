@@ -235,3 +235,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
   return tex;
 }
 
+function createArtDecoTexture(base: string, trim: string, seed: number): THREE.CanvasTexture {
+  const [c, g] = makeCanvas(512, 512);
+  g.fillStyle = base;
