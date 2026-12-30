@@ -235,3 +235,6 @@ pub extern "C" fn step_hypercar_physics(
     let target_pitch = if throttle > 0.0 {
         -0.028
     } else if braking {
+        0.042
+    } else {
+        0.0
