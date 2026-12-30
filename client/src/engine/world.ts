@@ -610,3 +610,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         const baseH = isDowntown ? 38 + ((blockIdx * 17) % 44) : 22 + ((blockIdx * 13) % 24);
         const towerMat = towerMats[blockIdx % towerMats.length];
 
+        const podium = new THREE.Mesh(new THREE.BoxGeometry(cw, 6.5, cd), curbMat);
+        podium.position.set(bx, 3.59, bz);
+        podium.castShadow = true;
