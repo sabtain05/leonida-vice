@@ -568,3 +568,6 @@ export class LeonidaEngine {
 
     // Startle nearby Florida pedestrians when shots are fired
     for (const pd of this.peds) {
+      if (!pd.isCop && Math.hypot(pd.x - ox, pd.z - oz) < 38) {
+        pd.fleeTimer = 6.5;
+        pd.targetAngle = Math.atan2(pd.x - ox, pd.z - oz);
