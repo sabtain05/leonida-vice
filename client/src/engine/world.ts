@@ -775,3 +775,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   missionRing.add(ringMesh, beamMesh);
   missionRing.position.set(-168, 0.8, -168);
   scene.add(missionRing);
+
+  let pmremGen: THREE.PMREMGenerator | null = null;
+  let envRT: THREE.WebGLRenderTarget | null = null;
