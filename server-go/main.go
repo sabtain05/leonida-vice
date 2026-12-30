@@ -112,3 +112,6 @@ func (h *Hub) activePlayers() []Telemetry {
 	})
 	return list
 }
+
+func buildMux(hub *Hub) *http.ServeMux {
+	mux := http.NewServeMux()
