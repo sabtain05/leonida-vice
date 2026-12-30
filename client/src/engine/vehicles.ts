@@ -145,3 +145,6 @@ export interface CarRig {
   laneDir: number;
 }
 
+function buildLowerBodyShape(style: CarStyle): THREE.Shape {
+  const s = new THREE.Shape();
+  const noseLow = style === 'hypercar' || style === 'track' ? 0.54 : 0.64;
