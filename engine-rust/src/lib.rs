@@ -67,3 +67,6 @@ pub extern "C" fn clamp_f32(v: f32, lo: f32, hi: f32) -> f32 {
     } else {
         v
     }
+}
+
+#[no_mangle]
