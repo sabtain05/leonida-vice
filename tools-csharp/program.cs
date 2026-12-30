@@ -103,3 +103,6 @@ async Task ShowFleetAsync()
     }
 }
 
+async Task ShowPursuitsAsync()
+{
+    try
