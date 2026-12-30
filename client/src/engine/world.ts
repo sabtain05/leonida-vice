@@ -724,3 +724,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       umbTopGeo,
       new THREE.MeshStandardMaterial({ color: umbrellaColors[i % umbrellaColors.length], roughness: 0.65 })
     );
+    top.position.y = 2.45;
+    top.castShadow = true;
+    const l1 = new THREE.Mesh(loungerGeo, loungerMat);
