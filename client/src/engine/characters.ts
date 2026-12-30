@@ -250,3 +250,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
     return { shoulder, elbow, gun };
   };
+
+  const leftLeg = makeLeg(-0.115);
+  const rightLeg = makeLeg(0.115);
