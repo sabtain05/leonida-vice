@@ -562,3 +562,6 @@ export class LeonidaEngine {
         vy: 0,
         vz: Math.cos(a) * w.speed,
         life: w.range / w.speed,
+        dmg: w.dmg
+      });
+    }
