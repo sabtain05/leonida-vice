@@ -220,3 +220,6 @@ function createPalmTree(
     pos.setZ(i, center.z + (pos.getZ(i) - center.z) * scale);
   }
   tube.computeVertexNormals();
+
+  const trunk = new THREE.Mesh(tube, barkMat);
+  trunk.castShadow = true;
