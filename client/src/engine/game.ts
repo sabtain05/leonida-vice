@@ -658,3 +658,6 @@ export class LeonidaEngine {
       }
 
       if (!this.orbiting && Math.abs(c.speed) > 4) {
+        this.camOrbitYaw *= Math.pow(0.08, dt);
+      }
+
