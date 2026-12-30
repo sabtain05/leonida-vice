@@ -25,3 +25,6 @@ export interface TimePreset {
   rayleigh: number;
   mieCoefficient: number;
   mieDirectionalG: number;
+  fogColor: number;
+  fogDensity: number;
+  sunColor: number;
