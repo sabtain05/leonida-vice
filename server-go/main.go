@@ -37,3 +37,6 @@ type Hub struct {
 	topDriver   string
 	topVehicle  string
 }
+
+func newHub() *Hub {
+	return &Hub{players: make(map[string]Telemetry)}
