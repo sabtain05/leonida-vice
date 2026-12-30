@@ -961,3 +961,6 @@ export class LeonidaEngine {
       district,
       speedKmh: kmh,
       rpmRatio,
+      gear: p.car ? (p.car.speed < -1 ? 'R' : String(gearNum)) : 'FOOT',
+      vehicleName: p.car ? p.car.spec.name : 'ON FOOT',
+      vehicleCategory: p.car ? p.car.spec.category : 'OCEAN DRIVE',
