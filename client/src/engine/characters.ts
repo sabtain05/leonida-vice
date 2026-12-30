@@ -79,3 +79,6 @@ export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: b
 
 export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRig {
   const root = new THREE.Group();
+  const bodyPivot = new THREE.Group();
+  root.add(bodyPivot);
+
