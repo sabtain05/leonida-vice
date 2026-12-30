@@ -649,3 +649,6 @@ export class LeonidaEngine {
         this.spawnParticle(exX, 0.38, exZ, -Math.sin(c.angle) * 4, 0.5, -Math.cos(c.angle) * 4, 0x38bdf8, 0.16, 2.0, true);
         this.spawnParticle(exX, 0.38, exZ, -Math.sin(c.angle) * 2, 0.8, -Math.cos(c.angle) * 2, 0xff7b00, 0.22, 2.4, true);
       }
+      p.lastGear = gear;
+
+      if (drift && Math.abs(c.speed) > 18 && Math.random() < 0.65) {
