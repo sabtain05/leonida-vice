@@ -55,3 +55,6 @@ pub struct HypercarState {
     pub body_pitch: f32,
     pub gear: u8,
     pub rpm_ratio: f32,
+    pub exhaust_pop: u8,
+}
+
