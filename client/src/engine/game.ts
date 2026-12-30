@@ -379,3 +379,6 @@ export class LeonidaEngine {
     const built = buildSculptedCar(this.scene, spec, this.mats);
     const sx = Math.min(BEACH_X - 8, p.x + Math.sin(p.angle) * 5.2 + Math.cos(p.angle) * 2.2);
     const sz = p.z + Math.cos(p.angle) * 5.2 - Math.sin(p.angle) * 2.2;
+    built.mesh.position.set(sx, 0, sz);
+    built.mesh.rotation.y = p.angle;
+    this.cars.push({
