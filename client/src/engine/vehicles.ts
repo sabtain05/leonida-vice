@@ -430,3 +430,6 @@ export function buildSculptedCar(
     bodyGroup.add(doorPanel);
 
     const redMat = new THREE.MeshStandardMaterial({ color: 0xff1e56, emissive: new THREE.Color(0xff1e56), emissiveIntensity: 3.0 });
+    const blueMat = new THREE.MeshStandardMaterial({ color: 0x0ea5e9, emissive: new THREE.Color(0x0ea5e9), emissiveIntensity: 3.0 });
+    const barBase = new THREE.Mesh(new THREE.BoxGeometry(1.3, 0.08, 0.24), carbonMat);
+    barBase.position.set(0, 1.44, -0.15);
