@@ -58,3 +58,6 @@ int main(void) {
             } else if (is_downtown) {
                 printf(",\"hasSpire\":true");
             }
+            printf("}");
+        }
+    }
