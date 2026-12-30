@@ -217,3 +217,6 @@ function createPalmTree(
     const center = curve.getPoint(t);
     const scale = 1.32 - t * 0.68;
     pos.setX(i, center.x + (pos.getX(i) - center.x) * scale);
+    pos.setZ(i, center.z + (pos.getZ(i) - center.z) * scale);
+  }
+  tube.computeVertexNormals();
