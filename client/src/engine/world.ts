@@ -634,3 +634,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         scene.add(cap);
 
         if (isDowntown) {
+          const spire = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.55, 14, 8), chromeMat);
+          spire.position.set(bx, 6.8 + baseH + upperH + 7.5, bz);
+          scene.add(spire);
