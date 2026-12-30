@@ -229,3 +229,6 @@ export function buildSculptedCar(
   scene: THREE.Scene,
   spec: CarSpec,
   mats: MaterialLibrary
+): {
+  mesh: THREE.Group;
+  bodyGroup: THREE.Group;
