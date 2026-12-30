@@ -16,3 +16,6 @@ struct SearchNode {
     int col;
     int row;
     int dir;
+    double g;
+    double f;
+    bool operator>(const SearchNode& other) const { return f > other.f; }
