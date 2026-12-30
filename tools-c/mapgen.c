@@ -25,3 +25,6 @@ int main(void) {
     printf("{\"world\":\"Florida 3D Open World\",\"worldSize\":%d,\"blockSize\":%d,\"roadWidth\":%d,\"beachX\":%d,\"waterX\":%d,",
            world_size, block_size, road_width, beach_x, water_x);
 
+    printf("\"buildings\":[");
+    int first = 1;
+    int idx = 0;
