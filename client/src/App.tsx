@@ -118,3 +118,6 @@ export default function App() {
           <div style={{ fontSize: 11, color: '#f472b6', fontWeight: 800, letterSpacing: '0.1em', marginTop: 2 }}>{hud.bannerSub}</div>
         </div>
       )}
+
+      {hud?.paused && (
+        <div style={{ position: 'absolute', inset: 0, background: 'rgba(7, 10, 18, 0.62)', backdropFilter: 'blur(6px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 18 }}>
