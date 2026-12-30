@@ -751,3 +751,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const yachtCoords: [number, number, number][] = [
     [WATER_X + 74, -40, 0.25],
+    [WATER_X + 96, 42, -0.35],
+    [WATER_X + 68, 128, 0.15],
+    [WATER_X + 115, -155, -0.2]
