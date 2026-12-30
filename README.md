@@ -49,3 +49,6 @@ cd engine-rust && cargo test
 cd server-go && go test ./...
 
 # C 3D Florida map generator
+./tools-c/mapgen | head -c 300
+
+# C++17 VCPD pursuit pathfinder
