@@ -64,3 +64,6 @@ export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: b
       hasGun: true,
       heightScale: 1.02
     };
+  }
+  return {
+    skinColor: SKIN_TONES[seed % SKIN_TONES.length],
