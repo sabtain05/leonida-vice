@@ -28,3 +28,6 @@ type Telemetry struct {
 	Hp              int     `json:"hp"`
 	Armor           int     `json:"armor"`
 	Updated         int64   `json:"updated"`
+}
+
+type Hub struct {
