@@ -643,3 +643,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
           beacon.position.set(bx, 6.8 + baseH + upperH + 14.6, bz);
           scene.add(beacon);
         }
+      }
+    }
+  }
