@@ -334,3 +334,6 @@ export class LeonidaEngine {
   public destroy(): void {
     cancelAnimationFrame(this.rafId);
     window.removeEventListener('resize', this.resize);
+    window.removeEventListener('keydown', this.onKeyDown);
+    window.removeEventListener('keyup', this.onKeyUp);
+    this.containerCanvas.removeEventListener('mousedown', this.onMouseDown);
