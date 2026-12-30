@@ -88,3 +88,6 @@ function createSidewalkTexture(): THREE.CanvasTexture {
       g.fillRect(x + 2, y + 2, tile - 4, tile - 4);
     }
   }
+  for (let i = 0; i < 6500; i++) {
+    const x = (i * 83) % 512;
+    const y = (i * 149) % 512;
