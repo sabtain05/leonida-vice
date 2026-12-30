@@ -82,3 +82,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
                 open.push({nc, nr, d, ng, ng + heuristic(nc, nr)});
             }
         }
+    }
+
+    std::vector<GridPos> path;
