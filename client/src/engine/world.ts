@@ -322,3 +322,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   hull.position.y = 1.6;
   hull.castShadow = true;
   g.add(hull);
+
+  const stripe = new THREE.Mesh(new THREE.BoxGeometry(5.1, 0.45, 13.5), navyMat);
+  stripe.position.set(0, 0.55, -1.2);
