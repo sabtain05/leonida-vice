@@ -172,3 +172,6 @@ export class LeonidaEngine {
       hasGun: true,
       heightScale: 1.03
     });
+
+    this.resetRun();
+    this.resize();
