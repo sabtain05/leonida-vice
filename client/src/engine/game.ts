@@ -739,3 +739,6 @@ export class LeonidaEngine {
             pd.targetAngle += (Math.random() - 0.5) * 1.35;
           }
           pd.aiTimer = 3.2 + Math.random() * 4.5;
+        }
+      }
+
