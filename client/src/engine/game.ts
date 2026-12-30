@@ -970,3 +970,6 @@ export class LeonidaEngine {
       clock: tm.clock,
       missionTag: `CONTRACT #${this.missionsDone + 1} • ${Math.max(0, Math.ceil(this.mission.timer))}s`,
       missionTitle: this.mission.title,
+      missionDesc: this.mission.desc,
+      missionsDone: this.missionsDone,
+      paused: this.paused,
