@@ -58,3 +58,6 @@ export default function App() {
                   <span style={{ color: '#38bdf8', fontSize: 12, letterSpacing: '0.06em' }}>{hud.clock}</span>
                 </div>
                 <div style={{ textAlign: 'right', color: '#fbbf24', margin: '3px 0 6px', fontSize: 13, letterSpacing: 2 }}>
+                  {'★'.repeat(hud.wanted)}{'☆'.repeat(5 - hud.wanted)}
+                </div>
+                <div style={{ height: 6, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden', marginBottom: 5 }}>
