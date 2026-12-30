@@ -616,3 +616,6 @@ export class LeonidaEngine {
         const steerScale = Math.min(1, Math.abs(c.speed) / 14);
         const turnRate = (drift ? 2.45 : 1.75) * steerScale;
         c.angle += turn * turnRate * (c.speed >= 0 ? 1 : -1) * dt;
+      }
+
+      c.x = Math.max(-335, Math.min(WATER_X - 4, c.x + Math.sin(c.angle) * c.speed * dt));
