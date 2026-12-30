@@ -82,3 +82,6 @@ app.post('/api/score', (req, res) => {
   const player = String(req.body?.player || 'Anonymous').trim().slice(0, 24) || 'Anonymous';
   const cash = Math.max(0, Math.floor(Number(req.body?.cash || 0)));
   const missions = Math.max(0, Math.floor(Number(req.body?.missions || 0)));
+  const topSpeedKmh = Math.max(0, Math.min(450, Math.floor(Number(req.body?.topSpeedKmh || 0))));
+  const wanted = Math.max(0, Math.min(5, Math.floor(Number(req.body?.wanted || 0))));
+  const vehicle = String(req.body?.vehicle || 'ON FOOT').trim().slice(0, 36);
