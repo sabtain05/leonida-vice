@@ -55,3 +55,6 @@ export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: b
   if (isCop) {
     return {
       skinColor: SKIN_TONES[seed % SKIN_TONES.length],
+      shirtColor: 0x162b52,
+      pantsColor: 0x0f1b33,
+      shoeColor: 0x111318,
