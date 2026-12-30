@@ -76,3 +76,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		t.District = classifyDistrict(t.X, t.Z)
 	}
 	if t.Vehicle == "" {
+		t.Vehicle = "ON FOOT"
+	}
+	if t.Gear == "" {
