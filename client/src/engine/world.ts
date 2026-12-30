@@ -565,3 +565,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         bld.castShadow = true;
         bld.receiveShadow = true;
         scene.add(bld);
+        buildings.push({ x: bx, z: bz, w: cw, d: cd, h });
+
+        const crown = new THREE.Mesh(new THREE.BoxGeometry(cw * 0.72, 2.8, cd * 0.72), curbMat);
