@@ -301,3 +301,6 @@ export class LeonidaEngine {
       angle: 0,
       speed: 0,
       stride: 0,
+      hp: 100,
+      armor: 75,
+      cash: 2500,
