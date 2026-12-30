@@ -97,3 +97,6 @@ pub extern "C" fn resolve_circle_aabb(
         let dr = (bx + bw) - cx;
         let dt = cy - by;
         let db = (by + bh) - cy;
+        let min_d = dl.min(dr).min(dt).min(db);
+        if (min_d - dl).abs() < 0.0001 {
+            return Vec2 { x: bx - radius, y: cy };
