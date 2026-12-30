@@ -136,3 +136,6 @@ pub extern "C" fn resolve_entity_building_3d(
     }
     Vec2 { x: ex, y: ez }
 }
+
+#[no_mangle]
+pub extern "C" fn integrate_drift_velocity(
