@@ -514,3 +514,6 @@ export class LeonidaEngine {
       const dz = ent.z - b.z;
       if (Math.abs(dx) < hw && Math.abs(dz) < hd) {
         const ox = hw - Math.abs(dx);
+        const oz = hd - Math.abs(dz);
+        if (ox < oz) ent.x += dx > 0 ? ox : -ox;
+        else ent.z += dz > 0 ? oz : -oz;
