@@ -214,3 +214,6 @@ function createPalmTree(
   for (let i = 0; i < pos.count; i++) {
     const py = pos.getY(i);
     const t = Math.max(0, Math.min(1, py / height));
+    const center = curve.getPoint(t);
+    const scale = 1.32 - t * 0.68;
+    pos.setX(i, center.x + (pos.getX(i) - center.x) * scale);
