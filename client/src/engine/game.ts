@@ -64,3 +64,6 @@ export class LeonidaEngine {
   private onHud: (hud: HudSnapshot) => void;
   public audio = new RealisticSoundEngine();
 
+  private rafId = 0;
+  private lastTime = 0;
+  private worldTime = 0;
