@@ -910,3 +910,6 @@ export class LeonidaEngine {
 
     mc.fillStyle = '#253147';
     for (const b of this.world.buildings) {
+      mc.fillRect((b.x - b.w * 0.5 - p.x) * sc, (b.z - b.d * 0.5 - p.z) * sc, b.w * sc, b.d * sc);
+    }
+
