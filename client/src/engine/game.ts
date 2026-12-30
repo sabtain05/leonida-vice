@@ -925,3 +925,6 @@ export class LeonidaEngine {
     mc.fill();
 
     mc.rotate(-p.angle + Math.PI);
+    mc.fillStyle = '#ff3b9a';
+    mc.beginPath();
+    mc.moveTo(0, -6);
