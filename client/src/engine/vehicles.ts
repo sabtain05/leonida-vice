@@ -355,3 +355,6 @@ export function buildSculptedCar(
     canopyGeo.rotateY(-Math.PI / 2);
     const canopy = new THREE.Mesh(canopyGeo, glassMat);
     bodyGroup.add(canopy);
+
+    const roofSpine = new THREE.Mesh(new THREE.BoxGeometry(0.92, 0.06, 1.05), paintMat);
+    roofSpine.position.set(0, spec.style === 'hypercar' ? 1.38 : 1.42, -0.22);
