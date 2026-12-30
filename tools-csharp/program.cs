@@ -121,3 +121,6 @@ async Task ShowPursuitsAsync()
     }
     catch (Exception ex)
     {
+        Console.WriteLine($"Unable to reach VCPD Dispatch at {telemetryBase}: {ex.Message}");
+    }
+}
