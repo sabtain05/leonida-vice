@@ -124,3 +124,6 @@ export const TIME_PRESETS: TimePreset[] = [
     isNight: false
   }
 ];
+
+export interface FloridaWorld {
+  buildings: BuildingBox[];
