@@ -709,3 +709,6 @@ export class LeonidaEngine {
       }
 
       c.x += Math.sin(c.angle) * c.speed * dt;
+      c.z += Math.cos(c.angle) * c.speed * dt;
+
+      if (c.x < -315 || c.x > BEACH_X - 18 || Math.abs(c.z) > 315 || this.resolveBuildings(c, 2.5)) {
