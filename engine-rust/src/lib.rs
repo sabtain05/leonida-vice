@@ -115,3 +115,6 @@ pub extern "C" fn resolve_circle_aabb(
 #[no_mangle]
 pub extern "C" fn resolve_entity_building_3d(
     ex: f32,
+    ez: f32,
+    radius: f32,
+    b: BuildingBox3D,
