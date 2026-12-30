@@ -46,3 +46,6 @@ func classifyDistrict(x, z float64) string {
 	if x >= 274 {
 		return "VICE BEACH SHORELINE"
 	}
+	if x >= 165 {
+		return "OCEAN DRIVE"
+	}
