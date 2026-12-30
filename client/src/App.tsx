@@ -94,3 +94,6 @@ export default function App() {
                 <span style={{ fontSize: 13, fontWeight: 900, color: '#38bdf8', letterSpacing: '0.06em' }}>{hud.gear}</span>
                 <span style={{ fontSize: 28, fontWeight: 900, color: '#f8fafc', fontVariantNumeric: 'tabular-nums' }}>
                   {hud.speedKmh} <span style={{ fontSize: 11, color: '#94a3b8' }}>KM/H</span>
+                </span>
+              </div>
+              <div style={{ height: 5, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden', margin: '6px 0' }}>
