@@ -184,3 +184,6 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
   const tireGeo = new THREE.CylinderGeometry(0.43, 0.43, 0.36, 20);
   tireGeo.rotateZ(Math.PI / 2);
   const tire = new THREE.Mesh(tireGeo, tireMat);
+  spin.add(tire);
+
+  const sidewallGeo = new THREE.TorusGeometry(0.32, 0.11, 8, 20);
