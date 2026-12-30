@@ -955,3 +955,6 @@ export class LeonidaEngine {
       cash: p.cash,
       hp: p.hp,
       armor: p.armor,
+      wanted: p.wanted,
+      weaponName: w.name,
+      weaponAmmo: w.ammo === Infinity ? 'INF' : String(w.ammo),
