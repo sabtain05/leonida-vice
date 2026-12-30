@@ -250,3 +250,6 @@ function createArtDecoTexture(base: string, trim: string, seed: number): THREE.C
   for (let r = 0; r < rows; r++) {
     g.fillStyle = trim;
     g.fillRect(0, r * rh, 512, 6);
+    for (let col = 0; col < cols; col++) {
+      const lit = (r * 11 + col * 7 + seed * 5) % 5 === 0;
+      g.fillStyle = '#1b2432';
