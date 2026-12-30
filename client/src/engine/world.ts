@@ -367,3 +367,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     bumpScale: 0.14,
     roughness: 0.84,
     metalness: 0.04
+  });
+  const roadBase = new THREE.Mesh(new THREE.PlaneGeometry(WORLD_SIZE + 80, WORLD_SIZE + 80), asphaltMat);
+  roadBase.rotation.x = -Math.PI / 2;
