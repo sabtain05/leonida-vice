@@ -52,3 +52,6 @@ async Task ShowLeaderboardAsync()
             Console.WriteLine($"{rank,2}. {e.Player,-16} ${e.Cash,9:N0} | {e.TopSpeedKmh,3} KM/H | {car,-22} | {dist}");
             rank++;
         }
+    }
+    catch (Exception ex)
+    {
