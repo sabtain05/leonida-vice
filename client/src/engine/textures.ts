@@ -190,3 +190,6 @@ function createCarbonTexture(): THREE.CanvasTexture {
     for (let x = 0; x < 64; x += 8) {
       const alt = ((x + y) / 8) % 2 === 0;
       g.fillStyle = alt ? '#232833' : '#11141a';
+      g.fillRect(x, y, 7, 4);
+      g.fillStyle = alt ? '#181c24' : '#282f3c';
+      g.fillRect(x, y + 4, 7, 4);
