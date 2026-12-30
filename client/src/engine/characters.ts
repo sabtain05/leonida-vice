@@ -286,3 +286,6 @@ export function animateHumanRig(
   const move = Math.min(1.4, Math.max(0, speedRatio));
   if (move > 0.04) {
     const legAmp = 0.56 * Math.min(1.25, move);
+    const lSwing = Math.sin(stridePhase) * legAmp;
+    const rSwing = -lSwing;
+
