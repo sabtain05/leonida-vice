@@ -31,3 +31,6 @@ export interface HumanRig {
 
 export interface PedestrianEnt {
   rig: HumanRig;
+  x: number;
+  z: number;
+  angle: number;
