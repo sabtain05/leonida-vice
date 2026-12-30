@@ -70,3 +70,6 @@ export class LeonidaEngine {
   private fpsSmooth = 60;
   private timeIdx = 0;
   private camModeIdx = 0;
+  private paused = true;
+  private gameOver = false;
+  private keys: Record<string, boolean> = {};
