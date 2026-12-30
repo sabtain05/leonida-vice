@@ -7,3 +7,6 @@ export interface HumanAppearance {
   shoeColor: number;
   hairColor: number;
   hasSunglasses?: boolean;
+  isPolice?: boolean;
+  isPlayer?: boolean;
+  longHair?: boolean;
