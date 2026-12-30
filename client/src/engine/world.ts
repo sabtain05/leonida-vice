@@ -43,3 +43,6 @@ export const TIME_PRESETS: TimePreset[] = [
     label: 'Miami Golden Hour',
     clock: '18:40',
     elevation: 9.5,
+    azimuth: 112,
+    turbidity: 8.2,
+    rayleigh: 2.5,
