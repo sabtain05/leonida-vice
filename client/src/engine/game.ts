@@ -460,3 +460,6 @@ export class LeonidaEngine {
     const dx = e.clientX - this.lastPointerX;
     const dy = e.clientY - this.lastPointerY;
     this.lastPointerX = e.clientX;
+    this.lastPointerY = e.clientY;
+    this.camOrbitYaw -= dx * 0.0065;
+    this.camOrbitPitch = Math.max(-0.08, Math.min(0.62, this.camOrbitPitch + dy * 0.0045));
