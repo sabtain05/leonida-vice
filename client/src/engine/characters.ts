@@ -301,3 +301,6 @@ export function animateHumanRig(
       rig.rightShoulder.rotation.x = -1.42;
       rig.rightElbow.rotation.x = -0.12;
     } else {
+      rig.rightShoulder.rotation.x = lSwing * 0.78;
+      rig.rightElbow.rotation.x = -0.25 - Math.max(0, rSwing) * 0.45;
+    }
