@@ -310,3 +310,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   const glassMat = new THREE.MeshPhysicalMaterial({ color: 0x0b1626, roughness: 0.08, metalness: 0.85, clearcoat: 1.0 });
   const teakMat = new THREE.MeshStandardMaterial({ color: 0xa67448, roughness: 0.72 });
 
+  const hullShape = new THREE.Shape();
+  hullShape.moveTo(-2.6, -8.5);
+  hullShape.lineTo(2.6, -8.5);
