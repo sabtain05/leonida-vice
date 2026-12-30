@@ -52,3 +52,6 @@ pub struct HypercarState {
     pub speed: f32,
     pub steer_angle: f32,
     pub body_roll: f32,
+    pub body_pitch: f32,
+    pub gear: u8,
+    pub rpm_ratio: f32,
