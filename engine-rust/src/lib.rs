@@ -277,3 +277,6 @@ mod tests {
     #[test]
     fn resolves_3d_centered_florida_building_collision() {
         let b = BuildingBox3D {
+            cx: 210.0,
+            cz: 42.0,
+            width: 47.0,
