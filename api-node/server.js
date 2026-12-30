@@ -43,3 +43,6 @@ function writeScores(scores) {
 
 app.get('/api/health', (_req, res) => {
   res.json({
+    status: 'ok',
+    service: 'leonida-vice-api',
+    version: '2.0.0',
