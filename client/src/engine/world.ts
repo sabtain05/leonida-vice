@@ -472,3 +472,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   wallCap.position.set(BEACH_X + 2.2, 0.52, 0);
   wallCap.castShadow = true;
   wallCap.receiveShadow = true;
+  scene.add(wallCap);
+
+  const yellowLineMat = new THREE.MeshStandardMaterial({ color: 0xf5b728, roughness: 0.65 });
