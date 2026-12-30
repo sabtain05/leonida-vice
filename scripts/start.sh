@@ -16,3 +16,6 @@ echo "  • Node API:      http://localhost:${PORT:-4000}/api/health"
 echo "  • Go Telemetry:  http://localhost:${GO_PORT:-8080}/health"
 echo "  • 3D Client:     http://localhost:5173"
 
+(cd "$ROOT_DIR/api-node" && npm start) &
+PIDS+=($!)
+
