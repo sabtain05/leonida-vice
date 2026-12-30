@@ -139,3 +139,6 @@ export default function App() {
       )}
     </div>
   );
+}
+
+const pillStyle: React.CSSProperties = {
