@@ -130,3 +130,6 @@ int main(int argc, char** argv) {
             if (i > 0) std::cout << ",";
             std::cout << "{\"col\":" << route[i].col << ",\"row\":" << route[i].row
                       << ",\"x\":" << world_x(route[i].col) << ",\"z\":" << world_z(route[i].row)
+                      << ",\"district\":\"" << district_for(route[i].col, route[i].row) << "\"}";
+        }
+        std::cout << "]}\n";
