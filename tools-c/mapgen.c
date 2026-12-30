@@ -34,3 +34,6 @@ int main(void) {
             double bx = x + block_size * 0.5;
             double bz = z + block_size * 0.5;
             double cw = (block_size - road_width) - 13.0;
+            double cd = (block_size - road_width) - 13.0;
+            int is_ocean_drive = bx > 140.0;
+            int is_downtown = (bx < 40.0 && bz < 60.0);
