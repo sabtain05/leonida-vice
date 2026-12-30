@@ -397,3 +397,6 @@ export class LeonidaEngine {
       hp: 180,
       driver: null,
       aiTimer: 0,
+      laneDir: 1
+    });
+    this.banner = { title: spec.name, sub: `${spec.category} DELIVERED`, timer: 2.2 };
