@@ -220,3 +220,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     upperArm.castShadow = true;
     shoulder.add(upperArm);
 
+    const elbow = new THREE.Group();
+    elbow.position.set(0, -0.3, 0);
+    shoulder.add(elbow);
