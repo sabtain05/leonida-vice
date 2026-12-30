@@ -55,3 +55,6 @@ export default function App() {
               <div style={{ background: 'rgba(10, 14, 24, 0.8)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,0.14)', borderRadius: 12, padding: '10px 14px', minWidth: 224, boxShadow: '0 8px 24px rgba(0,0,0,0.35)' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', fontWeight: 900 }}>
                   <span style={{ color: '#4ade80', fontSize: 20 }}>${hud.cash.toLocaleString()}</span>
+                  <span style={{ color: '#38bdf8', fontSize: 12, letterSpacing: '0.06em' }}>{hud.clock}</span>
+                </div>
+                <div style={{ textAlign: 'right', color: '#fbbf24', margin: '3px 0 6px', fontSize: 13, letterSpacing: 2 }}>
