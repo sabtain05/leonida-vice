@@ -49,3 +49,6 @@ int main(void) {
                 : (is_downtown ? "glass_skyscraper" : "coastal_tower");
 
             if (!first) printf(",");
+            first = 0;
+            printf("{\"x\":%.1f,\"z\":%.1f,\"w\":%.1f,\"d\":%.1f,\"h\":%.1f,\"district\":\"%s\",\"style\":\"%s\"",
+                   bx, bz, cw, cd, height, district, style);
