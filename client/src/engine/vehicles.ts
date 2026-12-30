@@ -178,3 +178,6 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
 
   const tireMat = new THREE.MeshStandardMaterial({ color: 0x14171d, roughness: 0.84, metalness: 0.06 });
   const rimMat = new THREE.MeshPhysicalMaterial({ color: 0xdbe4ef, metalness: 0.92, roughness: 0.16, clearcoat: 0.5 });
+  const discMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.85, roughness: 0.28 });
+  const caliperMat = new THREE.MeshStandardMaterial({ color: caliperColor, metalness: 0.45, roughness: 0.3 });
+
