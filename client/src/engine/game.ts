@@ -211,3 +211,6 @@ export class LeonidaEngine {
         wheelSpins: built.wheelSpins,
         frontSteerPivots: built.frontSteerPivots,
         brakeMat: built.brakeMat,
+        lightBar: built.lightBar,
+        x,
+        z,
