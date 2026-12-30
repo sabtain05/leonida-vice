@@ -280,3 +280,6 @@ mod tests {
             cx: 210.0,
             cz: 42.0,
             width: 47.0,
+            depth: 47.0,
+            height: 24.0,
+        };
