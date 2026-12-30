@@ -271,3 +271,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   const deck = new THREE.Mesh(new THREE.BoxGeometry(4.2, 0.22, 4.4), woodMat);
   deck.position.set(0, 3.1, 0);
   deck.castShadow = true;
+  deck.receiveShadow = true;
+  g.add(deck);
+
