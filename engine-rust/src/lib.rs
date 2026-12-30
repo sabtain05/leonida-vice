@@ -160,3 +160,6 @@ pub extern "C" fn integrate_drift_velocity(
 pub extern "C" fn compute_hypercar_gear(speed: f32, max_speed: f32) -> u8 {
     if max_speed <= 0.01 {
         return 1;
+    }
+    let ratio = clamp_f32(speed.abs() / max_speed, 0.0, 1.0);
+    let gear = (ratio * 6.0).ceil() as u8;
