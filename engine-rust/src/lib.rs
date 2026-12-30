@@ -73,3 +73,6 @@ pub extern "C" fn clamp_f32(v: f32, lo: f32, hi: f32) -> f32 {
 pub extern "C" fn resolve_circle_aabb(
     cx: f32,
     cy: f32,
+    radius: f32,
+    bx: f32,
+    by: f32,
