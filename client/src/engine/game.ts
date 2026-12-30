@@ -907,3 +907,6 @@ export class LeonidaEngine {
     mc.fillRect((BEACH_X - p.x) * sc, -mh, (WATER_X - BEACH_X) * sc, mh * 2);
     mc.fillStyle = '#0c6b94';
     mc.fillRect((WATER_X - p.x) * sc, -mh, mw, mh * 2);
+
+    mc.fillStyle = '#253147';
+    for (const b of this.world.buildings) {
