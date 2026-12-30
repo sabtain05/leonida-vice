@@ -106,3 +106,6 @@ pub extern "C" fn resolve_circle_aabb(
         }
         if (min_d - dt).abs() < 0.0001 {
             return Vec2 { x: cx, y: by - radius };
+        }
+        return Vec2 { x: cx, y: by + bh + radius };
+    }
