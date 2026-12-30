@@ -268,3 +268,6 @@ function createArtDecoTexture(base: string, trim: string, seed: number): THREE.C
 
 function createSoftShadowTexture(): THREE.CanvasTexture {
   const [c, g] = makeCanvas(128, 128);
+  const grad = g.createRadialGradient(64, 64, 12, 64, 64, 62);
+  grad.addColorStop(0, 'rgba(6, 9, 16, 0.72)');
+  grad.addColorStop(0.55, 'rgba(6, 9, 16, 0.36)');
