@@ -796,3 +796,6 @@ export class LeonidaEngine {
             this.scene.remove(pd.rig.root);
             this.peds.splice(j, 1);
             p.cash += 120;
+            p.wanted = Math.min(5, p.wanted + 1);
+            this.audio.playPickup();
+          }
