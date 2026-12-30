@@ -307,3 +307,6 @@ export class LeonidaEngine {
       wanted: 0,
       weaponIdx: 1,
       weapons: WEAPONS.map(w => ({ ...w })),
+      fireCd: 0,
+      car: null,
+      lastGear: 1
