@@ -388,3 +388,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     const slope = Math.max(0, 1 - t * 1.15) * 0.72 - Math.max(0, t - 0.78) * 1.6;
     bPos.setZ(i, slope);
   }
+  beachGeo.computeVertexNormals();
+  const beachMesh = new THREE.Mesh(beachGeo, sandMat);
+  beachMesh.rotation.x = -Math.PI / 2;
