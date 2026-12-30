@@ -64,3 +64,6 @@ app.get('/api/leaderboard', (_req, res) => {
   res.json({ leaderboard: scores });
 });
 
+app.get('/api/stats', (_req, res) => {
+  const scores = readScores();
+  const topCash = scores.reduce((m, s) => Math.max(m, s.cash || 0), 0);
