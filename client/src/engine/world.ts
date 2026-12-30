@@ -247,3 +247,6 @@ function createPalmTree(
   }
 
   group.add(crown);
+  group.position.set(x, 0, z);
+  return { group, crown };
+}
