@@ -88,3 +88,6 @@ async Task ShowFleetAsync()
             Console.WriteLine($"  Speed Record: {fleet.TopSpeed.Kmh} KM/H by {fleet.TopSpeed.Driver} ({fleet.TopSpeed.Vehicle})");
         }
         if (fleet?.Drivers == null || fleet.Drivers.Count == 0)
+        {
+            Console.WriteLine("  No active drivers connected right now.");
+            return;
