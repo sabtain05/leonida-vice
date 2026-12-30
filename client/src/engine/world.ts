@@ -712,3 +712,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const umbPoleGeo = new THREE.CylinderGeometry(0.05, 0.05, 2.4, 6);
   const umbTopGeo = new THREE.ConeGeometry(1.75, 0.65, 10);
   const loungerGeo = new THREE.BoxGeometry(0.85, 0.24, 2.1);
+  const loungerMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.6 });
+
+  for (let i = 0; i < 22; i++) {
