@@ -832,3 +832,6 @@ export class LeonidaEngine {
         this.audio.playMissionPass();
         this.banner = { title: 'CONTRACT COMPLETED', sub: `+$${this.mission.reward.toLocaleString()}`, timer: 2.8 };
       }
+      const targets: [number, number][] = [
+        [-168, -168],
+        [244, 168],
