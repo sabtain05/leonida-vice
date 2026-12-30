@@ -31,3 +31,6 @@ function configureRepeat(tex: THREE.CanvasTexture, rx: number, ry: number, srgb 
   return tex;
 }
 
+function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTexture } {
+  const [c, g] = makeCanvas(512, 512);
+  const [bc, bg] = makeCanvas(512, 512);
