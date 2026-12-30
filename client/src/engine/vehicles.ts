@@ -289,3 +289,6 @@ export function buildSculptedCar(
     bevelSegments: 3,
     steps: 1,
     bevelSize: 0.12,
+    bevelThickness: 0.12
+  });
+  bodyGeo.translate(0, 0, -0.97);
