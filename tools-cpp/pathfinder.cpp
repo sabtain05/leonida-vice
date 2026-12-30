@@ -118,3 +118,6 @@ int main(int argc, char** argv) {
         } else if (std::strcmp(argv[i], "--to") == 0 && i + 1 < argc) {
             goal = parse_pair(argv[++i], goal);
         }
+    }
+
+    auto route = find_vcpd_pursuit_route(start, goal);
