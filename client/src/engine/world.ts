@@ -262,3 +262,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   for (const px of [-1.5, 1.5]) {
     for (const pz of [-1.5, 1.5]) {
       const post = new THREE.Mesh(postGeo, woodMat);
+      post.position.set(px, 1.6, pz);
+      post.castShadow = true;
+      g.add(post);
