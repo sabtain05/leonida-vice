@@ -76,3 +76,6 @@ app.get('/api/stats', (_req, res) => {
     totalContracts,
     featuredHypercars: HYPERCARS.length
   });
+});
+
+app.post('/api/score', (req, res) => {
