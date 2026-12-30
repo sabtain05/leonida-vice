@@ -274,3 +274,6 @@ function createSoftShadowTexture(): THREE.CanvasTexture {
   grad.addColorStop(1, 'rgba(6, 9, 16, 0.0)');
   g.fillStyle = grad;
   g.fillRect(0, 0, 128, 128);
+  return new THREE.CanvasTexture(c);
+}
+
