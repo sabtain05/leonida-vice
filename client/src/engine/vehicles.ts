@@ -109,3 +109,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     accel: 50,
     profile: 'v8'
   },
+  {
+    id: 'vcpd',
+    name: 'VCPD Vice Interceptor',
