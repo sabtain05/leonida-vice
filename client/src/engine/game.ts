@@ -913,3 +913,6 @@ export class LeonidaEngine {
       mc.fillRect((b.x - b.w * 0.5 - p.x) * sc, (b.z - b.d * 0.5 - p.z) * sc, b.w * sc, b.d * sc);
     }
 
+    mc.fillStyle = '#38bdf8';
+    for (const c of this.cars) {
+      if (c === p.car) continue;
