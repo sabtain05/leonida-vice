@@ -283,3 +283,6 @@ export function createMaterialLibrary(): MaterialLibrary {
   return {
     asphaltMap: asphalt.map,
     asphaltBump: asphalt.bump,
+    sidewalkMap: createSidewalkTexture(),
+    sandMap: sand.map,
+    sandBump: sand.bump,
