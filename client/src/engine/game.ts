@@ -946,3 +946,6 @@ export class LeonidaEngine {
     const nearCar = !p.car ? this.findNearestCar(7.5) : null;
 
     let district = 'BRICKELL DOWNTOWN';
+    if (p.x >= BEACH_X - 2) district = 'VICE BEACH SHORELINE';
+    else if (p.x >= 165) district = 'OCEAN DRIVE';
+    else if (p.z > 80) district = 'PORT LEONIDA';
