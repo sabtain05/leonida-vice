@@ -175,3 +175,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     const brim = new THREE.Mesh(new THREE.CylinderGeometry(0.145, 0.145, 0.016, 14, 1, false, -0.9, 1.8), glassMat);
     brim.position.set(0, 0.085, 0.06);
     headGroup.add(capTop, brim);
+  }
+
+  if (app.hasSunglasses) {
