@@ -67,3 +67,6 @@ int main(void) {
     first = 1;
     for (int z = -310; z <= 310; z += 22) {
         double h = 10.5 + fabs(sin((double)z * 0.31)) * 4.5;
+        double lean_x = 1.4 + sin((double)z * 0.21) * 1.1;
+        double lean_z = cos((double)z * 0.17) * 0.9;
+        if (!first) printf(",");
