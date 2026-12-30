@@ -13,3 +13,6 @@ struct GridPos {
 };
 
 struct SearchNode {
+    int col;
+    int row;
+    int dir;
