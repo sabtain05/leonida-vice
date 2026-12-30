@@ -187,3 +187,6 @@ pub extern "C" fn step_hypercar_physics(
     let braking = (throttle < 0.0 && state.speed > 1.5) || is_drifting;
 
     if throttle > 0.0 {
+        let ratio = clamp_f32(state.speed.abs() / spec.max_speed.max(1.0), 0.0, 1.0);
+        let drag_factor = 1.0 - ratio * clamp_f32(spec.aero_drag, 0.1, 0.85);
+        state.speed = clamp_f32(
