@@ -823,3 +823,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
     if (!pmremGen) pmremGen = new THREE.PMREMGenerator(renderer);
     if (envRT) envRT.dispose();
+    const skyScene = new THREE.Scene();
+    const envSky = new Sky();
+    envSky.scale.setScalar(100);
