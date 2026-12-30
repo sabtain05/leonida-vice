@@ -571,3 +571,6 @@ export class LeonidaEngine {
       if (!pd.isCop && Math.hypot(pd.x - ox, pd.z - oz) < 38) {
         pd.fleeTimer = 6.5;
         pd.targetAngle = Math.atan2(pd.x - ox, pd.z - oz);
+      }
+    }
+  }
