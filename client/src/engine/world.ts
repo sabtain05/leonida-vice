@@ -397,3 +397,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const oceanUniforms = {
     uTime: { value: 0 },
+    uSunDir: { value: new THREE.Vector3(0.6, 0.35, -0.5).normalize() },
+    uShallow: { value: new THREE.Color(0x1cb5b8) },
+    uDeep: { value: new THREE.Color(0x0b4c70) },
