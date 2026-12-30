@@ -454,3 +454,6 @@ export class LeonidaEngine {
     this.mouseDown = false;
     this.orbiting = false;
   };
+
+  private onMouseMove = (e: MouseEvent): void => {
+    if (!this.orbiting || this.paused) return;
