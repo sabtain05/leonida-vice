@@ -328,3 +328,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   g.add(stripe);
 
   const deck = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.2, 12.2), teakMat);
+  deck.position.set(0, 1.85, -1.4);
+  g.add(deck);
+
