@@ -313,3 +313,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   const hullShape = new THREE.Shape();
   hullShape.moveTo(-2.6, -8.5);
   hullShape.lineTo(2.6, -8.5);
+  hullShape.quadraticCurveTo(3.0, 2.0, 0, 10.5);
+  hullShape.quadraticCurveTo(-3.0, 2.0, -2.6, -8.5);
+
