@@ -82,3 +82,6 @@ export class LeonidaEngine {
 
   private cars: CarRig[] = [];
   private peds: PedestrianEnt[] = [];
+  private bullets: BulletEnt[] = [];
+  private particles: ParticleEnt[] = [];
+  private playerRig!: HumanRig;
