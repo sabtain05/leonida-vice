@@ -70,3 +70,6 @@ export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: b
     shirtColor: isBeach ? SHIRT_PALETTE[(seed * 3) % SHIRT_PALETTE.length] : SHIRT_PALETTE[(seed * 7) % SHIRT_PALETTE.length],
     pantsColor: isBeach ? 0x0284c7 : PANTS_PALETTE[(seed * 5) % PANTS_PALETTE.length],
     shoeColor: seed % 2 === 0 ? 0xf8fafc : 0x1e293b,
+    hairColor: HAIR_PALETTE[(seed * 11) % HAIR_PALETTE.length],
+    hasSunglasses: seed % 3 === 0 || isBeach,
+    longHair: seed % 2 === 1,
