@@ -205,3 +205,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
   const cols = 8;
   const rows = 20;
   const cw = 512 / cols;
+  const rh = 1024 / rows;
+
+  for (let r = 0; r < rows; r++) {
