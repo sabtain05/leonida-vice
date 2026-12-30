@@ -526,3 +526,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         map,
         roughness: 0.18,
         metalness: 0.62,
+        envMapIntensity: 1.45
+      })
+  );
