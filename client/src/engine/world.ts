@@ -799,3 +799,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
     oceanUniforms.uSunDir.value.copy(sunDir).normalize();
     oceanUniforms.uShallow.value.setHex(preset.waterShallow);
+    oceanUniforms.uDeep.value.setHex(preset.waterDeep);
+    oceanUniforms.uSunColor.value.setHex(preset.sunColor);
+
