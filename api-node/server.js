@@ -52,3 +52,6 @@ app.get('/api/health', (_req, res) => {
 });
 
 app.get('/api/hypercars', (_req, res) => {
+  res.json({ count: HYPERCARS.length, hypercars: HYPERCARS });
+});
+
