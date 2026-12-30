@@ -904,3 +904,6 @@ export class LeonidaEngine {
     mc.translate(mw * 0.5, mh * 0.5);
 
     mc.fillStyle = '#c5b089';
+    mc.fillRect((BEACH_X - p.x) * sc, -mh, (WATER_X - BEACH_X) * sc, mh * 2);
+    mc.fillStyle = '#0c6b94';
+    mc.fillRect((WATER_X - p.x) * sc, -mh, mw, mh * 2);
