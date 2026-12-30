@@ -478,3 +478,6 @@ export class LeonidaEngine {
     }
     return best;
   }
+
+  private toggleVehicle(): void {
+    const p = this.player;
