@@ -223,3 +223,6 @@ function createPalmTree(
 
   const trunk = new THREE.Mesh(tube, barkMat);
   trunk.castShadow = true;
+  trunk.receiveShadow = true;
+  group.add(trunk);
+
