@@ -136,3 +136,6 @@ int main(int argc, char** argv) {
         return 0;
     }
 
+    std::cout << "VCPD Interceptor Pursuit Route (" << route.size() << " intersections, "
+              << total_meters << "m):\n";
+    for (size_t i = 0; i < route.size(); ++i) {
