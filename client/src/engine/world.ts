@@ -352,3 +352,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
 export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): FloridaWorld {
   const buildings: BuildingBox[] = [];
   const palmCrowns: THREE.Object3D[] = [];
+  const yachts: { group: THREE.Group; baseY: number; phase: number }[] = [];
+  const lampGlows: THREE.Mesh[] = [];
+  const neonSigns: THREE.MeshStandardMaterial[] = [];
