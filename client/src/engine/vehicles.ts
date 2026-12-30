@@ -391,3 +391,6 @@ export function buildSculptedCar(
   const grille = new THREE.Mesh(new THREE.BoxGeometry(1.52, 0.22, 0.14), carbonMat);
   grille.position.set(0, 0.44, 2.66);
   bodyGroup.add(grille);
+
+  for (const hx of [-0.74, 0.74]) {
+    const hl = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.1, 0.18), drlMat);
