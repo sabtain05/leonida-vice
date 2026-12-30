@@ -694,3 +694,6 @@ export class LeonidaEngine {
       if (c.lightBar) {
         const fl = Math.sin(this.worldTime * 16) > 0;
         c.lightBar[0].emissiveIntensity = fl ? 4.5 : 0.2;
+        c.lightBar[1].emissiveIntensity = fl ? 0.2 : 4.5;
+      }
+      if (!c.driver) continue;
