@@ -40,3 +40,6 @@ bash scripts/setup.sh
 bash scripts/start.sh
 ```
 
+### Run Polyglot Tools Individually
+```bash
+# Rust 3D physics tests
