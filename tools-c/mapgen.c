@@ -70,3 +70,6 @@ int main(void) {
         double lean_x = 1.4 + sin((double)z * 0.21) * 1.1;
         double lean_z = cos((double)z * 0.17) * 0.9;
         if (!first) printf(",");
+        first = 0;
+        printf("{\"x\":%.1f,\"z\":%d,\"h\":%.2f,\"leanX\":%.2f,\"leanZ\":%.2f}",
+               beach_x + 5.5, z, h, lean_x, lean_z);
