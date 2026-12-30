@@ -10,3 +10,6 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 - **Living Florida Crowd**: Smooth articulated 3D human pedestrians, boardwalk joggers, beachgoers, and VCPD patrols with natural walk/sprint/flee animations.
 - **Cinematic Third-Person Camera & Audio**: Smooth chase/wide/hood camera modes, right-drag orbit, dynamic high-speed FOV, and procedural Web Audio V10/V8/SUV/diesel engine & ocean synthesizer.
 
+## Controls
+| Key | Action |
+|---|---|
