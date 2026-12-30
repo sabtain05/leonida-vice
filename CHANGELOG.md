@@ -37,3 +37,4 @@ All notable changes to Leonida Vice will be documented in this file.
 - C++17 pursuit A* pathfinder (`tools-cpp/`)
 - C# (.NET 8) leaderboard admin CLI (`tools-csharp/`)
 - Cross-platform setup and launch shell scripts (`scripts/`)
+- Vercel production deployment configuration (`vercel.json`)
