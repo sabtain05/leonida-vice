@@ -829,3 +829,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     Object.keys(uniforms).forEach(k => {
       envSky.material.uniforms[k].value = uniforms[k].value;
     });
+    skyScene.add(envSky);
+    envRT = pmremGen.fromScene(skyScene, 0.04);
+    sc.environment = envRT.texture;
