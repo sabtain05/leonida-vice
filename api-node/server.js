@@ -49,3 +49,6 @@ app.get('/api/health', (_req, res) => {
     world: 'Florida 3D Open World',
     uptime: Math.round(process.uptime())
   });
+});
+
+app.get('/api/hypercars', (_req, res) => {
