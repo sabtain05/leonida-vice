@@ -418,3 +418,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         vWave = w1 + w2;
         vWorldPos = wp.xyz;
         gl_Position = projectionMatrix * viewMatrix * wp;
+      }
+    `,
+    fragmentShader: `
