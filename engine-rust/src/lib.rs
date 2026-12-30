@@ -112,3 +112,6 @@ pub extern "C" fn resolve_circle_aabb(
     Vec2 { x: cx, y: cy }
 }
 
+#[no_mangle]
+pub extern "C" fn resolve_entity_building_3d(
+    ex: f32,
