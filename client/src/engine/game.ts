@@ -565,3 +565,6 @@ export class LeonidaEngine {
         dmg: w.dmg
       });
     }
+
+    // Startle nearby Florida pedestrians when shots are fired
+    for (const pd of this.peds) {
