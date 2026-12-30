@@ -10,3 +10,6 @@ const DATA_FILE = path.resolve(process.cwd(), 'leaderboard.json');
 const HYPERCARS = [
   { id: 'chiron', name: 'Truffade Veyra Chiron', category: 'HYPERCAR • W16', topSpeedKmh: 373, accel: 64, style: 'hypercar', color: '#0b4fd6' },
   { id: 'revuelto', name: 'Pegassi Revuelto SVJ', category: 'HYPERCAR • V12', topSpeedKmh: 359, accel: 62, style: 'track', color: '#ff5a00' },
+  { id: 'jesko', name: 'Overflod Jesko Absolut', category: 'MEGACAR • V8 TT', topSpeedKmh: 386, accel: 66, style: 'hypercar', color: '#d8e0eb' },
+  { id: 'sf90', name: 'Grotti SF90 Stradale', category: 'SUPERCAR • HYBRID V8', topSpeedKmh: 338, accel: 58, style: 'supercar', color: '#dc1428' },
+  { id: 'p1gtr', name: 'Progen P1 GTR', category: 'HYPERCAR • TRACK', topSpeedKmh: 352, accel: 60, style: 'track', color: '#10b981' },
