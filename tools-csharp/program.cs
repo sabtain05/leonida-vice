@@ -10,3 +10,6 @@ Console.WriteLine("================================================");
 Console.WriteLine("   LEONIDA VICE — FLORIDA 3D OPERATIONS CLI");
 Console.WriteLine("================================================");
 
+switch (command)
+{
+    case "leaderboard":
