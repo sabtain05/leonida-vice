@@ -94,3 +94,6 @@ pub extern "C" fn resolve_circle_aabb(
             };
         }
         let dl = cx - bx;
+        let dr = (bx + bw) - cx;
+        let dt = cy - by;
+        let db = (by + bh) - cy;
