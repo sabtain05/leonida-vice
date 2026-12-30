@@ -769,3 +769,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   ringMesh.rotation.x = Math.PI / 2;
   const beamMesh = new THREE.Mesh(
     new THREE.CylinderGeometry(4.8, 5.4, 24, 24, 1, true),
+    new THREE.MeshBasicMaterial({ color: 0xffb800, transparent: true, opacity: 0.18, side: THREE.DoubleSide, depthWrite: false })
+  );
+  beamMesh.position.y = 12;
