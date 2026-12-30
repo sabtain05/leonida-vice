@@ -112,3 +112,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'vcpd',
     name: 'VCPD Vice Interceptor',
+    category: 'PURSUIT • HYPER',
+    style: 'police',
+    color: 0x0f172a,
