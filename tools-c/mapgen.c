@@ -28,3 +28,6 @@ int main(void) {
     printf("\"buildings\":[");
     int first = 1;
     int idx = 0;
+    for (int x = -336; x < beach_x - 42; x += block_size) {
+        for (int z = -336; z < 294; z += block_size) {
+            idx++;
