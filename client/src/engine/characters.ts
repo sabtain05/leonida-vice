@@ -127,3 +127,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
       new THREE.TorusGeometry(0.082, 0.02, 8, 14),
       new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.6 })
     );
+    collar.rotation.x = Math.PI / 2;
+    collar.position.set(0, 1.49, 0.01);
+    bodyPivot.add(collar);
