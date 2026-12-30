@@ -547,3 +547,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       const bw = BLOCK - ROAD;
       const bd = BLOCK - ROAD;
 
+      const pad = new THREE.Mesh(new THREE.BoxGeometry(bw, 0.34, bd), sidewalkMat);
+      pad.position.set(bx, 0.17, bz);
+      pad.receiveShadow = true;
