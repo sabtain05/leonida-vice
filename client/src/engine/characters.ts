@@ -193,3 +193,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     thigh.castShadow = true;
     hip.add(thigh);
 
+    const knee = new THREE.Group();
+    knee.position.set(0, -0.42, 0);
+    hip.add(knee);
