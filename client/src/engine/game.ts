@@ -49,3 +49,6 @@ interface ParticleEnt {
   maxLife: number;
   grow: number;
 }
+
+export class LeonidaEngine {
+  private containerCanvas: HTMLCanvasElement;
