@@ -469,3 +469,6 @@ export function buildSculptedCar(
     wheelSpins.push(w.spin);
     if (isFront) frontSteerPivots.push(w.pivot);
   }
+
+  scene.add(root);
+  return { mesh: root, bodyGroup, wheelSpins, frontSteerPivots, brakeMat, lightBar };
