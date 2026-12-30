@@ -40,3 +40,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 	pursuitRec := httptest.NewRecorder()
 	mux.ServeHTTP(pursuitRec, pursuitReq)
 	var pursuits struct {
+		Pursuits []Telemetry `json:"pursuits"`
+	}
+	if err := json.Unmarshal(pursuitRec.Body.Bytes(), &pursuits); err != nil {
