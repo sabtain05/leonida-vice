@@ -778,3 +778,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   let pmremGen: THREE.PMREMGenerator | null = null;
   let envRT: THREE.WebGLRenderTarget | null = null;
+
+  const applyTimePreset = (
+    preset: TimePreset,
