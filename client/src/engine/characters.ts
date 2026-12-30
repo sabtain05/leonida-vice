@@ -253,3 +253,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
   const leftLeg = makeLeg(-0.115);
   const rightLeg = makeLeg(0.115);
+  const leftArm = makeArm(-0.275, false);
+  const rightArm = makeArm(0.275, Boolean(app.hasGun));
+
