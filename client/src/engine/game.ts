@@ -145,3 +145,6 @@ export class LeonidaEngine {
 
     this.sunLight = new THREE.DirectionalLight(0xffb878, 2.05);
     this.sunLight.castShadow = true;
+    this.sunLight.shadow.mapSize.set(1024, 1024);
+    this.sunLight.shadow.camera.near = 10;
+    this.sunLight.shadow.camera.far = 420;
