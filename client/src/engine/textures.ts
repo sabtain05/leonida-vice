@@ -199,3 +199,6 @@ function createCarbonTexture(): THREE.CanvasTexture {
 }
 
 function createGlassTowerTexture(tint: string, warmTone: string, seed: number): THREE.CanvasTexture {
+  const [c, g] = makeCanvas(512, 1024);
+  g.fillStyle = '#1d2633';
+  g.fillRect(0, 0, 512, 1024);
