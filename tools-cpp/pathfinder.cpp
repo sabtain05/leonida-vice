@@ -19,3 +19,6 @@ struct SearchNode {
     double g;
     double f;
     bool operator>(const SearchNode& other) const { return f > other.f; }
+};
+
+static constexpr int COLS = 8;
