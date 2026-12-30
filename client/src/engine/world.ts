@@ -556,3 +556,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       const isDowntown = bx < 40 && bz < 60;
       const cw = bw - 13;
       const cd = bd - 13;
+
+      if (isOceanDrive) {
+        const h = 15 + ((blockIdx * 7) % 14);
