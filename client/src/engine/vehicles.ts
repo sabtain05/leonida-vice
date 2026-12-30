@@ -445,3 +445,6 @@ export function buildSculptedCar(
     map: mats.softShadowMap,
     transparent: true,
     opacity: 0.78,
+    depthWrite: false
+  });
+  const contactShadow = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 6.4), shadowMat);
