@@ -745,3 +745,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     for (const pz of [62.2, 67.8]) {
       const pile = new THREE.Mesh(pilingGeo, pierMat);
       pile.position.set(px, 0.4, pz);
+      scene.add(pile);
+    }
+  }
