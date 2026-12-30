@@ -55,3 +55,6 @@ app.get('/api/hypercars', (_req, res) => {
   res.json({ count: HYPERCARS.length, hypercars: HYPERCARS });
 });
 
+app.get('/api/districts', (_req, res) => {
+  res.json({ count: FLORIDA_DISTRICTS.length, districts: FLORIDA_DISTRICTS });
+});
