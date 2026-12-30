@@ -190,3 +190,6 @@ export class LeonidaEngine {
     this.cars = [];
     this.peds = [];
     this.bullets = [];
+    this.particles = [];
+
+    const spawnCar = (
