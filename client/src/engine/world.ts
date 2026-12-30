@@ -151,3 +151,6 @@ export interface FloridaWorld {
   updateWorld: (time: number) => void;
 }
 
+function createNeonSignTexture(text: string, color: string): THREE.CanvasTexture {
+  const c = document.createElement('canvas');
+  c.width = 256;
