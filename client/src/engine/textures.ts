@@ -151,3 +151,6 @@ function createPalmBarkTexture(): THREE.CanvasTexture {
 function createPalmFrondTexture(): THREE.CanvasTexture {
   const [c, g] = makeCanvas(256, 512);
   g.clearRect(0, 0, 256, 512);
+  g.strokeStyle = '#3f7d2f';
+  g.lineWidth = 7;
+  g.beginPath();
