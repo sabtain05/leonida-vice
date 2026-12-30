@@ -316,3 +316,6 @@ export class LeonidaEngine {
     this.camPos.set(this.player.x, 3.2, this.player.z - 6.5);
     this.camLook.set(this.player.x, 1.5, this.player.z + 6);
     this.gameOver = false;
+    this.missionsDone = 0;
+    this.emitHud();
+  }
