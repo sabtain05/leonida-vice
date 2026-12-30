@@ -46,3 +46,6 @@ bash scripts/start.sh
 cd engine-rust && cargo test
 
 # Go 3D telemetry tests
+cd server-go && go test ./...
+
+# C 3D Florida map generator
