@@ -637,3 +637,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
           const spire = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.55, 14, 8), chromeMat);
           spire.position.set(bx, 6.8 + baseH + upperH + 7.5, bz);
           scene.add(spire);
+          const bMat = new THREE.MeshBasicMaterial({ color: 0xff2244 });
+          beaconLights.push(bMat);
+          const beacon = new THREE.Mesh(new THREE.SphereGeometry(0.45, 8, 8), bMat);
