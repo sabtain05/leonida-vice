@@ -127,3 +127,6 @@ export class LeonidaEngine {
 
     this.renderer = new THREE.WebGLRenderer({
       canvas,
+      antialias: true,
+      powerPreference: 'high-performance'
+    });
