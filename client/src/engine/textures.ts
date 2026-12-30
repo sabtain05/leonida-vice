@@ -184,3 +184,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
 
 function createCarbonTexture(): THREE.CanvasTexture {
   const [c, g] = makeCanvas(64, 64);
+  g.fillStyle = '#15181e';
+  g.fillRect(0, 0, 64, 64);
+  for (let y = 0; y < 64; y += 8) {
