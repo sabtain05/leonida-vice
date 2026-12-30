@@ -34,3 +34,6 @@ export interface TimePreset {
   hemiIntensity: number;
   exposure: number;
   waterShallow: number;
+  waterDeep: number;
+  isNight: boolean;
+}
