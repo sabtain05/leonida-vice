@@ -13,3 +13,6 @@ const HYPERCARS = [
   { id: 'jesko', name: 'Overflod Jesko Absolut', category: 'MEGACAR • V8 TT', topSpeedKmh: 386, accel: 66, style: 'hypercar', color: '#d8e0eb' },
   { id: 'sf90', name: 'Grotti SF90 Stradale', category: 'SUPERCAR • HYBRID V8', topSpeedKmh: 338, accel: 58, style: 'supercar', color: '#dc1428' },
   { id: 'p1gtr', name: 'Progen P1 GTR', category: 'HYPERCAR • TRACK', topSpeedKmh: 352, accel: 60, style: 'track', color: '#10b981' },
+  { id: 'gt3rs', name: 'Pfister Comet GT3 RS', category: 'SUPERCAR • FLAT-6', topSpeedKmh: 324, accel: 56, style: 'track', color: '#facc15' },
+  { id: 'portofino', name: 'Enus Vice Spyder', category: 'LUXURY • DROP-TOP', topSpeedKmh: 304, accel: 50, style: 'convertible', color: '#ec4899' },
+  { id: 'vcpd', name: 'VCPD Vice Interceptor', category: 'PURSUIT • HYPER', topSpeedKmh: 352, accel: 62, style: 'police', color: '#0f172a' }
