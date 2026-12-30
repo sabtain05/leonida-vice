@@ -157,3 +157,6 @@ const btnStyle: React.CSSProperties = {
   background: 'rgba(10, 14, 24, 0.82)',
   backdropFilter: 'blur(8px)',
   border: '1px solid rgba(255,255,255,0.18)',
+  color: '#f8fafc',
+  borderRadius: 9,
+  padding: '6px 11px',
