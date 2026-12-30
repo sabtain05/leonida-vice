@@ -76,3 +76,6 @@ async Task ShowHypercarsAsync()
         Console.WriteLine($"Unable to fetch hypercars from {apiBase}: {ex.Message}");
     }
 }
+
+async Task ShowFleetAsync()
+{
