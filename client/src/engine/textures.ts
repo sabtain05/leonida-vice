@@ -154,3 +154,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
   g.strokeStyle = '#3f7d2f';
   g.lineWidth = 7;
   g.beginPath();
+  g.moveTo(128, 508);
+  g.quadraticCurveTo(128, 250, 128, 12);
+  g.stroke();
