@@ -208,3 +208,6 @@ export class LeonidaEngine {
         spec,
         mesh: built.mesh,
         bodyGroup: built.bodyGroup,
+        wheelSpins: built.wheelSpins,
+        frontSteerPivots: built.frontSteerPivots,
+        brakeMat: built.brakeMat,
