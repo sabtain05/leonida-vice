@@ -526,3 +526,6 @@ export class LeonidaEngine {
   private spawnParticle(x: number, y: number, z: number, vx: number, vy: number, vz: number, color: number, life: number, grow: number, isFlame = false): void {
     if (this.particles.length > 90) return;
     const mat = new THREE.MeshBasicMaterial({
+      color,
+      transparent: true,
+      opacity: isFlame ? 0.92 : 0.45,
