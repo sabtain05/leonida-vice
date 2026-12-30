@@ -40,3 +40,6 @@ int main(void) {
 
             double height = is_ocean_drive
                 ? (15.0 + (double)((idx * 7) % 14))
+                : (is_downtown ? (44.8 + (double)((idx * 17) % 44)) : (28.8 + (double)((idx * 13) % 24)));
+            const char *district = is_ocean_drive
+                ? "OCEAN DRIVE"
