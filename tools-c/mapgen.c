@@ -52,3 +52,6 @@ int main(void) {
             first = 0;
             printf("{\"x\":%.1f,\"z\":%.1f,\"w\":%.1f,\"d\":%.1f,\"h\":%.1f,\"district\":\"%s\",\"style\":\"%s\"",
                    bx, bz, cw, cd, height, district, style);
+            if (is_ocean_drive) {
+                printf(",\"neonSign\":\"%s\",\"neonColor\":\"%s\"",
+                       hotel_names[idx % 6], neon_colors[idx % 5]);
