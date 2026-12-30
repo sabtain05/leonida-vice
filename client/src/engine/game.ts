@@ -637,3 +637,6 @@ export class LeonidaEngine {
         w.rotation.x += c.speed * dt * 1.15;
       });
 
+      p.x = c.x;
+      p.z = c.z;
+      p.angle = c.angle;
