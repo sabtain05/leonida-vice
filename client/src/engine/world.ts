@@ -403,3 +403,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     uSunColor: { value: new THREE.Color(0xffd2a0) }
   };
 
+  const oceanMat = new THREE.ShaderMaterial({
+    uniforms: oceanUniforms,
+    vertexShader: `
