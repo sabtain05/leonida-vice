@@ -289,3 +289,6 @@ mod tests {
 
     #[test]
     fn hypercar_accelerates_shifts_gears_and_triggers_backfire() {
+        let spec = HypercarSpec {
+            max_speed: 108.0,
+            accel: 64.0,
