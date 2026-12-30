@@ -40,3 +40,6 @@ function readScores() {
 function writeScores(scores) {
   fs.writeFileSync(DATA_FILE, JSON.stringify(scores, null, 2), 'utf8');
 }
+
+app.get('/api/health', (_req, res) => {
+  res.json({
