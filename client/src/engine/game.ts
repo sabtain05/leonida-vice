@@ -391,3 +391,6 @@ export class LeonidaEngine {
       lightBar: built.lightBar,
       x: sx,
       z: sz,
+      angle: p.angle,
+      speed: 0,
+      steerAngle: 0,
