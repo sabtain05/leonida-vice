@@ -94,3 +94,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		h.topVehicle = t.Vehicle
 	}
 	h.mu.Unlock()
+	return t
+}
+
