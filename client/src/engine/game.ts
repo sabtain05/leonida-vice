@@ -220,3 +220,6 @@ export class LeonidaEngine {
         hp: 180,
         driver,
         aiTimer: 2 + Math.random() * 4,
+        laneDir
+      });
+    };
