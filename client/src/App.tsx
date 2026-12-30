@@ -133,3 +133,6 @@ export default function App() {
               style={{ width: '100%', marginTop: 18, padding: 14, border: 'none', borderRadius: 12, background: 'linear-gradient(90deg,#f43f5e,#f97316)', color: '#fff', fontWeight: 900, fontSize: 15, letterSpacing: '0.08em', cursor: 'pointer', boxShadow: '0 10px 24px rgba(244,63,94,0.35)' }}
             >
               {hud.gameOver ? 'RESPAWN AT VICE BEACH' : 'ENTER LEONIDA'}
+            </button>
+          </div>
+        </div>
