@@ -619,3 +619,6 @@ export class LeonidaEngine {
       }
 
       c.x = Math.max(-335, Math.min(WATER_X - 4, c.x + Math.sin(c.angle) * c.speed * dt));
+      c.z = Math.max(-335, Math.min(335, c.z + Math.cos(c.angle) * c.speed * dt));
+
+      if (this.resolveBuildings(c, 2.4)) {
