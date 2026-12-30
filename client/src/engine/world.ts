@@ -766,3 +766,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     new THREE.TorusGeometry(5.6, 0.32, 12, 40),
     new THREE.MeshBasicMaterial({ color: 0xffb800 })
   );
+  ringMesh.rotation.x = Math.PI / 2;
+  const beamMesh = new THREE.Mesh(
+    new THREE.CylinderGeometry(4.8, 5.4, 24, 24, 1, true),
