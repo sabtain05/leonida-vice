@@ -217,3 +217,6 @@ pub extern "C" fn step_hypercar_physics(
     state.steer_angle += (target_steer - state.steer_angle) * clamp_f32(11.0 * safe_dt, 0.0, 1.0);
 
     if state.speed.abs() > 1.0 {
+        let steer_scale = clamp_f32(state.speed.abs() / 14.0, 0.0, 1.0);
+        let turn_rate = if is_drifting {
+            spec.drift_rate
