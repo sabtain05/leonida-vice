@@ -451,3 +451,6 @@ export class LeonidaEngine {
   };
 
   private onMouseUp = (): void => {
+    this.mouseDown = false;
+    this.orbiting = false;
+  };
