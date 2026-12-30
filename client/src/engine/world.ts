@@ -100,3 +100,6 @@ export const TIME_PRESETS: TimePreset[] = [
     exposure: 0.95,
     waterShallow: 0x093b52,
     waterDeep: 0x041628,
+    isNight: true
+  },
+  {
