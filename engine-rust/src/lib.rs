@@ -172,3 +172,6 @@ pub extern "C" fn compute_hypercar_gear(speed: f32, max_speed: f32) -> u8 {
     }
 }
 
+#[no_mangle]
+pub extern "C" fn step_hypercar_physics(
+    mut state: HypercarState,
