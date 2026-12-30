@@ -736,3 +736,6 @@ export class LeonidaEngine {
           if (Math.random() < 0.22) {
             pd.idleTimer = 1.8 + Math.random() * 2.8;
           } else {
+            pd.targetAngle += (Math.random() - 0.5) * 1.35;
+          }
+          pd.aiTimer = 3.2 + Math.random() * 4.5;
