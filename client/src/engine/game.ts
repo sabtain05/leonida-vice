@@ -343,3 +343,6 @@ export class LeonidaEngine {
     this.renderer.dispose();
   }
 
+  public setPaused(v: boolean): void {
+    this.audio.init();
+    if (!v && this.gameOver) {
