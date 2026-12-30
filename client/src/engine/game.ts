@@ -349,3 +349,6 @@ export class LeonidaEngine {
       this.player.hp = 100;
       this.player.armor = 75;
       this.player.wanted = 0;
+      this.player.x = 248;
+      this.player.z = 4;
+      this.player.car = null;
