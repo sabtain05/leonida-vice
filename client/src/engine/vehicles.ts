@@ -454,3 +454,6 @@ export function buildSculptedCar(
 
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
+  const wheelPositions: [number, number, boolean][] = [
+    [-1.08, 1.52, true],
+    [1.08, 1.52, true],
