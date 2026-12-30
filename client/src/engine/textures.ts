@@ -304,3 +304,6 @@ export function createMaterialLibrary(): MaterialLibrary {
       createArtDecoTexture('#ede6dc', '#0ea5e9', 5),
       createArtDecoTexture('#e5ddd0', '#f59e0b', 6)
     ],
+    softShadowMap: createSoftShadowTexture()
+  };
+}
