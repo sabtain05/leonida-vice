@@ -652,3 +652,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const frondMat = new THREE.MeshStandardMaterial({
     map: mats.palmFrondMap,
     alphaTest: 0.38,
+    side: THREE.DoubleSide,
+    roughness: 0.62
+  });
