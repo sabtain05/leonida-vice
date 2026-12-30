@@ -259,3 +259,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   const sc = app.heightScale ?? 1.0;
   root.scale.setScalar(sc);
   scene.add(root);
+
+  return {
+    root,
