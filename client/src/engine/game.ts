@@ -787,3 +787,6 @@ export class LeonidaEngine {
         continue;
       }
       for (let j = this.peds.length - 1; j >= 0; j--) {
+        const pd = this.peds[j];
+        if (Math.hypot(b.x - pd.x, b.z - pd.z) < 0.95) {
+          pd.hp -= b.dmg;
