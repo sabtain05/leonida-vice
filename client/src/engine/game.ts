@@ -256,3 +256,6 @@ export class LeonidaEngine {
       const isBeach = !isCop && i % 3 === 0;
       const app = randomFloridaAppearance(i + 3, isCop, isBeach);
       const rig = buildHumanRig(this.scene, app);
+
+      let px: number;
+      let pz: number;
