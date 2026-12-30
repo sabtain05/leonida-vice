@@ -139,3 +139,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 			return
 		}
 		_ = json.NewEncoder(w).Encode(map[string]any{"active": hub.activePlayers()})
+	}))
+
+	mux.HandleFunc("/api/fleet", withCORS(func(w http.ResponseWriter, _ *http.Request) {
