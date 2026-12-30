@@ -262,3 +262,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
   return {
     root,
+    bodyPivot,
+    headGroup,
+    leftHip: leftLeg.hip,
