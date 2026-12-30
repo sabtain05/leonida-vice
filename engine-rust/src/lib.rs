@@ -121,3 +121,6 @@ pub extern "C" fn resolve_entity_building_3d(
 ) -> Vec2 {
     let half_w = b.width * 0.5 + radius;
     let half_d = b.depth * 0.5 + radius;
+    let dx = ex - b.cx;
+    let dz = ez - b.cz;
+    if dx.abs() < half_w && dz.abs() < half_d {
