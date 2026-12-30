@@ -187,3 +187,6 @@ function buildCurvedPalmFrondGeometry(): THREE.PlaneGeometry {
     pos.setXYZ(i, x, archY + vFold, archZ);
   }
   geo.computeVertexNormals();
+  return geo;
+}
+
