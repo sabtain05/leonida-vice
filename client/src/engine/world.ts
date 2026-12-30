@@ -784,3 +784,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     renderer: THREE.WebGLRenderer,
     sc: THREE.Scene,
     sunLight: THREE.DirectionalLight,
+    hemiLight: THREE.HemisphereLight
+  ) => {
+    const uniforms = sky.material.uniforms;
