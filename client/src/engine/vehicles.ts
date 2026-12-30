@@ -451,3 +451,6 @@ export function buildSculptedCar(
   contactShadow.rotation.x = -Math.PI / 2;
   contactShadow.position.y = 0.035;
   root.add(contactShadow);
+
+  const wheelSpins: THREE.Object3D[] = [];
+  const frontSteerPivots: THREE.Object3D[] = [];
