@@ -139,3 +139,6 @@ export class LeonidaEngine {
 
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(58, 16 / 9, 0.35, 1600);
+
+    this.hemiLight = new THREE.HemisphereLight(0xffcaa0, 0x352e3f, 0.68);
+    this.scene.add(this.hemiLight);
