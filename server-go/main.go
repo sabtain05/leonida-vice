@@ -133,3 +133,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 			if err := json.NewDecoder(r.Body).Decode(&t); err != nil {
 				http.Error(w, `{"error":"invalid payload"}`, http.StatusBadRequest)
 				return
+			}
+			saved := hub.record(t)
+			_ = json.NewEncoder(w).Encode(map[string]any{"ok": true, "telemetry": saved})
