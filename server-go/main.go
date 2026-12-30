@@ -184,3 +184,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 	return mux
 }
 
+func main() {
+	hub := newHub()
+	port := os.Getenv("GO_PORT")
