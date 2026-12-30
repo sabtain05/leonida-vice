@@ -13,3 +13,6 @@ pub struct Vec3 {
     pub z: f32,
 }
 
+#[repr(C)]
+#[derive(Clone, Copy, Debug)]
+pub struct Aabb {
