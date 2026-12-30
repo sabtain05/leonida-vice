@@ -256,3 +256,6 @@ pub extern "C" fn step_hypercar_physics(
     state
 }
 
+#[no_mangle]
+pub extern "C" fn sample_ocean_wave(world_x: f32, world_z: f32, time: f32) -> f32 {
+    let w1 = (world_z * 0.075 + time * 1.45 + world_x * 0.04).sin() * 0.24;
