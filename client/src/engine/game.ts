@@ -784,3 +784,6 @@ export class LeonidaEngine {
       if (b.life <= 0) {
         this.scene.remove(b.mesh);
         this.bullets.splice(i, 1);
+        continue;
+      }
+      for (let j = this.peds.length - 1; j >= 0; j--) {
