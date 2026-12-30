@@ -301,3 +301,6 @@ mod tests {
             x: 258.0,
             z: 0.0,
             heading: 0.0,
+            speed: 0.0,
+            steer_angle: 0.0,
+            body_roll: 0.0,
