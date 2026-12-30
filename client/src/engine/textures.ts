@@ -259,3 +259,6 @@ function createArtDecoTexture(base: string, trim: string, seed: number): THREE.C
       g.fillStyle = 'rgba(255,255,255,0.22)';
       g.fillRect(col * cw + 14, r * rh + 12, cw - 28, 4);
     }
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
