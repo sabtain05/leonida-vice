@@ -223,3 +223,6 @@ export class LeonidaEngine {
         laneDir
       });
     };
+
+    // Ocean Drive exotic hypercar & supercar showcase line right near spawn (road spans x=240..264)
+    spawnCar(0, 258, 12, 0, null);
