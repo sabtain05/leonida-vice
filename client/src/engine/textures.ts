@@ -196,3 +196,6 @@ function createCarbonTexture(): THREE.CanvasTexture {
     }
   }
   return configureRepeat(new THREE.CanvasTexture(c), 6, 6, true);
+}
+
+function createGlassTowerTexture(tint: string, warmTone: string, seed: number): THREE.CanvasTexture {
