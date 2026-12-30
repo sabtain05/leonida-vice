@@ -217,3 +217,6 @@ export class LeonidaEngine {
         angle,
         speed: driver ? 20 : 0,
         steerAngle: 0,
+        hp: 180,
+        driver,
+        aiTimer: 2 + Math.random() * 4,
