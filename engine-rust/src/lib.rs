@@ -28,3 +28,6 @@ pub struct BuildingBox3D {
     pub cx: f32,
     pub cz: f32,
     pub width: f32,
+    pub depth: f32,
+    pub height: f32,
+}
