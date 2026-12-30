@@ -835,3 +835,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   };
 
   const updateWorld = (time: number) => {
+    oceanUniforms.uTime.value = time;
+    for (let i = 0; i < palmCrowns.length; i++) {
+      const c = palmCrowns[i];
