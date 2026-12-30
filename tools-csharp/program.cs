@@ -40,3 +40,6 @@ async Task ShowLeaderboardAsync()
         var data = await http.GetFromJsonAsync<LeaderboardResponse>($"{apiBase}/api/leaderboard");
         Console.WriteLine("--- TOP FLORIDA DRIVERS ---");
         if (data?.Leaderboard == null || data.Leaderboard.Count == 0)
+        {
+            Console.WriteLine("No scores recorded yet.");
+            return;
