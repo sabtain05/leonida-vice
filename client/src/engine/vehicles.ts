@@ -124,3 +124,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     isPolice: true
   }
 ];
+
+export interface CarRig {
+  spec: CarSpec;
