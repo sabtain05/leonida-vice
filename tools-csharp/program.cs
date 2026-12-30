@@ -19,3 +19,6 @@ switch (command)
         await ShowHypercarsAsync();
         break;
     case "fleet":
+        await ShowFleetAsync();
+        break;
+    case "pursuits":
