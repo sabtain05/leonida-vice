@@ -997,3 +997,6 @@ export class LeonidaEngine {
 
     this.renderer.render(this.scene, this.camera);
     this.renderMinimap();
+    this.hudEmitAccum += dt;
+    if (this.hudEmitAccum >= 0.06) {
+      this.hudEmitAccum = 0;
