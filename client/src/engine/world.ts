@@ -685,3 +685,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const poleGeo = new THREE.CylinderGeometry(0.11, 0.18, 9.2, 8);
   const armGeo = new THREE.BoxGeometry(2.4, 0.12, 0.12);
   const bulbGeo = new THREE.SphereGeometry(0.32, 8, 8);
+
+  for (let z = -280; z <= 280; z += 56) {
+    for (const sx of [BEACH_X - 7.5, 168, 84, 0, -84]) {
