@@ -298,3 +298,6 @@ mod tests {
             drift_rate: 2.45,
         };
         let mut st = HypercarState {
+            x: 258.0,
+            z: 0.0,
+            heading: 0.0,
