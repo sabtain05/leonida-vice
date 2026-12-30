@@ -91,3 +91,6 @@ export default function App() {
 
             <div style={{ background: 'rgba(10, 14, 24, 0.82)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 14, padding: '10px 16px', textAlign: 'right', minWidth: 210, boxShadow: '0 10px 28px rgba(0,0,0,0.4)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 14 }}>
+                <span style={{ fontSize: 13, fontWeight: 900, color: '#38bdf8', letterSpacing: '0.06em' }}>{hud.gear}</span>
+                <span style={{ fontSize: 28, fontWeight: 900, color: '#f8fafc', fontVariantNumeric: 'tabular-nums' }}>
+                  {hud.speedKmh} <span style={{ fontSize: 11, color: '#94a3b8' }}>KM/H</span>
