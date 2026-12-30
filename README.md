@@ -55,3 +55,6 @@ cd server-go && go test ./...
 ./tools-cpp/pathfinder --from 1,1 --to 7,4 --json
 
 # C# Florida Operations Admin CLI
+cd tools-csharp && dotnet run -- summary
+```
+
