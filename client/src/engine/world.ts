@@ -103,3 +103,6 @@ export const TIME_PRESETS: TimePreset[] = [
     isNight: true
   },
   {
+    label: 'Florida Dawn',
+    clock: '06:35',
+    elevation: 6.2,
