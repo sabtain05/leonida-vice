@@ -838,3 +838,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     oceanUniforms.uTime.value = time;
     for (let i = 0; i < palmCrowns.length; i++) {
       const c = palmCrowns[i];
+      c.rotation.z = Math.sin(time * 1.35 + i * 0.7) * 0.045;
+      c.rotation.x = Math.cos(time * 1.05 + i * 0.9) * 0.032;
+    }
