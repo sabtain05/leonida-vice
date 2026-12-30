@@ -124,3 +124,6 @@ async Task ShowPursuitsAsync()
         Console.WriteLine($"Unable to reach VCPD Dispatch at {telemetryBase}: {ex.Message}");
     }
 }
+
+record ScoreEntry(long Id, string Player, int Cash, int Missions, int TopSpeedKmh, int Wanted, string? Vehicle, string? District, string Timestamp);
+record LeaderboardResponse(List<ScoreEntry> Leaderboard);
