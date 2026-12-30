@@ -190,3 +190,6 @@ func main() {
 	if port == "" {
 		port = "8080"
 	}
+
+	fmt.Printf("leonida-telemetry-go v2.0 listening on http://localhost:%s\n", port)
+	if err := http.ListenAndServe(":"+port, buildMux(hub)); err != nil {
