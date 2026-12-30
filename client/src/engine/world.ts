@@ -172,3 +172,6 @@ function createNeonSignTexture(text: string, color: string): THREE.CanvasTexture
   tex.colorSpace = THREE.SRGBColorSpace;
   return tex;
 }
+
+function buildCurvedPalmFrondGeometry(): THREE.PlaneGeometry {
+  const geo = new THREE.PlaneGeometry(2.3, 6.4, 4, 10);
