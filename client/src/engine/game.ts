@@ -505,3 +505,6 @@ export class LeonidaEngine {
     }
   }
 
+  private resolveBuildings(ent: { x: number; z: number }, rad: number): boolean {
+    let hit = false;
+    for (const b of this.world.buildings) {
