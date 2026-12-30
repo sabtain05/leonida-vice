@@ -424,3 +424,6 @@ export function buildSculptedCar(
   }
 
   let lightBar: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial] | undefined;
+  if (spec.isPolice) {
+    const doorPanel = new THREE.Mesh(new THREE.BoxGeometry(2.22, 0.52, 1.85), accentMat);
+    doorPanel.position.set(0, 0.64, 0.05);
