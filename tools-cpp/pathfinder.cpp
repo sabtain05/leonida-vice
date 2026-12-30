@@ -34,3 +34,6 @@ static int world_z(int row) { return ORIGIN_Z + row * BLOCK; }
 
 static std::string district_for(int col, int row) {
     int wx = world_x(col);
+    int wz = world_z(row);
+    if (wx >= 168) return "OCEAN DRIVE";
+    if (wz > 80) return "PORT LEONIDA";
