@@ -400,3 +400,6 @@ export class LeonidaEngine {
       laneDir: 1
     });
     this.banner = { title: spec.name, sub: `${spec.category} DELIVERED`, timer: 2.2 };
+  }
+
+  public toggleMute(): boolean {
