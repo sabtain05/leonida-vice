@@ -223,3 +223,6 @@ pub extern "C" fn step_hypercar_physics(
         } else {
             spec.steer_rate
         } * steer_scale;
+        let dir = if state.speed >= 0.0 { 1.0 } else { -1.0 };
+        state.heading += steer_input * turn_rate * dir * safe_dt;
+    }
