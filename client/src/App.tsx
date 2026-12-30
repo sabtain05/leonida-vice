@@ -37,3 +37,6 @@ export default function App() {
                 <div style={pillStyle}>{hud.fps} FPS</div>
                 <div style={{ ...pillStyle, color: '#fde68a' }}>FLORIDA • {hud.district}</div>
               </div>
+              <div style={{ background: 'rgba(10, 14, 24, 0.78)', backdropFilter: 'blur(10px)', borderLeft: '3px solid #f59e0b', borderRadius: 10, padding: '10px 14px', maxWidth: 295, boxShadow: '0 8px 24px rgba(0,0,0,0.35)' }}>
+                <div style={{ fontSize: 10, color: '#fbbf24', fontWeight: 800, letterSpacing: '0.08em' }}>{hud.missionTag}</div>
+                <div style={{ fontSize: 14, fontWeight: 800, color: '#f8fafc', marginTop: 2 }}>{hud.missionTitle}</div>
