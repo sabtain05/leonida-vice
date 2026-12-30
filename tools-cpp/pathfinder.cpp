@@ -85,3 +85,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
     }
 
     std::vector<GridPos> path;
+    if (!parent.count(goal_k) && start_k != goal_k) return path;
+    for (int k = goal_k; ; k = parent[k]) {
+        path.push_back({k % COLS, k / COLS});
