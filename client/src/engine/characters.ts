@@ -52,3 +52,6 @@ const PANTS_PALETTE = [0x1e293b, 0x334155, 0x475569, 0xc2b299, 0x1e3a5f, 0x29252
 const HAIR_PALETTE = [0x1c1917, 0x3b2618, 0x5c3d24, 0x8a643b, 0x27272a, 0xb88b4a];
 
 export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: boolean): HumanAppearance {
+  if (isCop) {
+    return {
+      skinColor: SKIN_TONES[seed % SKIN_TONES.length],
