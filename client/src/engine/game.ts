@@ -982,3 +982,6 @@ export class LeonidaEngine {
 
   private loop = (now: number): void => {
     this.rafId = requestAnimationFrame(this.loop);
+    if (!this.lastTime) this.lastTime = now;
+    const raw = (now - this.lastTime) / 1000;
+    this.lastTime = now;
