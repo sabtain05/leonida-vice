@@ -34,3 +34,6 @@ export default function App() {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12 }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+                <div style={pillStyle}>{hud.fps} FPS</div>
+                <div style={{ ...pillStyle, color: '#fde68a' }}>FLORIDA • {hud.district}</div>
+              </div>
