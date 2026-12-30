@@ -370,3 +370,6 @@ export class LeonidaEngine {
     this.camModeIdx = (this.camModeIdx + 1) % CAMERA_MODES.length;
     this.camOrbitYaw = 0;
     this.emitHud();
+  }
+
+  public summonHypercar(): void {
