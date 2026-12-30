@@ -37,3 +37,6 @@ export interface TimePreset {
   waterDeep: number;
   isNight: boolean;
 }
+
+export const TIME_PRESETS: TimePreset[] = [
+  {
