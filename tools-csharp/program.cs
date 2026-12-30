@@ -37,3 +37,6 @@ async Task ShowLeaderboardAsync()
 {
     try
     {
+        var data = await http.GetFromJsonAsync<LeaderboardResponse>($"{apiBase}/api/leaderboard");
+        Console.WriteLine("--- TOP FLORIDA DRIVERS ---");
+        if (data?.Leaderboard == null || data.Leaderboard.Count == 0)
