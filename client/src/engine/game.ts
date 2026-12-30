@@ -163,3 +163,6 @@ export class LeonidaEngine {
 
     this.playerRig = buildHumanRig(this.scene, {
       skinColor: 0xd89f78,
+      shirtColor: 0x0f172a,
+      pantsColor: 0x334155,
+      shoeColor: 0xf1f5f9,
