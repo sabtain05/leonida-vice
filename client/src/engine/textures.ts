@@ -55,3 +55,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
   g.lineWidth = 1.2;
   for (let k = 0; k < 14; k++) {
     g.beginPath();
+    let cx = (k * 97) % 512;
+    let cy = (k * 61) % 512;
+    g.moveTo(cx, cy);
