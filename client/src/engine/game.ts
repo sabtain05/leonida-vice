@@ -160,3 +160,6 @@ export class LeonidaEngine {
     this.mats = createMaterialLibrary();
     this.world = buildFloridaWorld(this.scene, this.mats);
     this.world.applyTimePreset(TIME_PRESETS[this.timeIdx], this.renderer, this.scene, this.sunLight, this.hemiLight);
+
+    this.playerRig = buildHumanRig(this.scene, {
+      skinColor: 0xd89f78,
