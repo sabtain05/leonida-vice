@@ -28,3 +28,6 @@ const FLORIDA_DISTRICTS = [
 app.use(cors());
 app.use(express.json());
 
+function readScores() {
+  try {
+    if (!fs.existsSync(DATA_FILE)) return [];
