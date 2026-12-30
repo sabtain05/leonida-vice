@@ -943,3 +943,6 @@ export class LeonidaEngine {
     const speedRatio = p.car ? Math.abs(p.car.speed) / p.car.spec.maxSpeed : 0;
     const gearNum = Math.min(6, Math.max(1, Math.ceil(speedRatio * 6)));
     const rpmRatio = p.car ? Math.min(1, (speedRatio * 6 - (gearNum - 1)) * 0.8 + 0.2) : 0;
+    const nearCar = !p.car ? this.findNearestCar(7.5) : null;
+
+    let district = 'BRICKELL DOWNTOWN';
