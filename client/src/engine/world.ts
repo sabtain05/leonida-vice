@@ -466,3 +466,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   boardwalk.position.set(BEACH_X - 3, 0.31, 0);
   boardwalk.receiveShadow = true;
   scene.add(boardwalk);
+
+  const curbMat = new THREE.MeshStandardMaterial({ color: 0xd6cfc2, roughness: 0.75 });
+  const wallCap = new THREE.Mesh(new THREE.BoxGeometry(0.9, 1.05, WORLD_SIZE + 80), curbMat);
