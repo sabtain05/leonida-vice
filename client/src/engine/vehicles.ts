@@ -415,3 +415,6 @@ export function buildSculptedCar(
     wingBlade.position.set(0, 1.32, -2.44);
     wingBlade.rotation.x = 0.12;
     bodyGroup.add(wingBlade);
+
+    for (const ex of [-1.13, 1.13]) {
+      const endplate = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.26, 0.5), paintMat);
