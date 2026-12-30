@@ -58,3 +58,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
     let cx = (k * 97) % 512;
     let cy = (k * 61) % 512;
     g.moveTo(cx, cy);
+    for (let s = 0; s < 6; s++) {
+      cx += ((k + s) % 2 === 0 ? 18 : -14);
+      cy += 22;
