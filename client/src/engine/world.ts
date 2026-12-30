@@ -802,3 +802,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     oceanUniforms.uDeep.value.setHex(preset.waterDeep);
     oceanUniforms.uSunColor.value.setHex(preset.sunColor);
 
+    sc.fog = new THREE.FogExp2(preset.fogColor, preset.fogDensity);
+    sunLight.color.setHex(preset.sunColor);
+    sunLight.intensity = preset.sunIntensity;
