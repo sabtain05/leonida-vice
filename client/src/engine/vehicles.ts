@@ -325,3 +325,6 @@ export function buildSculptedCar(
     const ws = new THREE.Mesh(new THREE.BoxGeometry(1.74, 0.54, 0.08), glassMat);
     ws.position.set(0, 1.16, 0.78);
     ws.rotation.x = -0.62;
+    bodyGroup.add(ws);
+
+    const tub = new THREE.Mesh(new THREE.BoxGeometry(1.62, 0.25, 1.8), new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.75 }));
