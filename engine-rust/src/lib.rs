@@ -43,3 +43,6 @@ pub struct HypercarSpec {
     pub drift_rate: f32,
 }
 
+#[repr(C)]
+#[derive(Clone, Copy, Debug)]
+pub struct HypercarState {
