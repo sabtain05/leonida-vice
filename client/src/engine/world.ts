@@ -505,3 +505,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       for (let s = -7; s <= 7; s += 2.3) {
         const cw1 = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 3.8), whiteLineMat);
         cw1.rotation.x = -Math.PI / 2;
+        cw1.position.set(x + s, 0.03, z + 13.5);
+        const cw2 = cw1.clone();
+        cw2.position.set(x + s, 0.03, z - 13.5);
