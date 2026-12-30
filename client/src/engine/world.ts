@@ -688,3 +688,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   for (let z = -280; z <= 280; z += 56) {
     for (const sx of [BEACH_X - 7.5, 168, 84, 0, -84]) {
+      const lamp = new THREE.Group();
+      const pole = new THREE.Mesh(poleGeo, poleMat);
+      pole.position.y = 4.6;
