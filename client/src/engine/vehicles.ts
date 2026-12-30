@@ -298,3 +298,6 @@ export function buildSculptedCar(
   mainBody.castShadow = true;
   mainBody.receiveShadow = true;
   bodyGroup.add(mainBody);
+
+  const fenderGeo = new THREE.CapsuleGeometry(0.35, 0.72, 6, 10);
+  fenderGeo.rotateX(Math.PI / 2);
