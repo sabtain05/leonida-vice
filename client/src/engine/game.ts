@@ -781,3 +781,6 @@ export class LeonidaEngine {
       b.z += b.vz * dt;
       b.life -= dt;
       b.mesh.position.set(b.x, b.y, b.z);
+      if (b.life <= 0) {
+        this.scene.remove(b.mesh);
+        this.bullets.splice(i, 1);
