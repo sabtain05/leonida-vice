@@ -133,3 +133,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   } else if (app.isPolice) {
     const badge = new THREE.Mesh(
       new THREE.CylinderGeometry(0.032, 0.032, 0.02, 10),
+      new THREE.MeshStandardMaterial({ color: 0xfacc15, metalness: 0.9, roughness: 0.2 })
+    );
+    badge.rotation.x = Math.PI / 2;
