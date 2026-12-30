@@ -10,3 +10,6 @@ export const WATER_X = 338;
 
 export interface BuildingBox {
   x: number;
+  z: number;
+  w: number;
+  d: number;
