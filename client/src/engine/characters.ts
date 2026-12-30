@@ -169,3 +169,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     headGroup.add(backHair);
   }
 
+  if (app.isPolice) {
+    const capTop = new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.12, 0.07, 14), shirtMat);
+    capTop.position.set(0, 0.12, 0);
