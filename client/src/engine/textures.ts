@@ -181,3 +181,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
   tex.anisotropy = 4;
   return tex;
 }
+
+function createCarbonTexture(): THREE.CanvasTexture {
+  const [c, g] = makeCanvas(64, 64);
