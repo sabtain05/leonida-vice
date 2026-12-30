@@ -529,3 +529,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         envMapIntensity: 1.45
       })
   );
+  const decoMats = mats.artDecoMaps.map(
+    map =>
+      new THREE.MeshStandardMaterial({
