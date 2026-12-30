@@ -13,3 +13,6 @@ All notable changes to Leonida Vice will be documented in this file.
   - Beveled aerodynamic bodies, dark-tinted glass canopies, clearcoat metallic paint, carbon-fiber splitters/diffusers/wings, quad exhausts, steering multi-spoke alloy wheels with colored brake calipers, soft AO contact shadows, drift smoke, and gear-shift exhaust flame pops
   - Exotic Florida fleet: Truffade Veyra Chiron, Pegassi Revuelto SVJ, Overflod Jesko Absolut, Grotti SF90 Stradale, Progen P1 GTR, Pfister Comet GT3 RS, Enus Vice Spyder, and VCPD Vice Interceptor
 - **Articulated Realistic Florida Pedestrians (`client/src/engine/characters.ts`)**:
+  - Anatomically proportioned smooth 3D humans with jointed hips, knees, shoulders, elbows, diverse outfits, hair styles, sunglasses, and natural walking/sprinting/fleeing crowd AI
+- **Upgraded HUD & Camera (`client/src/App.tsx`, `client/src/engine/game.ts`, `types.ts`)**:
+  - Smooth third-person follow camera with dynamic hypercar speed FOV, right-drag orbit, Chase/Wide/Hood views (`C`), hypercar summon (`V`), digital RPM tachometer, and radar minimap
