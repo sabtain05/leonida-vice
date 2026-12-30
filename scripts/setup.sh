@@ -31,3 +31,6 @@ if command -v g++ >/dev/null 2>&1; then
   g++ -std=c++17 -Wall -Wextra -O2 "$ROOT_DIR/tools-cpp/pathfinder.cpp" -o "$ROOT_DIR/tools-cpp/pathfinder"
 fi
 
+if command -v dotnet >/dev/null 2>&1; then
+  echo "[7/7] Building C# Florida Operations Admin CLI..."
+  (cd "$ROOT_DIR/tools-csharp" && dotnet build)
