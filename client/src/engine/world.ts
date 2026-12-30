@@ -850,3 +850,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     beaconLights.forEach(m => m.color.setHex(blink ? 0xff1e44 : 0x3a0a14));
     missionRing.children[0].rotation.z = time * 1.8;
   };
+
+  return {
+    buildings,
