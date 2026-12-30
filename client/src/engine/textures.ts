@@ -238,3 +238,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
 function createArtDecoTexture(base: string, trim: string, seed: number): THREE.CanvasTexture {
   const [c, g] = makeCanvas(512, 512);
   g.fillStyle = base;
+  g.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 4000; i++) {
+    g.fillStyle = i % 2 === 0 ? 'rgba(255,255,255,0.04)' : 'rgba(60,40,30,0.04)';
