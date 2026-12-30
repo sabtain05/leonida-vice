@@ -196,3 +196,6 @@ export class LeonidaEngine {
       specIdx: number,
       x: number,
       z: number,
+      angle: number,
+      driver: 'npc' | 'cop' | null,
+      laneDir = 1
