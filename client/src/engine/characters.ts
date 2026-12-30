@@ -82,3 +82,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   const bodyPivot = new THREE.Group();
   root.add(bodyPivot);
 
+  const skinMat = new THREE.MeshStandardMaterial({ color: app.skinColor, roughness: 0.68, metalness: 0.02 });
+  const shirtMat = new THREE.MeshStandardMaterial({ color: app.shirtColor, roughness: 0.78, metalness: 0.04 });
+  const pantsMat = new THREE.MeshStandardMaterial({ color: app.pantsColor, roughness: 0.84, metalness: 0.03 });
