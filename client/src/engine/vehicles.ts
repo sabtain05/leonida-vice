@@ -7,3 +7,6 @@ export type CarStyle = 'hypercar' | 'supercar' | 'track' | 'convertible' | 'poli
 export interface CarSpec {
   id: string;
   name: string;
+  category: string;
+  style: CarStyle;
+  color: number;
