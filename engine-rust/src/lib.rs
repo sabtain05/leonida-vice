@@ -268,3 +268,6 @@ pub extern "C" fn sample_ocean_wave(world_x: f32, world_z: f32, time: f32) -> f3
 mod tests {
     use super::*;
 
+    #[test]
+    fn pushes_circle_outside_building() {
+        let out = resolve_circle_aabb(105.0, 110.0, 12.0, 100.0, 100.0, 50.0, 50.0);
