@@ -55,3 +55,6 @@ int main(void) {
             if (is_ocean_drive) {
                 printf(",\"neonSign\":\"%s\",\"neonColor\":\"%s\"",
                        hotel_names[idx % 6], neon_colors[idx % 5]);
+            } else if (is_downtown) {
+                printf(",\"hasSpire\":true");
+            }
