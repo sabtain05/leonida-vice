@@ -94,3 +94,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
     return path;
 }
 
+static GridPos parse_pair(const char* arg, GridPos fallback) {
+    int c = fallback.col;
+    int r = fallback.row;
