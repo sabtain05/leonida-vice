@@ -4,3 +4,6 @@ import { MaterialLibrary } from './textures';
 
 export const WORLD_SIZE = 760;
 export const BLOCK = 84;
+export const ROAD = 24;
+export const BEACH_X = 276;
+export const WATER_X = 338;
