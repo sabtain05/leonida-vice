@@ -130,3 +130,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		w.Header().Set("Content-Type", "application/json")
 		if r.Method == http.MethodPost {
 			var t Telemetry
+			if err := json.NewDecoder(r.Body).Decode(&t); err != nil {
+				http.Error(w, `{"error":"invalid payload"}`, http.StatusBadRequest)
+				return
