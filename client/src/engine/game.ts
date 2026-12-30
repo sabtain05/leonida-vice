@@ -481,3 +481,6 @@ export class LeonidaEngine {
 
   private toggleVehicle(): void {
     const p = this.player;
+    if (p.car) {
+      p.car.driver = null;
+      p.x = p.car.x - Math.cos(p.car.angle) * 2.8;
