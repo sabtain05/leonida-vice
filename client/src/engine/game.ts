@@ -553,3 +553,6 @@ export class LeonidaEngine {
       const m = new THREE.Mesh(this.bulletGeo, this.bulletMat);
       m.position.set(ox + Math.sin(a) * 1.4, 1.38, oz + Math.cos(a) * 1.4);
       this.scene.add(m);
+      this.bullets.push({
+        mesh: m,
+        x: m.position.x,
