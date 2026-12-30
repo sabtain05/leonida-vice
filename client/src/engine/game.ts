@@ -811,3 +811,6 @@ export class LeonidaEngine {
       if (pt.life <= 0) {
         this.scene.remove(pt.mesh);
         (pt.mesh.material as THREE.Material).dispose();
+        this.particles.splice(i, 1);
+        continue;
+      }
