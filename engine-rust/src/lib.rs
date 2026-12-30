@@ -214,3 +214,6 @@ pub extern "C" fn step_hypercar_physics(
     }
 
     let target_steer = clamp_f32(steer_input, -1.0, 1.0) * 0.46;
+    state.steer_angle += (target_steer - state.steer_angle) * clamp_f32(11.0 * safe_dt, 0.0, 1.0);
+
+    if state.speed.abs() > 1.0 {
