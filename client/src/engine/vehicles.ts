@@ -91,3 +91,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     style: 'track',
     color: 0xfacc15,
     accentColor: 0x111827,
+    caliperColor: 0xef4444,
+    maxSpeed: 94,
+    accel: 56,
