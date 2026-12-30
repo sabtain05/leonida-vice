@@ -283,3 +283,6 @@ export class LeonidaEngine {
         z: pz,
         angle,
         targetAngle: angle,
+        walkSpeed,
+        speed: walkSpeed,
+        hp: 60,
