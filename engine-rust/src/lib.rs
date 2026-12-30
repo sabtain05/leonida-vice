@@ -286,3 +286,6 @@ mod tests {
         let out = resolve_entity_building_3d(232.0, 42.0, 2.4, b);
         assert!(out.x >= 210.0 + 23.5 + 2.39);
     }
+
+    #[test]
+    fn hypercar_accelerates_shifts_gears_and_triggers_backfire() {
