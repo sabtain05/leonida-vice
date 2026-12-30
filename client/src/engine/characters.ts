@@ -148,3 +148,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   headGroup.position.set(0, 1.68, 0);
   bodyPivot.add(headGroup);
 
+  const cranium = new THREE.Mesh(new THREE.SphereGeometry(0.132, 16, 14), skinMat);
+  cranium.scale.set(0.92, 1.12, 0.98);
+  cranium.castShadow = true;
