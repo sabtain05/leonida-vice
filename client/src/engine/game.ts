@@ -121,3 +121,6 @@ export class LeonidaEngine {
   private smokeGeo = new THREE.SphereGeometry(0.28, 7, 7);
   private flameGeo = new THREE.SphereGeometry(0.16, 6, 6);
 
+  constructor(canvas: HTMLCanvasElement, onHud: (hud: HudSnapshot) => void) {
+    this.containerCanvas = canvas;
+    this.onHud = onHud;
