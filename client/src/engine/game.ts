@@ -991,3 +991,6 @@ export class LeonidaEngine {
     if (!this.paused && !this.gameOver) {
       this.update(dt);
     } else {
+      this.worldTime += dt * 0.35;
+      this.world.updateWorld(this.worldTime);
+    }
