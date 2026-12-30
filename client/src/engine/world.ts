@@ -136,3 +136,6 @@ export interface FloridaWorld {
     uSunColor: { value: THREE.Color };
   };
   palmCrowns: THREE.Object3D[];
+  yachts: { group: THREE.Group; baseY: number; phase: number }[];
+  lampGlows: THREE.Mesh[];
+  neonSigns: THREE.MeshStandardMaterial[];
