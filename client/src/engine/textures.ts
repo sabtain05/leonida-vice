@@ -244,3 +244,6 @@ function createArtDecoTexture(base: string, trim: string, seed: number): THREE.C
     g.fillRect((i * 59) % 512, (i * 97) % 512, 3, 3);
   }
   const rows = 6;
+  const cols = 6;
+  const rh = 512 / rows;
+  const cw = 512 / cols;
