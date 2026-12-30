@@ -100,3 +100,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   const pelvis = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.16, 0.18, 12), pantsMat);
   pelvis.position.y = 0.92;
   pelvis.scale.set(1.12, 1, 0.78);
+  pelvis.castShadow = true;
+  bodyPivot.add(pelvis);
+
