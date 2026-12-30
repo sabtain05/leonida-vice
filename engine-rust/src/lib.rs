@@ -88,3 +88,6 @@ pub extern "C" fn resolve_circle_aabb(
         if d2 > 0.0001 {
             let d = d2.sqrt();
             let overlap = radius - d;
+            return Vec2 {
+                x: cx + (dx / d) * overlap,
+                y: cy + (dy / d) * overlap,
