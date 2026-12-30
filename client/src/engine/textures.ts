@@ -7,3 +7,6 @@ export interface MaterialLibrary {
   sandMap: THREE.CanvasTexture;
   sandBump: THREE.CanvasTexture;
   palmBarkMap: THREE.CanvasTexture;
+  palmFrondMap: THREE.CanvasTexture;
+  carbonMap: THREE.CanvasTexture;
+  glassTowerMaps: THREE.CanvasTexture[];
