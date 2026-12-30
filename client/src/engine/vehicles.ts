@@ -442,3 +442,6 @@ export function buildSculptedCar(
   }
 
   const shadowMat = new THREE.MeshBasicMaterial({
+    map: mats.softShadowMap,
+    transparent: true,
+    opacity: 0.78,
