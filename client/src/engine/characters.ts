@@ -16,3 +16,6 @@ export interface HumanAppearance {
 
 export interface HumanRig {
   root: THREE.Group;
+  bodyPivot: THREE.Group;
+  headGroup: THREE.Group;
+  leftHip: THREE.Group;
