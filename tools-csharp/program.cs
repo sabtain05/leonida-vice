@@ -67,3 +67,6 @@ async Task ShowHypercarsAsync()
         Console.WriteLine($"--- FLORIDA EXOTIC HYPERCAR CATALOG ({data?.Count ?? 0}) ---");
         if (data?.Hypercars == null) return;
         foreach (var c in data.Hypercars)
+        {
+            Console.WriteLine($"  • {c.Name,-24} [{c.Category,-20}] Top: {c.TopSpeedKmh} KM/H");
+        }
