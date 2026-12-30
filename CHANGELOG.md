@@ -28,3 +28,6 @@ All notable changes to Leonida Vice will be documented in this file.
 ## [09-12-2026]
 
 ### Added
+- React + TypeScript 2.5D open-world action-driving client (`client/`)
+- Procedural Web Audio ballistic, 4-gear vehicle, tire-drift, fire, and ocean sound engine
+- Rust collision and drift physics library (`engine-rust/`)
