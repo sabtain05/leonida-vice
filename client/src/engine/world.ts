@@ -40,3 +40,6 @@ export interface TimePreset {
 
 export const TIME_PRESETS: TimePreset[] = [
   {
+    label: 'Miami Golden Hour',
+    clock: '18:40',
+    elevation: 9.5,
