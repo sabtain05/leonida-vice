@@ -22,3 +22,6 @@ switch (command)
         await ShowFleetAsync();
         break;
     case "pursuits":
+        await ShowPursuitsAsync();
+        break;
+    default:
