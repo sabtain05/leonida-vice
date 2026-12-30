@@ -199,3 +199,6 @@ function createPalmTree(
   barkMat: THREE.MeshStandardMaterial,
   frondGeo: THREE.BufferGeometry,
   frondMat: THREE.MeshStandardMaterial,
+  coconutMat: THREE.MeshStandardMaterial
+): { group: THREE.Group; crown: THREE.Group } {
+  const group = new THREE.Group();
