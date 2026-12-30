@@ -442,3 +442,6 @@ export class LeonidaEngine {
   private onMouseDown = (e: MouseEvent): void => {
     this.audio.init();
     if (e.button === 2 || e.shiftKey) {
+      this.orbiting = true;
+      this.lastPointerX = e.clientX;
+      this.lastPointerY = e.clientY;
