@@ -241,3 +241,6 @@ function createPalmTree(
 
   for (let c = 0; c < 4; c++) {
     const nut = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 8), coconutMat);
+    const a = (c / 4) * Math.PI * 2;
+    nut.position.set(Math.cos(a) * 0.32, -0.35, Math.sin(a) * 0.32);
+    crown.add(nut);
