@@ -40,3 +40,6 @@ export interface PedestrianEnt {
   hp: number;
   isCop: boolean;
   isBeachgoer: boolean;
+  stride: number;
+  aiTimer: number;
+  fleeTimer: number;
