@@ -529,3 +529,6 @@ export class LeonidaEngine {
       color,
       transparent: true,
       opacity: isFlame ? 0.92 : 0.45,
+      depthWrite: false
+    });
+    const m = new THREE.Mesh(isFlame ? this.flameGeo : this.smokeGeo, mat);
