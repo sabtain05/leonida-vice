@@ -157,3 +157,6 @@ function createNeonSignTexture(text: string, color: string): THREE.CanvasTexture
   c.height = 64;
   const g = c.getContext('2d')!;
   g.fillStyle = '#0c0f1a';
+  g.fillRect(0, 0, 256, 64);
+  g.strokeStyle = color;
+  g.lineWidth = 4;
