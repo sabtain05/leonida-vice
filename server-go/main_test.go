@@ -43,3 +43,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 		Pursuits []Telemetry `json:"pursuits"`
 	}
 	if err := json.Unmarshal(pursuitRec.Body.Bytes(), &pursuits); err != nil {
+		t.Fatalf("decode pursuits: %v", err)
+	}
+	if len(pursuits.Pursuits) != 1 || pursuits.Pursuits[0].District != "OCEAN DRIVE" {
