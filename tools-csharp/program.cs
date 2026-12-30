@@ -94,3 +94,6 @@ async Task ShowFleetAsync()
         }
         foreach (var d in fleet.Drivers)
         {
+            Console.WriteLine($"  • {d.Player,-14} {d.SpeedKmh,3} KM/H | {d.Vehicle,-22} | {d.District} | Wanted: {d.Wanted}*");
+        }
+    }
