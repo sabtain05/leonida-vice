@@ -151,3 +151,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		hub.mu.RLock()
 		recSpeed := hub.topSpeedKmh
 		recDriver := hub.topDriver
+		recVehicle := hub.topVehicle
+		hub.mu.RUnlock()
+
