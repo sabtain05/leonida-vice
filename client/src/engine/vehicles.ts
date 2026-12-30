@@ -460,3 +460,6 @@ export function buildSculptedCar(
     [-1.12, -1.46, false],
     [1.12, -1.46, false]
   ];
+
+  for (const [wx, wz, isFront] of wheelPositions) {
+    const w = buildWheelAssembly(spec.caliperColor);
