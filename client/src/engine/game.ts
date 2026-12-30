@@ -856,3 +856,6 @@ export class LeonidaEngine {
     // Smooth GTA-style camera with dynamic hypercar FOV
     const speedRatio = p.car ? Math.min(1, Math.abs(p.car.speed) / p.car.spec.maxSpeed) : 0;
     const targetFov = p.car ? 58 + speedRatio * 15 : 54;
+    this.camera.fov += (targetFov - this.camera.fov) * Math.min(1, 5 * dt);
+    this.camera.updateProjectionMatrix();
+
