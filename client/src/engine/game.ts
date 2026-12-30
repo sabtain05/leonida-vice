@@ -46,3 +46,6 @@ interface ParticleEnt {
   vy: number;
   vz: number;
   life: number;
+  maxLife: number;
+  grow: number;
+}
