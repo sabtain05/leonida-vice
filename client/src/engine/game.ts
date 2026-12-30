@@ -322,3 +322,6 @@ export class LeonidaEngine {
 
   public start(): void {
     window.addEventListener('resize', this.resize);
+    window.addEventListener('keydown', this.onKeyDown);
+    window.addEventListener('keyup', this.onKeyUp);
+    this.containerCanvas.addEventListener('mousedown', this.onMouseDown);
