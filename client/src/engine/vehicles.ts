@@ -385,3 +385,6 @@ export function buildSculptedCar(
   for (const ex of [-0.52, -0.34, 0.34, 0.52]) {
     const pipe = new THREE.Mesh(exhaustGeo, chromeMat);
     pipe.position.set(ex, 0.36, -2.74);
+    bodyGroup.add(pipe);
+  }
+
