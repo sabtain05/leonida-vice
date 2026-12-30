@@ -373,3 +373,6 @@ export class LeonidaEngine {
   }
 
   public summonHypercar(): void {
+    const p = this.player;
+    const idx = Math.floor(Math.random() * 6);
+    const spec = HYPERCAR_SPECS[idx];
