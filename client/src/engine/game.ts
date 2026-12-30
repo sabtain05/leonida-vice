@@ -679,3 +679,6 @@ export class LeonidaEngine {
         p.stride += dt * (7.2 + moveRatio * 3.8);
       }
       animateHumanRig(this.playerRig, p.stride, moveRatio, this.worldTime, this.mouseDown);
+      if (this.playerRig.gunMesh) {
+        this.playerRig.gunMesh.visible = p.weaponIdx > 0;
+      }
