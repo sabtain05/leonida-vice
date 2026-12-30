@@ -232,3 +232,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   tex.anisotropy = 8;
+  return tex;
+}
+
