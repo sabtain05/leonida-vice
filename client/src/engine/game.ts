@@ -304,3 +304,6 @@ export class LeonidaEngine {
       hp: 100,
       armor: 75,
       cash: 2500,
+      wanted: 0,
+      weaponIdx: 1,
+      weapons: WEAPONS.map(w => ({ ...w })),
