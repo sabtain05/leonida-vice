@@ -73,3 +73,6 @@ async Task ShowHypercarsAsync()
     }
     catch (Exception ex)
     {
+        Console.WriteLine($"Unable to fetch hypercars from {apiBase}: {ex.Message}");
+    }
+}
