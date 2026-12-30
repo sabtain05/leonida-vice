@@ -178,3 +178,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		_ = json.NewEncoder(w).Encode(map[string]any{
 			"dispatch": "VCPD Vice Interceptor Network",
 			"pursuits": wanted,
+		})
+	}))
+
