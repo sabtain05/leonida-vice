@@ -430,3 +430,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       varying float vWave;
       void main() {
         float shoreDist = clamp((vWorldPos.x - 332.0) / 145.0, 0.0, 1.0);
+        vec3 waterCol = mix(uShallow, uDeep, pow(shoreDist, 0.65));
+
+        float r1 = sin(vWorldPos.x * 0.55 + uTime * 2.4) * cos(vWorldPos.z * 0.45 - uTime * 1.8);
