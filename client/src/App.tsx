@@ -61,3 +61,6 @@ export default function App() {
                   {'★'.repeat(hud.wanted)}{'☆'.repeat(5 - hud.wanted)}
                 </div>
                 <div style={{ height: 6, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden', marginBottom: 5 }}>
+                  <div style={{ height: '100%', width: `${hud.hp}%`, background: 'linear-gradient(90deg,#dc2626,#f87171)' }} />
+                </div>
+                <div style={{ height: 6, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden' }}>
