@@ -124,3 +124,6 @@ function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTex
     const y = (i * 113 + (i % 17) * 7) % 512;
     g.fillStyle = i % 3 === 0 ? 'rgba(255,250,235,0.28)' : 'rgba(176,148,104,0.22)';
     g.fillRect(x, y, 2, 2);
+  }
+  return {
+    map: configureRepeat(new THREE.CanvasTexture(c), 4, 24, true),
