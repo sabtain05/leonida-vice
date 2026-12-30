@@ -682,3 +682,6 @@ export class LeonidaEngine {
       if (this.playerRig.gunMesh) {
         this.playerRig.gunMesh.visible = p.weaponIdx > 0;
       }
+
+      this.playerRig.root.position.set(p.x, 0, p.z);
+      this.playerRig.root.rotation.y = p.angle;
