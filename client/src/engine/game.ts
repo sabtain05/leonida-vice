@@ -331,3 +331,6 @@ export class LeonidaEngine {
     this.rafId = requestAnimationFrame(this.loop);
   }
 
+  public destroy(): void {
+    cancelAnimationFrame(this.rafId);
+    window.removeEventListener('resize', this.resize);
