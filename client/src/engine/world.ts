@@ -811,3 +811,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     hemiLight.color.setHex(preset.hemiSky);
     hemiLight.groundColor.setHex(preset.hemiGround);
     hemiLight.intensity = preset.hemiIntensity;
+    renderer.toneMappingExposure = preset.exposure;
+
+    const neonBoost = preset.isNight ? 2.6 : preset.elevation < 12 ? 1.5 : 0.45;
