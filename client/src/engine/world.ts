@@ -148,3 +148,6 @@ export interface FloridaWorld {
     sunLight: THREE.DirectionalLight,
     hemiLight: THREE.HemisphereLight
   ) => void;
+  updateWorld: (time: number) => void;
+}
+
