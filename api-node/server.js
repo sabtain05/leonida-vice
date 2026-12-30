@@ -97,3 +97,6 @@ app.post('/api/score', (req, res) => {
     vehicle,
     district,
     timestamp: new Date().toISOString()
+  };
+  const scores = readScores();
+  scores.push(entry);
