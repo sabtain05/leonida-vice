@@ -205,3 +205,6 @@ pub extern "C" fn step_hypercar_physics(
             -spec.max_speed * 0.32,
             spec.max_speed,
         );
+    } else {
+        state.speed *= 0.42_f32.powf(safe_dt);
+    }
