@@ -226,3 +226,6 @@ pub extern "C" fn step_hypercar_physics(
         let dir = if state.speed >= 0.0 { 1.0 } else { -1.0 };
         state.heading += steer_input * turn_rate * dir * safe_dt;
     }
+
+    state.x = clamp_f32(state.x + state.heading.sin() * state.speed * safe_dt, -335.0, 334.0);
+    state.z = clamp_f32(state.z + state.heading.cos() * state.speed * safe_dt, -335.0, 335.0);
