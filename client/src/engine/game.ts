@@ -115,3 +115,6 @@ export class LeonidaEngine {
     timer: 95
   };
   private missionsDone = 0;
+  private banner = { title: '', sub: '', timer: 0 };
+  private bulletGeo = new THREE.SphereGeometry(0.11, 8, 8);
+  private bulletMat = new THREE.MeshBasicMaterial({ color: 0xffe484 });
