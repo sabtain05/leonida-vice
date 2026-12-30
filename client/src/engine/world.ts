@@ -658,3 +658,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const coconutMat = new THREE.MeshStandardMaterial({ color: 0x5c3c20, roughness: 0.85 });
 
   for (let z = -310; z <= 310; z += 22) {
+    const leanX = 1.4 + Math.sin(z * 0.21) * 1.1;
+    const leanZ = Math.cos(z * 0.17) * 0.9;
+    const h = 10.5 + (Math.abs(Math.sin(z * 0.31)) * 4.5);
