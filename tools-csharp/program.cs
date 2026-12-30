@@ -79,3 +79,6 @@ async Task ShowHypercarsAsync()
 
 async Task ShowFleetAsync()
 {
+    try
+    {
+        var fleet = await http.GetFromJsonAsync<FleetResponse>($"{telemetryBase}/api/fleet");
