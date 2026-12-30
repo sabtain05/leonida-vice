@@ -826,3 +826,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     const skyScene = new THREE.Scene();
     const envSky = new Sky();
     envSky.scale.setScalar(100);
+    Object.keys(uniforms).forEach(k => {
+      envSky.material.uniforms[k].value = uniforms[k].value;
+    });
