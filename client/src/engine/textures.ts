@@ -193,3 +193,6 @@ function createCarbonTexture(): THREE.CanvasTexture {
       g.fillRect(x, y, 7, 4);
       g.fillStyle = alt ? '#181c24' : '#282f3c';
       g.fillRect(x, y + 4, 7, 4);
+    }
+  }
+  return configureRepeat(new THREE.CanvasTexture(c), 6, 6, true);
