@@ -25,3 +25,6 @@ All notable changes to Leonida Vice will be documented in this file.
   - `tools-csharp/`: Upgraded `program.cs` into a multi-command Florida Operations CLI (`summary`, `leaderboard`, `hypercars`, `fleet`, `pursuits`)
   - `scripts/`: Updated `setup.sh` and `start.sh` to build, test, and launch all 7 polyglot modules
 
+## [09-12-2026]
+
+### Added
