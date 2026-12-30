@@ -400,3 +400,6 @@ export function buildSculptedCar(
   }
 
   const tailBlade = new THREE.Mesh(new THREE.BoxGeometry(1.96, 0.11, 0.12), brakeMat);
+  tailBlade.position.set(0, 0.84, -2.66);
+  bodyGroup.add(tailBlade);
+
