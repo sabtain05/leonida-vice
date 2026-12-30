@@ -802,3 +802,6 @@ export class LeonidaEngine {
           break;
         }
       }
+    }
+
+    // Update drift smoke & exhaust flame particles
