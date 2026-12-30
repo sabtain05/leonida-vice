@@ -436,3 +436,6 @@ export function buildSculptedCar(
     const rLed = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.11, 0.22), redMat);
     rLed.position.set(-0.32, 1.5, -0.15);
     const bLed = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.11, 0.22), blueMat);
+    bLed.position.set(0.32, 1.5, -0.15);
+    bodyGroup.add(barBase, rLed, bLed);
+    lightBar = [redMat, blueMat];
