@@ -613,3 +613,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         const podium = new THREE.Mesh(new THREE.BoxGeometry(cw, 6.5, cd), curbMat);
         podium.position.set(bx, 3.59, bz);
         podium.castShadow = true;
+        podium.receiveShadow = true;
+        scene.add(podium);
+
