@@ -226,3 +226,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
       g.fillStyle = 'rgba(255,255,255,0.09)';
       g.fillRect(col * cw + 6, r * rh + 7, cw - 12, 4);
     }
+    g.fillStyle = '#475569';
+    g.fillRect(0, r * rh, 512, 4);
+  }
