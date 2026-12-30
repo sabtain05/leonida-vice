@@ -109,3 +109,6 @@ pub extern "C" fn resolve_circle_aabb(
         }
         return Vec2 { x: cx, y: by + bh + radius };
     }
+    Vec2 { x: cx, y: cy }
+}
+
