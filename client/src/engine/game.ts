@@ -88,3 +88,6 @@ export class LeonidaEngine {
   private camPos = new THREE.Vector3(244, 3.6, -12);
   private camLook = new THREE.Vector3(244, 1.5, 4);
   private hudEmitAccum = 0;
+
+  private player = {
+    x: 248,
