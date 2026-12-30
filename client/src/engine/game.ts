@@ -823,3 +823,6 @@ export class LeonidaEngine {
       (pt.mesh.material as THREE.MeshBasicMaterial).opacity = ratio * 0.45;
     }
 
+    // Mission check
+    this.mission.timer -= dt;
+    if (this.mission.timer <= 0 || Math.hypot(p.x - this.mission.x, p.z - this.mission.z) < 9.5) {
