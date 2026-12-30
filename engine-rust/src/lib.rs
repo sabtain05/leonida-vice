@@ -118,3 +118,6 @@ pub extern "C" fn resolve_entity_building_3d(
     ez: f32,
     radius: f32,
     b: BuildingBox3D,
+) -> Vec2 {
+    let half_w = b.width * 0.5 + radius;
+    let half_d = b.depth * 0.5 + radius;
