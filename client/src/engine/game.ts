@@ -874,3 +874,6 @@ export class LeonidaEngine {
         : 2.15 + this.camOrbitPitch * 2.8;
       const shoulderOffset = p.car ? 0 : 0.42;
       const desiredPos = new THREE.Vector3(
+        p.x - Math.sin(yaw) * dist + Math.cos(yaw) * shoulderOffset,
+        height,
+        p.z - Math.cos(yaw) * dist - Math.sin(yaw) * shoulderOffset
