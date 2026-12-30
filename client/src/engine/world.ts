@@ -406,3 +406,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const oceanMat = new THREE.ShaderMaterial({
     uniforms: oceanUniforms,
     vertexShader: `
+      uniform float uTime;
+      varying vec3 vWorldPos;
+      varying float vWave;
