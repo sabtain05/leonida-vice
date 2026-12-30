@@ -64,3 +64,6 @@ int main(void) {
     printf("],");
 
     printf("\"palms\":[");
+    first = 1;
+    for (int z = -310; z <= 310; z += 22) {
+        double h = 10.5 + fabs(sin((double)z * 0.31)) * 4.5;
