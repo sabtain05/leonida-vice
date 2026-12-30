@@ -229,3 +229,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     forearm.castShadow = true;
     elbow.add(forearm);
 
+    const hand = new THREE.Mesh(new THREE.SphereGeometry(0.044, 8, 8), skinMat);
+    hand.position.y = -0.28;
+    elbow.add(hand);
