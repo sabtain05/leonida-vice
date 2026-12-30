@@ -601,3 +601,6 @@ export class LeonidaEngine {
       } else {
         c.speed *= Math.pow(0.42, dt);
       }
+
+      if (drift && Math.abs(c.speed) > 12) {
+        c.speed *= Math.pow(0.76, dt);
