@@ -409,3 +409,6 @@ export class LeonidaEngine {
   }
 
   private resize = (): void => {
+    const r = this.containerCanvas.parentElement?.getBoundingClientRect();
+    const w = Math.max(320, Math.floor(r?.width || window.innerWidth));
+    const h = Math.max(240, Math.floor(r?.height || window.innerHeight));
