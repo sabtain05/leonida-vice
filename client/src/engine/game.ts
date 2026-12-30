@@ -685,3 +685,6 @@ export class LeonidaEngine {
 
       this.playerRig.root.position.set(p.x, 0, p.z);
       this.playerRig.root.rotation.y = p.angle;
+      if (this.mouseDown) this.fire();
+    }
+
