@@ -61,3 +61,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
     open.push({start.col, start.row, -1, 0.0, heuristic(start.col, start.row)});
     best_g[start_k] = 0.0;
 
+    const int dirs[4][2] = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
+    while (!open.empty()) {
+        SearchNode cur = open.top();
