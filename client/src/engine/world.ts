@@ -229,3 +229,6 @@ function createPalmTree(
   const crown = new THREE.Group();
   crown.position.set(leanX, height - 0.15, leanZ);
   const frondCount = 10;
+  for (let i = 0; i < frondCount; i++) {
+    const frond = new THREE.Mesh(frondGeo, frondMat);
+    const yaw = (i / frondCount) * Math.PI * 2 + (i % 2) * 0.18;
