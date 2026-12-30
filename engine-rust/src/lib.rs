@@ -247,3 +247,6 @@ pub extern "C" fn step_hypercar_physics(
     let new_gear = compute_hypercar_gear(state.speed, spec.max_speed);
     let sr = clamp_f32(state.speed.abs() / spec.max_speed.max(1.0), 0.0, 1.0);
     state.rpm_ratio = clamp_f32((sr * 6.0 - f32::from(new_gear - 1)) * 0.8 + 0.2, 0.15, 1.0);
+    state.exhaust_pop = if new_gear > prev_gear && state.speed > 26.0 {
+        1
+    } else {
