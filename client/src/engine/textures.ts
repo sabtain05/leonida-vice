@@ -160,3 +160,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
 
   for (let i = 0; i < 34; i++) {
     const t = i / 33;
+    const y = 492 - t * 470;
+    const span = Math.sin(t * Math.PI) * 114 + 14;
+    const droop = 18 + t * 28;
