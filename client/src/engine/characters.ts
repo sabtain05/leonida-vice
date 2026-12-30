@@ -97,3 +97,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   shadowDisc.position.y = 0.03;
   root.add(shadowDisc);
 
+  const pelvis = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.16, 0.18, 12), pantsMat);
+  pelvis.position.y = 0.92;
+  pelvis.scale.set(1.12, 1, 0.78);
