@@ -358,3 +358,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const beaconLights: THREE.MeshBasicMaterial[] = [];
 
   const sky = new Sky();
+  sky.scale.setScalar(4500);
+  scene.add(sky);
+
