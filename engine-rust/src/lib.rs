@@ -238,3 +238,6 @@ pub extern "C" fn step_hypercar_physics(
         0.042
     } else {
         0.0
+    } * clamp_f32(state.speed.abs() / 30.0, 0.0, 1.0);
+
+    let susp_blend = clamp_f32(9.0 * safe_dt, 0.0, 1.0);
