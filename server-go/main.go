@@ -115,3 +115,6 @@ func (h *Hub) activePlayers() []Telemetry {
 
 func buildMux(hub *Hub) *http.ServeMux {
 	mux := http.NewServeMux()
+
+	mux.HandleFunc("/health", withCORS(func(w http.ResponseWriter, _ *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
