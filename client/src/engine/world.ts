@@ -781,3 +781,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const applyTimePreset = (
     preset: TimePreset,
+    renderer: THREE.WebGLRenderer,
+    sc: THREE.Scene,
+    sunLight: THREE.DirectionalLight,
