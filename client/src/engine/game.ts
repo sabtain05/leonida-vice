@@ -169,3 +169,6 @@ export class LeonidaEngine {
       hairColor: 0x1c1917,
       hasSunglasses: true,
       isPlayer: true,
+      hasGun: true,
+      heightScale: 1.03
+    });
