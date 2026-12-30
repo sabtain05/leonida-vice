@@ -109,3 +109,6 @@ async Task ShowPursuitsAsync()
     {
         var data = await http.GetFromJsonAsync<PursuitsResponse>($"{telemetryBase}/api/pursuits");
         Console.WriteLine($"--- {data?.Dispatch ?? "VCPD PURSUIT DISPATCH"} ---");
+        if (data?.Pursuits == null || data.Pursuits.Count == 0)
+        {
+            Console.WriteLine("  All Florida districts clear. No active pursuits.");
