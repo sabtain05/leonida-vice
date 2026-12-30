@@ -427,3 +427,6 @@ export class LeonidaEngine {
     if (e.code === 'KeyV') this.summonHypercar();
     if (e.code === 'Digit1') this.player.weaponIdx = 0;
     if (e.code === 'Digit2') this.player.weaponIdx = 1;
+    if (e.code === 'Digit3') this.player.weaponIdx = 2;
+    if (e.code === 'Digit4') this.player.weaponIdx = 3;
+  };
