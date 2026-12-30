@@ -253,3 +253,6 @@ function createPalmTree(
 
 function createLifeguardTower(x: number, z: number, accentColor: number): THREE.Group {
   const g = new THREE.Group();
+  const woodMat = new THREE.MeshStandardMaterial({ color: 0xc29b6e, roughness: 0.85 });
+  const wallMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.55 });
+  const trimMat = new THREE.MeshStandardMaterial({ color: accentColor, roughness: 0.45 });
