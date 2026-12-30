@@ -376,3 +376,6 @@ export function buildSculptedCar(
     bodyGroup.add(skirt);
   }
 
+  const diffuser = new THREE.Mesh(new THREE.BoxGeometry(2.12, 0.28, 0.56), carbonMat);
+  diffuser.position.set(0, 0.36, -2.52);
+  bodyGroup.add(diffuser);
