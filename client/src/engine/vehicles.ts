@@ -457,3 +457,6 @@ export function buildSculptedCar(
   const wheelPositions: [number, number, boolean][] = [
     [-1.08, 1.52, true],
     [1.08, 1.52, true],
+    [-1.12, -1.46, false],
+    [1.12, -1.46, false]
+  ];
