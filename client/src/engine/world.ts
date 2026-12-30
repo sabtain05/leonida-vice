@@ -805,3 +805,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     sc.fog = new THREE.FogExp2(preset.fogColor, preset.fogDensity);
     sunLight.color.setHex(preset.sunColor);
     sunLight.intensity = preset.sunIntensity;
+    sunLight.position.copy(sunDir).multiplyScalar(220);
+    sunLight.position.y = Math.max(28, sunLight.position.y);
+
