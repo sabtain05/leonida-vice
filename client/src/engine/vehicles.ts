@@ -472,3 +472,4 @@ export function buildSculptedCar(
 
   scene.add(root);
   return { mesh: root, bodyGroup, wheelSpins, frontSteerPivots, brakeMat, lightBar };
+}
