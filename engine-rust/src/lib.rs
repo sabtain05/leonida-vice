@@ -250,3 +250,6 @@ pub extern "C" fn step_hypercar_physics(
     state.exhaust_pop = if new_gear > prev_gear && state.speed > 26.0 {
         1
     } else {
+        0
+    };
+    state.gear = new_gear;
