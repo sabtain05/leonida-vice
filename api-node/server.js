@@ -100,3 +100,6 @@ app.post('/api/score', (req, res) => {
   };
   const scores = readScores();
   scores.push(entry);
+  scores.sort((a, b) => b.cash - a.cash);
+  writeScores(scores.slice(0, 60));
+  res.status(201).json({ saved: entry });
