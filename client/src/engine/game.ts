@@ -799,3 +799,6 @@ export class LeonidaEngine {
             p.wanted = Math.min(5, p.wanted + 1);
             this.audio.playPickup();
           }
+          break;
+        }
+      }
