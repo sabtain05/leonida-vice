@@ -64,3 +64,6 @@ export default function App() {
                   <div style={{ height: '100%', width: `${hud.hp}%`, background: 'linear-gradient(90deg,#dc2626,#f87171)' }} />
                 </div>
                 <div style={{ height: 6, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden' }}>
+                  <div style={{ height: '100%', width: `${hud.armor}%`, background: 'linear-gradient(90deg,#0284c7,#38bdf8)' }} />
+                </div>
+                <div style={{ fontSize: 12, display: 'flex', justifyContent: 'space-between', marginTop: 8, color: '#e2e8f0' }}>
