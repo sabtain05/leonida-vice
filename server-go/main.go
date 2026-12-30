@@ -43,3 +43,6 @@ func newHub() *Hub {
 }
 
 func classifyDistrict(x, z float64) string {
+	if x >= 274 {
+		return "VICE BEACH SHORELINE"
+	}
