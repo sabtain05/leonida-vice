@@ -574,3 +574,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
         const trimCol = neonPalette[blockIdx % neonPalette.length];
         const neonMat = new THREE.MeshStandardMaterial({
+          color: trimCol,
+          emissive: new THREE.Color(trimCol),
+          emissiveIntensity: 1.5,
