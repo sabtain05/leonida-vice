@@ -238,3 +238,6 @@ function createPalmTree(
     frond.scale.set(sc, sc, sc);
     crown.add(frond);
   }
+
+  for (let c = 0; c < 4; c++) {
+    const nut = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 8), coconutMat);
