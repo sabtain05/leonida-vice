@@ -406,3 +406,6 @@ export class LeonidaEngine {
     this.audio.init();
     this.audio.setMuted(!this.audio.muted);
     return this.audio.muted;
+  }
+
+  private resize = (): void => {
