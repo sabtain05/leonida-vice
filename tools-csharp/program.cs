@@ -13,3 +13,6 @@ Console.WriteLine("================================================");
 switch (command)
 {
     case "leaderboard":
+        await ShowLeaderboardAsync();
+        break;
+    case "hypercars":
