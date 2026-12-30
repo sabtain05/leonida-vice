@@ -172,3 +172,6 @@ function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
   return s;
 }
 
+function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: THREE.Group } {
+  const pivot = new THREE.Group();
+  const spin = new THREE.Group();
