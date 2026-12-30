@@ -142,3 +142,6 @@ export interface CarRig {
   hp: number;
   driver: 'player' | 'npc' | 'cop' | null;
   aiTimer: number;
+  laneDir: number;
+}
+
