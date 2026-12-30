@@ -616,3 +616,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         podium.receiveShadow = true;
         scene.add(podium);
 
+        const shaft = new THREE.Mesh(new THREE.BoxGeometry(cw * 0.88, baseH, cd * 0.88), towerMat);
+        shaft.position.set(bx, 6.8 + baseH * 0.5, bz);
+        shaft.castShadow = true;
