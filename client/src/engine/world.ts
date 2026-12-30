@@ -244,3 +244,6 @@ function createPalmTree(
     const a = (c / 4) * Math.PI * 2;
     nut.position.set(Math.cos(a) * 0.32, -0.35, Math.sin(a) * 0.32);
     crown.add(nut);
+  }
+
+  group.add(crown);
