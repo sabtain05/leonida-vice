@@ -175,3 +175,6 @@ function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
 function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: THREE.Group } {
   const pivot = new THREE.Group();
   const spin = new THREE.Group();
+
+  const tireMat = new THREE.MeshStandardMaterial({ color: 0x14171d, roughness: 0.84, metalness: 0.06 });
+  const rimMat = new THREE.MeshPhysicalMaterial({ color: 0xdbe4ef, metalness: 0.92, roughness: 0.16, clearcoat: 0.5 });
