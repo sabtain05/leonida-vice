@@ -415,3 +415,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         float w2 = cos(wp.x * 0.11 - uTime * 1.9 + wp.z * 0.05) * 0.14;
         float w3 = sin((wp.x + wp.z) * 0.22 + uTime * 2.5) * 0.06;
         wp.y += (w1 + w2 + w3);
+        vWave = w1 + w2;
+        vWorldPos = wp.xyz;
+        gl_Position = projectionMatrix * viewMatrix * wp;
