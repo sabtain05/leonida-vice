@@ -157,3 +157,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
   g.moveTo(128, 508);
   g.quadraticCurveTo(128, 250, 128, 12);
   g.stroke();
+
+  for (let i = 0; i < 34; i++) {
+    const t = i / 33;
