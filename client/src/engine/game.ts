@@ -580,3 +580,6 @@ export class LeonidaEngine {
     this.worldTime += dt;
     this.world.updateWorld(this.worldTime);
 
+    if (p.fireCd > 0) p.fireCd -= dt;
+    if (this.banner.timer > 0) this.banner.timer -= dt;
+
