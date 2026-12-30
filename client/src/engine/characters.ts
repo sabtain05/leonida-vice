@@ -241,3 +241,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
       slide.position.set(0, 0.03, 0.11);
       const grip = new THREE.Mesh(new THREE.BoxGeometry(0.038, 0.1, 0.06), gunMat);
       grip.position.set(0, -0.03, 0.02);
+      grip.rotation.x = 0.22;
+      gunGroup.add(slide, grip);
+      gunGroup.position.set(0, -0.29, 0.05);
