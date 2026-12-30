@@ -16,3 +16,6 @@ export interface BuildingBox {
   h: number;
 }
 
+export interface TimePreset {
+  label: string;
+  clock: string;
