@@ -283,3 +283,6 @@ mod tests {
             depth: 47.0,
             height: 24.0,
         };
+        let out = resolve_entity_building_3d(232.0, 42.0, 2.4, b);
+        assert!(out.x >= 210.0 + 23.5 + 2.39);
+    }
