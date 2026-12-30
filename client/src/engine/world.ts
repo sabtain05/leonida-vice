@@ -589,3 +589,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         const signMat = new THREE.MeshStandardMaterial({
           map: signTex,
           emissiveMap: signTex,
+          emissive: new THREE.Color(0xffffff),
+          emissiveIntensity: 1.35,
+          roughness: 0.2
