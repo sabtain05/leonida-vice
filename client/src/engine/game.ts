@@ -403,3 +403,6 @@ export class LeonidaEngine {
   }
 
   public toggleMute(): boolean {
+    this.audio.init();
+    this.audio.setMuted(!this.audio.muted);
+    return this.audio.muted;
