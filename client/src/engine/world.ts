@@ -196,3 +196,6 @@ function createPalmTree(
   height: number,
   leanX: number,
   leanZ: number,
+  barkMat: THREE.MeshStandardMaterial,
+  frondGeo: THREE.BufferGeometry,
+  frondMat: THREE.MeshStandardMaterial,
