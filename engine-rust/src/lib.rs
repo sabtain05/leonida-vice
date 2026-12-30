@@ -154,3 +154,6 @@ pub extern "C" fn integrate_drift_velocity(
         x: vx + (target_vx - vx) * factor,
         y: vy + (target_vy - vy) * factor,
     }
+}
+
+#[no_mangle]
