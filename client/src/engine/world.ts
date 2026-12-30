@@ -295,3 +295,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   g.add(ramp);
 
   const buoy = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.09, 8, 18), new THREE.MeshStandardMaterial({ color: 0xef4444, roughness: 0.4 }));
+  buoy.position.set(1.25, 4.2, 0.9);
+  buoy.rotation.y = Math.PI * 0.5;
+  g.add(buoy);
