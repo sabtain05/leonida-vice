@@ -76,3 +76,6 @@ export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: b
     heightScale: 0.94 + (seed % 5) * 0.03
   };
 }
+
+export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRig {
+  const root = new THREE.Group();
