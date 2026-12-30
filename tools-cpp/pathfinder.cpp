@@ -97,3 +97,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
 static GridPos parse_pair(const char* arg, GridPos fallback) {
     int c = fallback.col;
     int r = fallback.row;
+    if (std::sscanf(arg, "%d,%d", &c, &r) == 2) {
+        c = std::max(0, std::min(COLS - 1, c));
+        r = std::max(0, std::min(ROWS - 1, r));
