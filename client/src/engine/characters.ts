@@ -118,3 +118,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   const shoulderGeo = new THREE.SphereGeometry(0.088, 10, 10);
   for (const sx of [-0.215, 0.215]) {
     const cap = new THREE.Mesh(shoulderGeo, shirtMat);
+    cap.position.set(sx, 1.44, 0);
+    bodyPivot.add(cap);
+  }
