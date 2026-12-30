@@ -790,3 +790,6 @@ export class LeonidaEngine {
         const pd = this.peds[j];
         if (Math.hypot(b.x - pd.x, b.z - pd.z) < 0.95) {
           pd.hp -= b.dmg;
+          this.scene.remove(b.mesh);
+          this.bullets.splice(i, 1);
+          if (pd.hp <= 0) {
