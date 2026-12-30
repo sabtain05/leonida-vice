@@ -67,3 +67,6 @@ func withCORS(next http.HandlerFunc) http.HandlerFunc {
 		next(w, r)
 	}
 }
+
+func (h *Hub) record(t Telemetry) Telemetry {
+	if t.Player == "" {
