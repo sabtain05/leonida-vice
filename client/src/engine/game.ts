@@ -346,3 +346,6 @@ export class LeonidaEngine {
   public setPaused(v: boolean): void {
     this.audio.init();
     if (!v && this.gameOver) {
+      this.player.hp = 100;
+      this.player.armor = 75;
+      this.player.wanted = 0;
