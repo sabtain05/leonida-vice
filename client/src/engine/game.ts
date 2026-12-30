@@ -490,3 +490,6 @@ export class LeonidaEngine {
       this.audio.playDoorSlam(false);
       return;
     }
+    const best = this.findNearestCar(7.5);
+    if (best) {
+      if (best.spec.isPolice) p.wanted = Math.min(5, p.wanted + 1);
