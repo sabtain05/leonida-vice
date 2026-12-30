@@ -130,3 +130,6 @@ export interface CarRig {
   mesh: THREE.Group;
   bodyGroup: THREE.Group;
   wheelSpins: THREE.Object3D[];
+  frontSteerPivots: THREE.Object3D[];
+  brakeMat: THREE.MeshStandardMaterial;
+  lightBar?: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial];
