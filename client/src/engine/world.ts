@@ -19,3 +19,6 @@ export interface BuildingBox {
 export interface TimePreset {
   label: string;
   clock: string;
+  elevation: number;
+  azimuth: number;
+  turbidity: number;
