@@ -55,3 +55,6 @@ func classifyDistrict(x, z float64) string {
 	return "BRICKELL DOWNTOWN"
 }
 
+func withCORS(next http.HandlerFunc) http.HandlerFunc {
+	return func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Access-Control-Allow-Origin", "*")
