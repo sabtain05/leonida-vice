@@ -220,3 +220,6 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
   const caliper = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.2, 0.12), caliperMat);
   caliper.position.set(0.08, 0.06, 0.18);
   pivot.add(caliper);
+
+  pivot.add(spin);
+  return { pivot, spin };
