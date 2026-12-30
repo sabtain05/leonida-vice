@@ -4,3 +4,6 @@ var apiBase = Environment.GetEnvironmentVariable("LEONIDA_API") ?? "http://local
 var telemetryBase = Environment.GetEnvironmentVariable("LEONIDA_TELEMETRY") ?? "http://localhost:8080";
 var command = args.Length > 0 ? args[0].ToLowerInvariant() : "summary";
 
+using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(5) };
+
+Console.WriteLine("================================================");
