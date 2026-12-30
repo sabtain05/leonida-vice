@@ -493,3 +493,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       }
     }
   }
+
+  for (let z = -336; z <= 336; z += BLOCK) {
+    for (const off of [-0.28, 0.28]) {
