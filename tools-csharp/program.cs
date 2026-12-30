@@ -106,3 +106,6 @@ async Task ShowFleetAsync()
 async Task ShowPursuitsAsync()
 {
     try
+    {
+        var data = await http.GetFromJsonAsync<PursuitsResponse>($"{telemetryBase}/api/pursuits");
+        Console.WriteLine($"--- {data?.Dispatch ?? "VCPD PURSUIT DISPATCH"} ---");
