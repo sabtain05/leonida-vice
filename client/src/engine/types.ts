@@ -4,3 +4,6 @@ export interface HudSnapshot {
   hp: number;
   armor: number;
   wanted: number;
+  weaponName: string;
+  weaponAmmo: string;
+  district: string;
