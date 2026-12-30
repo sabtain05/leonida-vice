@@ -331,3 +331,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   deck.position.set(0, 1.85, -1.4);
   g.add(deck);
 
+  const cabin = new THREE.Mesh(new THREE.BoxGeometry(3.8, 1.9, 8.2), hullMat);
+  cabin.position.set(0, 2.8, -1.6);
+  cabin.castShadow = true;
