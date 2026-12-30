@@ -475,3 +475,6 @@ export class LeonidaEngine {
         bestD = d;
         best = c;
       }
+    }
+    return best;
+  }
