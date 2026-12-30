@@ -793,3 +793,6 @@ export class LeonidaEngine {
           this.scene.remove(b.mesh);
           this.bullets.splice(i, 1);
           if (pd.hp <= 0) {
+            this.scene.remove(pd.rig.root);
+            this.peds.splice(j, 1);
+            p.cash += 120;
