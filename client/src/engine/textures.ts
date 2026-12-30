@@ -118,3 +118,6 @@ function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTex
     const bv = Math.floor(128 + wave * 2.2);
     bg.fillStyle = `rgb(${bv},${bv},${bv})`;
     bg.fillRect(0, y, 512, 3);
+  }
+  for (let i = 0; i < 14000; i++) {
+    const x = (i * 67 + (i % 13) * 11) % 512;
