@@ -487,3 +487,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     for (let z = -340; z <= 340; z += 18) {
       for (const lane of [-5.5, 5.5]) {
         const dash = new THREE.Mesh(new THREE.PlaneGeometry(0.2, 6.2), whiteLineMat);
+        dash.rotation.x = -Math.PI / 2;
+        dash.position.set(x + lane, 0.025, z);
+        scene.add(dash);
