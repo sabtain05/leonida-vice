@@ -40,3 +40,6 @@ interface BulletEnt {
   dmg: number;
 }
 
+interface ParticleEnt {
+  mesh: THREE.Mesh;
+  vx: number;
