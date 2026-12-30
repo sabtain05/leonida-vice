@@ -247,3 +247,6 @@ export function buildSculptedCar(
     roughness: 0.2,
     clearcoat: 1.0,
     clearcoatRoughness: 0.07,
+    envMapIntensity: 1.25
+  });
+  const carbonMat = new THREE.MeshStandardMaterial({
