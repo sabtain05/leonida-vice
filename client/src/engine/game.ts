@@ -289,3 +289,6 @@ export class LeonidaEngine {
         isCop,
         isBeachgoer: isBeach,
         stride: i * 1.1,
+        aiTimer: 2 + (i % 5),
+        fleeTimer: 0,
+        idleTimer: i % 7 === 0 ? 2.5 : 0
