@@ -85,3 +85,6 @@ export class LeonidaEngine {
   private bullets: BulletEnt[] = [];
   private particles: ParticleEnt[] = [];
   private playerRig!: HumanRig;
+  private camPos = new THREE.Vector3(244, 3.6, -12);
+  private camLook = new THREE.Vector3(244, 1.5, 4);
+  private hudEmitAccum = 0;
