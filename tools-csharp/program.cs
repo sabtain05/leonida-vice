@@ -97,3 +97,6 @@ async Task ShowFleetAsync()
             Console.WriteLine($"  • {d.Player,-14} {d.SpeedKmh,3} KM/H | {d.Vehicle,-22} | {d.District} | Wanted: {d.Wanted}*");
         }
     }
+    catch (Exception ex)
+    {
+        Console.WriteLine($"Unable to reach Go Telemetry at {telemetryBase}: {ex.Message}");
