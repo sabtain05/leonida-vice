@@ -19,3 +19,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 	if rec.Code != http.StatusOK {
 		t.Fatalf("expected 200, got %d", rec.Code)
 	}
+
+	fleetReq := httptest.NewRequest(http.MethodGet, "/api/fleet", nil)
+	fleetRec := httptest.NewRecorder()
