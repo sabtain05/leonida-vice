@@ -502,3 +502,6 @@ export class LeonidaEngine {
         sub: best.spec.isPolice ? 'VCPD PURSUIT INTERCEPTOR' : best.spec.category,
         timer: 2.1
       };
+    }
+  }
+
