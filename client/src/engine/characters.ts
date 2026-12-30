@@ -247,3 +247,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
       elbow.add(gunGroup);
       gun = gunGroup;
     }
+
+    return { shoulder, elbow, gun };
+  };
