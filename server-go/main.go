@@ -64,3 +64,6 @@ func withCORS(next http.HandlerFunc) http.HandlerFunc {
 			w.WriteHeader(http.StatusNoContent)
 			return
 		}
+		next(w, r)
+	}
+}
