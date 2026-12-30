@@ -31,3 +31,6 @@ const CAMERA_MODES = ['Chase Cam', 'Wide Cam', 'Hood Cam'] as const;
 interface BulletEnt {
   mesh: THREE.Mesh;
   x: number;
+  y: number;
+  z: number;
+  vx: number;
