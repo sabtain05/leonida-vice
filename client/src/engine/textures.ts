@@ -133,3 +133,6 @@ function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTex
 
 function createPalmBarkTexture(): THREE.CanvasTexture {
   const [c, g] = makeCanvas(256, 512);
+  g.fillStyle = '#7e6c5a';
+  g.fillRect(0, 0, 256, 512);
+  for (let y = 0; y < 512; y += 16) {
