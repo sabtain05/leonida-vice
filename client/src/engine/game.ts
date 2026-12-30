@@ -895,3 +895,6 @@ export class LeonidaEngine {
     const mc = this.miniCtx;
     const mw = this.minimap.width;
     const mh = this.minimap.height;
+    const sc = 0.28;
+    const p = this.player;
+
