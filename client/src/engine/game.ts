@@ -100,3 +100,6 @@ export class LeonidaEngine {
     cash: 2500,
     wanted: 0,
     weaponIdx: 1,
+    weapons: WEAPONS.map(w => ({ ...w })),
+    fireCd: 0,
+    car: null as CarRig | null,
