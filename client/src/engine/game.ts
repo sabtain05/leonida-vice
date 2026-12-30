@@ -10,3 +10,6 @@ import {
 import { createMaterialLibrary, MaterialLibrary } from './textures';
 import { HudSnapshot } from './types';
 import { buildSculptedCar, CarRig, HYPERCAR_SPECS } from './vehicles';
+import {
+  BEACH_X,
+  BLOCK,
