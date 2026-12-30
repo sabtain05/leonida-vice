@@ -166,3 +166,6 @@ function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
   const roofY = style === 'hypercar' ? 1.33 : style === 'track' ? 1.37 : 1.42;
   s.moveTo(-1.82, 0.9);
   s.lineTo(1.22, 0.9);
+  s.quadraticCurveTo(0.54, roofY + 0.03, -0.28, roofY);
+  s.quadraticCurveTo(-1.18, roofY - 0.1, -1.82, 0.9);
+  s.closePath();
