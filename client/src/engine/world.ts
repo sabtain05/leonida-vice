@@ -178,3 +178,6 @@ function buildCurvedPalmFrondGeometry(): THREE.PlaneGeometry {
   geo.translate(0, 3.2, 0);
   const pos = geo.attributes.position;
   for (let i = 0; i < pos.count; i++) {
+    const y = pos.getY(i);
+    const t = y / 6.4;
+    const archZ = t * 5.2;
