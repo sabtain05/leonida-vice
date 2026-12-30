@@ -535,3 +535,6 @@ export class LeonidaEngine {
     m.position.set(x, y, z);
     this.scene.add(m);
     this.particles.push({ mesh: m, vx, vy, vz, life, maxLife: life, grow });
+  }
+
+  private fire(): void {
