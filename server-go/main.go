@@ -79,3 +79,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		t.Vehicle = "ON FOOT"
 	}
 	if t.Gear == "" {
+		t.Gear = "FOOT"
+	}
+	if t.TimeOfDay == "" {
