@@ -25,3 +25,4 @@ export interface HudSnapshot {
   bannerTitle: string;
   bannerSub: string;
   bannerVisible: boolean;
+}
