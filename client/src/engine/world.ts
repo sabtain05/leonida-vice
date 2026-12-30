@@ -88,3 +88,6 @@ export const TIME_PRESETS: TimePreset[] = [
     azimuth: 120,
     turbidity: 14,
     rayleigh: 0.65,
+    mieCoefficient: 0.006,
+    mieDirectionalG: 0.8,
+    fogColor: 0x0b1226,
