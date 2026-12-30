@@ -13,3 +13,6 @@ echo "[2/7] Installing & building Three.js + React + TypeScript 3D client..."
 
 if command -v cargo >/dev/null 2>&1; then
   echo "[3/7] Testing Rust 3D hypercar physics engine..."
+  (cd "$ROOT_DIR/engine-rust" && cargo test)
+fi
+
