@@ -7,3 +7,6 @@ import (
 	"net/http/httptest"
 	"testing"
 )
+
+func TestTelemetryFleetAndPursuits(t *testing.T) {
+	hub := newHub()
