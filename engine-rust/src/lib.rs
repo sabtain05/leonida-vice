@@ -79,3 +79,6 @@ pub extern "C" fn resolve_circle_aabb(
     bw: f32,
     bh: f32,
 ) -> Vec2 {
+    let closest_x = clamp_f32(cx, bx, bx + bw);
+    let closest_y = clamp_f32(cy, by, by + bh);
+    let dx = cx - closest_x;
