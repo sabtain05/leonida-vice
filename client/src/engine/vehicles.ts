@@ -97,3 +97,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     profile: 'v8',
     hasWing: true
   },
+  {
+    id: 'portofino',
+    name: 'Enus Vice Spyder',
