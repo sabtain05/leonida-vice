@@ -181,3 +181,6 @@ export class LeonidaEngine {
     this.minimap = el;
     this.miniCtx = el ? el.getContext('2d') : null;
   }
+
+  public resetRun(): void {
+    this.cars.forEach(c => this.scene.remove(c.mesh));
