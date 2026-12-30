@@ -352,3 +352,6 @@ export class LeonidaEngine {
       this.player.x = 248;
       this.player.z = 4;
       this.player.car = null;
+      this.playerRig.root.visible = true;
+      this.gameOver = false;
+    }
