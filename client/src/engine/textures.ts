@@ -64,3 +64,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
       g.lineTo(cx, cy);
     }
     g.stroke();
+  }
+
+  g.fillStyle = 'rgba(255,255,255,0.03)';
