@@ -112,3 +112,6 @@ export default function App() {
         </div>
       )}
 
+      {hud?.bannerVisible && (
+        <div style={{ position: 'absolute', top: '18%', left: '50%', transform: 'translateX(-50%)', background: 'rgba(10, 14, 24, 0.92)', backdropFilter: 'blur(10px)', border: '1px solid rgba(244, 114, 182, 0.65)', borderRadius: 14, padding: '12px 26px', textAlign: 'center', pointerEvents: 'none' }}>
+          <div style={{ fontSize: 20, fontWeight: 900, color: '#f8fafc', letterSpacing: '0.05em' }}>{hud.bannerTitle}</div>
