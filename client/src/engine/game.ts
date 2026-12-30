@@ -280,3 +280,6 @@ export class LeonidaEngine {
       this.peds.push({
         rig,
         x: px,
+        z: pz,
+        angle,
+        targetAngle: angle,
