@@ -364,3 +364,6 @@ export function buildSculptedCar(
     engineBay.position.set(0, 1.06, -1.52);
     bodyGroup.add(engineBay);
   }
+
+  const splitter = new THREE.Mesh(new THREE.BoxGeometry(2.24, 0.08, 0.72), carbonMat);
+  splitter.position.set(0, 0.28, 2.48);
