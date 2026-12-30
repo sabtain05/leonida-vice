@@ -130,3 +130,6 @@ function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTex
     bump: configureRepeat(new THREE.CanvasTexture(bc), 4, 24, false)
   };
 }
+
+function createPalmBarkTexture(): THREE.CanvasTexture {
+  const [c, g] = makeCanvas(256, 512);
