@@ -787,3 +787,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     hemiLight: THREE.HemisphereLight
   ) => {
     const uniforms = sky.material.uniforms;
+    uniforms['turbidity'].value = preset.turbidity;
+    uniforms['rayleigh'].value = preset.rayleigh;
+    uniforms['mieCoefficient'].value = preset.mieCoefficient;
