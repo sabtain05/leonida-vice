@@ -883,3 +883,6 @@ export class LeonidaEngine {
         p.car ? 1.15 : 1.55,
         p.z + Math.cos(yaw) * 8
       );
+      this.camPos.lerp(desiredPos, Math.min(1, 8.5 * dt));
+      this.camLook.lerp(desiredLook, Math.min(1, 12 * dt));
+    }
