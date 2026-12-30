@@ -835,3 +835,6 @@ export class LeonidaEngine {
       const targets: [number, number][] = [
         [-168, -168],
         [244, 168],
+        [-84, 168],
+        [168, -168],
+        [244, -210]
