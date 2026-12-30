@@ -127,3 +127,6 @@ int main(int argc, char** argv) {
         std::cout << "{\"unit\":\"VCPD Vice Interceptor\",\"distanceMeters\":" << total_meters
                   << ",\"waypoints\":[";
         for (size_t i = 0; i < route.size(); ++i) {
+            if (i > 0) std::cout << ",";
+            std::cout << "{\"col\":" << route[i].col << ",\"row\":" << route[i].row
+                      << ",\"x\":" << world_x(route[i].col) << ",\"z\":" << world_z(route[i].row)
