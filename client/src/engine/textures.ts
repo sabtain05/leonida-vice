@@ -94,3 +94,6 @@ function createSidewalkTexture(): THREE.CanvasTexture {
     g.fillStyle = i % 2 === 0 ? 'rgba(255,255,255,0.07)' : 'rgba(60,52,44,0.07)';
     g.fillRect(x, y, 2, 2);
   }
+  g.strokeStyle = 'rgba(92,84,74,0.48)';
+  g.lineWidth = 2;
+  for (let p = 0; p <= 512; p += tile) {
