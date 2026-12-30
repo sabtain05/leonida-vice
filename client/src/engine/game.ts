@@ -340,3 +340,6 @@ export class LeonidaEngine {
     window.removeEventListener('mouseup', this.onMouseUp);
     window.removeEventListener('mousemove', this.onMouseMove);
     this.containerCanvas.removeEventListener('contextmenu', this.onContextMenu);
+    this.renderer.dispose();
+  }
+
