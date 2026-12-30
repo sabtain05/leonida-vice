@@ -7,3 +7,6 @@ export interface HudSnapshot {
   weaponName: string;
   weaponAmmo: string;
   district: string;
+  speedKmh: number;
+  rpmRatio: number;
+  gear: string;
