@@ -604,3 +604,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         );
         awning.position.set(bx + cw * 0.5 + 1.5, 4.1, bz);
         awning.rotation.z = -0.14;
+        awning.castShadow = true;
+        scene.add(awning);
+      } else {
