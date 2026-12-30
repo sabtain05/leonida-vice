@@ -277,3 +277,6 @@ function createSoftShadowTexture(): THREE.CanvasTexture {
   return new THREE.CanvasTexture(c);
 }
 
+export function createMaterialLibrary(): MaterialLibrary {
+  const asphalt = createAsphaltTextures();
+  const sand = createSandTextures();
