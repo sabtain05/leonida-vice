@@ -163,3 +163,6 @@ function buildLowerBodyShape(style: CarStyle): THREE.Shape {
 
 function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
+  const roofY = style === 'hypercar' ? 1.33 : style === 'track' ? 1.37 : 1.42;
+  s.moveTo(-1.82, 0.9);
+  s.lineTo(1.22, 0.9);
