@@ -208,3 +208,6 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
     const spoke = new THREE.Mesh(spokeGeo, rimMat);
     spoke.position.x = 0.15;
     spoke.rotation.x = a;
+    spin.add(spoke);
+  }
+
