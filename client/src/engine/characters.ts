@@ -142,3 +142,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
   const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.058, 0.068, 0.12, 10), skinMat);
   neck.position.y = 1.54;
+  bodyPivot.add(neck);
+
+  const headGroup = new THREE.Group();
