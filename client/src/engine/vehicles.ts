@@ -22,3 +22,6 @@ export interface CarSpec {
 export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'chiron',
+    name: 'Truffade Veyra Chiron',
+    category: 'HYPERCAR • W16',
+    style: 'hypercar',
