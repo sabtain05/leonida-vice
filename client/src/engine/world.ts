@@ -601,3 +601,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         const awning = new THREE.Mesh(
           new THREE.BoxGeometry(3.4, 0.22, cw * 0.65),
           new THREE.MeshStandardMaterial({ color: awningColors[blockIdx % awningColors.length], roughness: 0.65 })
+        );
+        awning.position.set(bx + cw * 0.5 + 1.5, 4.1, bz);
+        awning.rotation.z = -0.14;
