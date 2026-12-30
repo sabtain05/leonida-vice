@@ -61,3 +61,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
     for (let s = 0; s < 6; s++) {
       cx += ((k + s) % 2 === 0 ? 18 : -14);
       cy += 22;
+      g.lineTo(cx, cy);
+    }
+    g.stroke();
