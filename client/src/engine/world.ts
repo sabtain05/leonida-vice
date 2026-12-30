@@ -586,3 +586,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         scene.add(topBar);
 
         const signTex = createNeonSignTexture(hotelNames[blockIdx % hotelNames.length], trimCol);
+        const signMat = new THREE.MeshStandardMaterial({
+          map: signTex,
+          emissiveMap: signTex,
