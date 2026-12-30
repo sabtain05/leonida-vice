@@ -142,3 +142,6 @@ int main(int argc, char** argv) {
         int wx = world_x(route[i].col);
         int wz = world_z(route[i].row);
         std::cout << "  " << (i + 1) << ". (" << wx << ", " << wz << ") ["
+                  << district_for(route[i].col, route[i].row) << "]\n";
+    }
+    return 0;
