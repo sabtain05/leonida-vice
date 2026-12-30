@@ -64,3 +64,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     name: 'Grotti SF90 Stradale',
     category: 'SUPERCAR • HYBRID V8',
     style: 'supercar',
+    color: 0xdc1428,
+    accentColor: 0x111318,
+    caliperColor: 0xfacc15,
