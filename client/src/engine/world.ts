@@ -280,3 +280,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   g.add(cabin);
 
   const stripe = new THREE.Mesh(new THREE.BoxGeometry(2.86, 0.5, 2.86), trimMat);
+  stripe.position.set(-0.2, 3.7, 0);
+  g.add(stripe);
+
