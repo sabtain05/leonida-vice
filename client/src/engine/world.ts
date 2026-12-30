@@ -709,3 +709,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   }
 
   const umbrellaColors = [0x06b6d4, 0xf43f5e, 0xfacc15, 0xf97316, 0x3b82f6];
+  const umbPoleGeo = new THREE.CylinderGeometry(0.05, 0.05, 2.4, 6);
+  const umbTopGeo = new THREE.ConeGeometry(1.75, 0.65, 10);
+  const loungerGeo = new THREE.BoxGeometry(0.85, 0.24, 2.1);
