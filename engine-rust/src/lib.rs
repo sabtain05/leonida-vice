@@ -253,3 +253,6 @@ pub extern "C" fn step_hypercar_physics(
         0
     };
     state.gear = new_gear;
+    state
+}
+
