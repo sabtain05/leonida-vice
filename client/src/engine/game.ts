@@ -97,3 +97,6 @@ export class LeonidaEngine {
     stride: 0,
     hp: 100,
     armor: 75,
+    cash: 2500,
+    wanted: 0,
+    weaponIdx: 1,
