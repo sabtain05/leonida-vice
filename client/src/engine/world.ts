@@ -772,3 +772,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     new THREE.MeshBasicMaterial({ color: 0xffb800, transparent: true, opacity: 0.18, side: THREE.DoubleSide, depthWrite: false })
   );
   beamMesh.position.y = 12;
+  missionRing.add(ringMesh, beamMesh);
+  missionRing.position.set(-168, 0.8, -168);
+  scene.add(missionRing);
