@@ -694,3 +694,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       const arm = new THREE.Mesh(armGeo, poleMat);
       arm.position.set(-1.1, 9.1, 0);
       const bulb = new THREE.Mesh(bulbGeo, lampHeadMat);
+      bulb.position.set(-2.1, 8.95, 0);
+      lamp.add(pole, arm, bulb);
+      lamp.position.set(sx, 0, z);
