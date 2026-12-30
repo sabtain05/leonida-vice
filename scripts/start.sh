@@ -13,3 +13,6 @@ trap cleanup EXIT INT TERM
 
 echo "Starting Leonida Vice — Florida 3D Open World Stack..."
 echo "  • Node API:      http://localhost:${PORT:-4000}/api/health"
+echo "  • Go Telemetry:  http://localhost:${GO_PORT:-8080}/health"
+echo "  • 3D Client:     http://localhost:5173"
+
