@@ -763,3 +763,6 @@ export class LeonidaEngine {
         pd.targetAngle += Math.PI * 0.75;
         pd.x = Math.max(minX, Math.min(maxX, pd.x));
         pd.z = Math.max(-305, Math.min(305, pd.z));
+      }
+
+      const pedRatio = pd.speed / 4.2;
