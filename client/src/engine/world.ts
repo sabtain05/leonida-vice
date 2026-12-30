@@ -736,3 +736,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const pierMat = new THREE.MeshStandardMaterial({ color: 0x8d6e53, roughness: 0.86 });
   const pierDeck = new THREE.Mesh(new THREE.BoxGeometry(68, 0.45, 7.2), pierMat);
   pierDeck.position.set(WATER_X + 26, 1.55, 65);
+  pierDeck.castShadow = true;
+  pierDeck.receiveShadow = true;
+  scene.add(pierDeck);
