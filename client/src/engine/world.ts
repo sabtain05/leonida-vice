@@ -376,3 +376,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const sandMat = new THREE.MeshStandardMaterial({
     map: mats.sandMap,
     bumpMap: mats.sandBump,
+    bumpScale: 0.18,
+    roughness: 0.92,
+    metalness: 0.02
