@@ -820,3 +820,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     lampGlows.forEach(b => {
       b.visible = preset.isNight || preset.elevation < 12;
     });
+
+    if (!pmremGen) pmremGen = new THREE.PMREMGenerator(renderer);
+    if (envRT) envRT.dispose();
