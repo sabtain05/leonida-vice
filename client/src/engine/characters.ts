@@ -136,3 +136,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
       new THREE.MeshStandardMaterial({ color: 0xfacc15, metalness: 0.9, roughness: 0.2 })
     );
     badge.rotation.x = Math.PI / 2;
+    badge.position.set(0.1, 1.38, 0.16);
+    bodyPivot.add(badge);
+  }
