@@ -10,3 +10,6 @@ export default function App() {
   const [muted, setMuted] = useState(false);
   const [hud, setHud] = useState<HudSnapshot | null>(null);
 
+  useEffect(() => {
+    if (!canvasRef.current) return;
+    const eng = new LeonidaEngine(canvasRef.current, setHud);
