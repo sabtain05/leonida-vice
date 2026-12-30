@@ -733,3 +733,6 @@ export class LeonidaEngine {
         pd.speed = pd.walkSpeed;
         pd.aiTimer -= dt;
         if (pd.aiTimer <= 0) {
+          if (Math.random() < 0.22) {
+            pd.idleTimer = 1.8 + Math.random() * 2.8;
+          } else {
