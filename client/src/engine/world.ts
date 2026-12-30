@@ -517,3 +517,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const roofMat = new THREE.MeshStandardMaterial({ color: 0x38414e, roughness: 0.88 });
   const chromeMat = new THREE.MeshStandardMaterial({ color: 0xcbd5e1, metalness: 0.85, roughness: 0.22 });
   const awningColors = [0x0ea5e9, 0xf43f5e, 0x10b981, 0xf59e0b];
+  const hotelNames = ['OCEAN PALMS', 'STARLIGHT', 'VICE ROYAL', 'CORAL BAY', 'SUNSET CLUB', 'MIAMI GRAND'];
+  const neonPalette = ['#ff3b9a', '#22d3ee', '#fbbf24', '#34d399', '#fb7185'];
+
