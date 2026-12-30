@@ -682,3 +682,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const poleMat = new THREE.MeshStandardMaterial({ color: 0x2c3542, metalness: 0.75, roughness: 0.32 });
   const lampHeadMat = new THREE.MeshBasicMaterial({ color: 0xfff0c2 });
+  const poleGeo = new THREE.CylinderGeometry(0.11, 0.18, 9.2, 8);
+  const armGeo = new THREE.BoxGeometry(2.4, 0.12, 0.12);
+  const bulbGeo = new THREE.SphereGeometry(0.32, 8, 8);
