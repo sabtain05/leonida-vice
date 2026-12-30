@@ -994,3 +994,6 @@ export class LeonidaEngine {
       this.worldTime += dt * 0.35;
       this.world.updateWorld(this.worldTime);
     }
+
+    this.renderer.render(this.scene, this.camera);
+    this.renderMinimap();
