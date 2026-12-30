@@ -967,3 +967,6 @@ export class LeonidaEngine {
       nearbyVehicle: nearCar ? nearCar.spec.name : null,
       cameraLabel: CAMERA_MODES[this.camModeIdx],
       timeLabel: tm.label,
+      clock: tm.clock,
+      missionTag: `CONTRACT #${this.missionsDone + 1} • ${Math.max(0, Math.ceil(this.mission.timer))}s`,
+      missionTitle: this.mission.title,
