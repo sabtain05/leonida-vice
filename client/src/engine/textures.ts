@@ -52,3 +52,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
   }
 
   g.strokeStyle = 'rgba(14,16,20,0.45)';
+  g.lineWidth = 1.2;
+  for (let k = 0; k < 14; k++) {
+    g.beginPath();
