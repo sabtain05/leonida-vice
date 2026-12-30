@@ -46,3 +46,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 		t.Fatalf("decode pursuits: %v", err)
 	}
 	if len(pursuits.Pursuits) != 1 || pursuits.Pursuits[0].District != "OCEAN DRIVE" {
+		t.Fatalf("unexpected pursuits response: %+v", pursuits)
+	}
+}
