@@ -79,3 +79,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
             if (!best_g.count(nk) || ng < best_g[nk]) {
                 best_g[nk] = ng;
                 parent[nk] = ck;
+                open.push({nc, nr, d, ng, ng + heuristic(nc, nr)});
+            }
+        }
