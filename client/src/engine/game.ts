@@ -439,3 +439,6 @@ export class LeonidaEngine {
     e.preventDefault();
   };
 
+  private onMouseDown = (e: MouseEvent): void => {
+    this.audio.init();
+    if (e.button === 2 || e.shiftKey) {
