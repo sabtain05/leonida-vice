@@ -34,3 +34,6 @@ pub struct BuildingBox3D {
 
 #[repr(C)]
 #[derive(Clone, Copy, Debug)]
+pub struct HypercarSpec {
+    pub max_speed: f32,
+    pub accel: f32,
