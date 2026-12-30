@@ -295,3 +295,6 @@ export function animateHumanRig(
     rig.rightKnee.rotation.x = Math.max(0, -Math.cos(stridePhase)) * 0.72 * Math.min(1.2, move);
 
     rig.leftShoulder.rotation.x = rSwing * 0.78;
+    rig.leftElbow.rotation.x = -0.25 - Math.max(0, lSwing) * 0.45;
+
+    if (aiming) {
