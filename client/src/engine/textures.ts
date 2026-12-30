@@ -19,3 +19,6 @@ function makeCanvas(w: number, h: number): [HTMLCanvasElement, CanvasRenderingCo
   const canvas = document.createElement('canvas');
   canvas.width = w;
   canvas.height = h;
+  return [canvas, canvas.getContext('2d')!];
+}
+
