@@ -298,3 +298,6 @@ export function createMaterialLibrary(): MaterialLibrary {
       createArtDecoTexture('#efe0ce', '#38bdf8', 1),
       createArtDecoTexture('#f0c8b8', '#f472b6', 2),
       createArtDecoTexture('#cce7df', '#fbbf24', 3),
+      createArtDecoTexture('#efe4d6', '#fb7185', 4)
+    ],
+    resortMaps: [
