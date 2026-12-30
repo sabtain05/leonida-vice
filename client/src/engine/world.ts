@@ -145,3 +145,6 @@ export interface FloridaWorld {
     preset: TimePreset,
     renderer: THREE.WebGLRenderer,
     scene: THREE.Scene,
+    sunLight: THREE.DirectionalLight,
+    hemiLight: THREE.HemisphereLight
+  ) => void;
