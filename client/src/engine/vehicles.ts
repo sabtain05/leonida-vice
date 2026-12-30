@@ -127,3 +127,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
 
 export interface CarRig {
   spec: CarSpec;
+  mesh: THREE.Group;
+  bodyGroup: THREE.Group;
+  wheelSpins: THREE.Object3D[];
