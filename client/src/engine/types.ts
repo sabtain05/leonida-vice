@@ -19,3 +19,6 @@ export interface HudSnapshot {
   missionTag: string;
   missionTitle: string;
   missionDesc: string;
+  missionsDone: number;
+  paused: boolean;
+  gameOver: boolean;
