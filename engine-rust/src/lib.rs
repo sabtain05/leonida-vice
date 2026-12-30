@@ -265,3 +265,6 @@ pub extern "C" fn sample_ocean_wave(world_x: f32, world_z: f32, time: f32) -> f3
 }
 
 #[cfg(test)]
+mod tests {
+    use super::*;
+
