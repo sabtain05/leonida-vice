@@ -748,3 +748,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       scene.add(pile);
     }
   }
+
+  const yachtCoords: [number, number, number][] = [
+    [WATER_X + 74, -40, 0.25],
