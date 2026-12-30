@@ -403,3 +403,6 @@ export function buildSculptedCar(
   tailBlade.position.set(0, 0.84, -2.66);
   bodyGroup.add(tailBlade);
 
+  if (spec.hasWing) {
+    const pylonGeo = new THREE.BoxGeometry(0.08, 0.42, 0.24);
+    for (const px of [-0.58, 0.58]) {
