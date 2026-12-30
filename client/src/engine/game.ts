@@ -949,3 +949,6 @@ export class LeonidaEngine {
     if (p.x >= BEACH_X - 2) district = 'VICE BEACH SHORELINE';
     else if (p.x >= 165) district = 'OCEAN DRIVE';
     else if (p.z > 80) district = 'PORT LEONIDA';
+
+    this.onHud({
+      fps: Math.round(this.fpsSmooth),
