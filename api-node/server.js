@@ -88,3 +88,6 @@ app.post('/api/score', (req, res) => {
   const district = String(req.body?.district || 'OCEAN DRIVE').trim().slice(0, 32);
 
   const entry = {
+    id: Date.now(),
+    player,
+    cash,
