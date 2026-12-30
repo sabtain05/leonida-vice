@@ -181,3 +181,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		})
 	}))
 
+	return mux
+}
+
