@@ -307,3 +307,6 @@ export function buildSculptedCar(
     frontFender.scale.set(0.62, 0.82, 1.24);
     const rearFender = new THREE.Mesh(fenderGeo, paintMat);
     rearFender.position.set(fx, 0.72, -1.42);
+    rearFender.scale.set(0.75, 0.92, 1.42);
+    bodyGroup.add(frontFender, rearFender);
+
