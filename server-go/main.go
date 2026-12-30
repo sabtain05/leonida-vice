@@ -160,3 +160,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 			"topSpeed": map[string]any{
 				"kmh":     recSpeed,
 				"driver":  recDriver,
+				"vehicle": recVehicle,
+			},
+			"drivers": active,
