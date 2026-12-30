@@ -295,3 +295,6 @@ export function buildSculptedCar(
   bodyGeo.rotateY(-Math.PI / 2);
 
   const mainBody = new THREE.Mesh(bodyGeo, paintMat);
+  mainBody.castShadow = true;
+  mainBody.receiveShadow = true;
+  bodyGroup.add(mainBody);
