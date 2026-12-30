@@ -82,3 +82,6 @@ pub extern "C" fn resolve_circle_aabb(
     let closest_x = clamp_f32(cx, bx, bx + bw);
     let closest_y = clamp_f32(cy, by, by + bh);
     let dx = cx - closest_x;
+    let dy = cy - closest_y;
+    let d2 = dx * dx + dy * dy;
+    if d2 < radius * radius {
