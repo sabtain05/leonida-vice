@@ -73,3 +73,6 @@ export default function App() {
               </div>
             </div>
           </div>
+
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 14 }}>
+            <div style={{ display: 'flex', alignItems: 'flex-end', gap: 12 }}>
