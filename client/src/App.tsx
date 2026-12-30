@@ -163,3 +163,4 @@ const btnStyle: React.CSSProperties = {
   fontSize: 11,
   fontWeight: 700,
   cursor: 'pointer'
+};
