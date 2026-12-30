@@ -79,3 +79,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
 function createSidewalkTexture(): THREE.CanvasTexture {
   const [c, g] = makeCanvas(512, 512);
   g.fillStyle = '#c8bfb0';
+  g.fillRect(0, 0, 512, 512);
+  const tile = 64;
+  for (let y = 0; y < 512; y += tile) {
