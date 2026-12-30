@@ -112,3 +112,6 @@ export class LeonidaEngine {
     x: -168,
     z: -168,
     reward: 2500,
+    timer: 95
+  };
+  private missionsDone = 0;
