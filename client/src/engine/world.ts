@@ -844,3 +844,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     for (const y of yachts) {
       y.group.position.y = y.baseY + Math.sin(time * 1.5 + y.phase) * 0.22;
       y.group.rotation.z = Math.sin(time * 1.2 + y.phase) * 0.035;
+      y.group.rotation.x = Math.cos(time * 0.95 + y.phase) * 0.022;
+    }
+    const blink = Math.sin(time * 3.8) > 0.2;
