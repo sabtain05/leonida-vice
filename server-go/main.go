@@ -106,3 +106,6 @@ func (h *Hub) activePlayers() []Telemetry {
 		if p.Updated >= cutoff {
 			list = append(list, p)
 		}
+	}
+	sort.Slice(list, func(i, j int) bool {
+		return list[i].SpeedKmh > list[j].SpeedKmh
