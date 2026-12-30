@@ -748,3 +748,6 @@ export class LeonidaEngine {
         if (dCar < 9) {
           pd.fleeTimer = 2.4;
           pd.targetAngle = Math.atan2(pd.x - p.car.x, pd.z - p.car.z);
+        }
+      }
+
