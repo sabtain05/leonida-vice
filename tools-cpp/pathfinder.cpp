@@ -52,3 +52,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
         return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row));
     };
 
+    std::priority_queue<SearchNode, std::vector<SearchNode>, std::greater<SearchNode>> open;
+    std::unordered_map<int, double> best_g;
+    std::unordered_map<int, int> parent;
