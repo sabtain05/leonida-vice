@@ -853,3 +853,6 @@ export class LeonidaEngine {
 
     this.audio.updateAmbient(dt, 0, Math.max(0, Math.min(1, (p.x - 180) / 105)), p.wanted > 0 ? 0.55 : 0, this.worldTime);
 
+    // Smooth GTA-style camera with dynamic hypercar FOV
+    const speedRatio = p.car ? Math.min(1, Math.abs(p.car.speed) / p.car.spec.maxSpeed) : 0;
+    const targetFov = p.car ? 58 + speedRatio * 15 : 54;
