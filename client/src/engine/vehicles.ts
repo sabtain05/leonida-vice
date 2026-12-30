@@ -103,3 +103,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     category: 'LUXURY • DROP-TOP',
     style: 'convertible',
     color: 0xec4899,
+    accentColor: 0xfef3c7,
+    caliperColor: 0xef4444,
+    maxSpeed: 88,
