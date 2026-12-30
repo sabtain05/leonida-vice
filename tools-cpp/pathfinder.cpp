@@ -67,3 +67,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
         open.pop();
         int ck = state_key(cur.col, cur.row);
         if (ck == goal_k) break;
+        if (cur.g > best_g[ck] + 1e-6) continue;
+
+        for (int d = 0; d < 4; ++d) {
