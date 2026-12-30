@@ -250,3 +250,6 @@ export function buildSculptedCar(
     envMapIntensity: 1.25
   });
   const carbonMat = new THREE.MeshStandardMaterial({
+    map: mats.carbonMap,
+    color: 0x22262e,
+    roughness: 0.36,
