@@ -760,3 +760,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     scene.add(yGroup);
     yachts.push({ group: yGroup, baseY: 0.15, phase: idx * 1.4 });
   });
+
+  const missionRing = new THREE.Group();
+  const ringMesh = new THREE.Mesh(
