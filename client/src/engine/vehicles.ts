@@ -259,3 +259,6 @@ export function buildSculptedCar(
     color: 0x091322,
     metalness: 0.85,
     roughness: 0.06,
+    clearcoat: 1.0,
+    envMapIntensity: 1.65
+  });
