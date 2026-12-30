@@ -16,3 +16,6 @@ export interface HudSnapshot {
   cameraLabel: string;
   timeLabel: string;
   clock: string;
+  missionTag: string;
+  missionTitle: string;
+  missionDesc: string;
