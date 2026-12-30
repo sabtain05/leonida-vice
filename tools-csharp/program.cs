@@ -112,3 +112,6 @@ async Task ShowPursuitsAsync()
         if (data?.Pursuits == null || data.Pursuits.Count == 0)
         {
             Console.WriteLine("  All Florida districts clear. No active pursuits.");
+            return;
+        }
+        foreach (var p in data.Pursuits)
