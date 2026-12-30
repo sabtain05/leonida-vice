@@ -16,3 +16,6 @@ All notable changes to Leonida Vice will be documented in this file.
   - Anatomically proportioned smooth 3D humans with jointed hips, knees, shoulders, elbows, diverse outfits, hair styles, sunglasses, and natural walking/sprinting/fleeing crowd AI
 - **Upgraded HUD & Camera (`client/src/App.tsx`, `client/src/engine/game.ts`, `types.ts`)**:
   - Smooth third-person follow camera with dynamic hypercar speed FOV, right-drag orbit, Chase/Wide/Hood views (`C`), hypercar summon (`V`), digital RPM tachometer, and radar minimap
+- **Polyglot Stack Upgrades (v2.0)**:
+  - `engine-rust/` (v0.2.0): Added 3D Florida building collision (`resolve_entity_building_3d`), 6-speed hypercar aerodynamic & drift physics (`step_hypercar_physics`), exhaust backfire detection, Atlantic ocean wave sampler (`sample_ocean_wave`), and unit tests
+  - `server-go/`: Upgraded to 3D telemetry (`x, y, z, heading, speedKmh, gear, rpmRatio, vehicle, district, timeOfDay`), added `/api/fleet` and `/api/pursuits` VCPD dispatch endpoints plus `main_test.go`
