@@ -295,3 +295,6 @@ mod tests {
             brake_force: 92.0,
             aero_drag: 0.42,
             steer_rate: 1.75,
+            drift_rate: 2.45,
+        };
+        let mut st = HypercarState {
