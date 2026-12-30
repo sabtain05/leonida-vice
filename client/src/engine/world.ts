@@ -742,3 +742,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const pilingGeo = new THREE.CylinderGeometry(0.24, 0.28, 3.6, 8);
   for (let px = WATER_X - 4; px <= WATER_X + 58; px += 8) {
+    for (const pz of [62.2, 67.8]) {
+      const pile = new THREE.Mesh(pilingGeo, pierMat);
+      pile.position.set(px, 0.4, pz);
