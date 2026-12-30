@@ -544,3 +544,6 @@ export class LeonidaEngine {
     if (w.ammo <= 0) return;
     p.fireCd = w.rate;
     if (w.ammo !== Infinity) w.ammo -= 1;
+    this.audio.playShot(p.weaponIdx);
+
+    const ox = p.car ? p.car.x : p.x;
