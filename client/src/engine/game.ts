@@ -25,3 +25,6 @@ const WEAPONS = [
   { name: 'Vice MPX SMG', ammo: 180, maxAmmo: 360, rate: 0.08, dmg: 20, range: 105, pellets: 1, spread: 0.06, speed: 210 },
   { name: 'Combat Shotgun', ammo: 36, maxAmmo: 72, rate: 0.65, dmg: 25, range: 75, pellets: 6, spread: 0.16, speed: 175 }
 ];
+
+const CAMERA_MODES = ['Chase Cam', 'Wide Cam', 'Hood Cam'] as const;
+
