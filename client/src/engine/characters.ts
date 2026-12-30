@@ -91,3 +91,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
   const shadowDisc = new THREE.Mesh(
     new THREE.CircleGeometry(0.42, 16),
+    new THREE.MeshBasicMaterial({ color: 0x05070c, transparent: true, opacity: 0.36, depthWrite: false })
+  );
+  shadowDisc.rotation.x = -Math.PI / 2;
