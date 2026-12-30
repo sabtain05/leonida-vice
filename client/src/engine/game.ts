@@ -271,3 +271,6 @@ export class LeonidaEngine {
         px = gx;
         pz = gz;
       }
+
+      const angle = (i % 2 === 0 ? 0 : Math.PI) + ((i % 5) - 2) * 0.15;
+      rig.root.position.set(px, 0, pz);
