@@ -22,3 +22,6 @@ type Telemetry struct {
 	Vehicle         string  `json:"vehicle"`
 	VehicleCategory string  `json:"vehicleCategory"`
 	District        string  `json:"district"`
+	TimeOfDay       string  `json:"timeOfDay"`
+	Wanted          int     `json:"wanted"`
+	Cash            int     `json:"cash"`
