@@ -223,3 +223,6 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
 
   pivot.add(spin);
   return { pivot, spin };
+}
+
+export function buildSculptedCar(
