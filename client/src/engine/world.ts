@@ -106,3 +106,6 @@ export const TIME_PRESETS: TimePreset[] = [
     label: 'Florida Dawn',
     clock: '06:35',
     elevation: 6.2,
+    azimuth: 84,
+    turbidity: 7.4,
+    rayleigh: 2.2,
