@@ -58,3 +58,6 @@ async Task ShowLeaderboardAsync()
         Console.WriteLine($"Unable to reach Node API at {apiBase}: {ex.Message}");
     }
 }
+
+async Task ShowHypercarsAsync()
+{
