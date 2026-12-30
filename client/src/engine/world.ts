@@ -175,3 +175,6 @@ function createNeonSignTexture(text: string, color: string): THREE.CanvasTexture
 
 function buildCurvedPalmFrondGeometry(): THREE.PlaneGeometry {
   const geo = new THREE.PlaneGeometry(2.3, 6.4, 4, 10);
+  geo.translate(0, 3.2, 0);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
