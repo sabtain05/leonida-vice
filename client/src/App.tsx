@@ -7,3 +7,6 @@ export default function App() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const miniRef = useRef<HTMLCanvasElement | null>(null);
   const engineRef = useRef<LeonidaEngine | null>(null);
+  const [muted, setMuted] = useState(false);
+  const [hud, setHud] = useState<HudSnapshot | null>(null);
+
