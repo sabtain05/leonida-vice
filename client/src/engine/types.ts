@@ -22,3 +22,6 @@ export interface HudSnapshot {
   missionsDone: number;
   paused: boolean;
   gameOver: boolean;
+  bannerTitle: string;
+  bannerSub: string;
+  bannerVisible: boolean;
