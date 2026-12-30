@@ -439,3 +439,6 @@ export function buildSculptedCar(
     bLed.position.set(0.32, 1.5, -0.15);
     bodyGroup.add(barBase, rLed, bLed);
     lightBar = [redMat, blueMat];
+  }
+
+  const shadowMat = new THREE.MeshBasicMaterial({
