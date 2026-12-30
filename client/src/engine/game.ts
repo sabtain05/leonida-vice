@@ -898,3 +898,6 @@ export class LeonidaEngine {
     const sc = 0.28;
     const p = this.player;
 
+    mc.fillStyle = '#0e1422';
+    mc.fillRect(0, 0, mw, mh);
+    mc.save();
