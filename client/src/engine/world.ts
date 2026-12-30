@@ -577,3 +577,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
           color: trimCol,
           emissive: new THREE.Color(trimCol),
           emissiveIntensity: 1.5,
+          roughness: 0.25
+        });
+        neonSigns.push(neonMat);
