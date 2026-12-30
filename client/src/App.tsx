@@ -160,3 +160,6 @@ const btnStyle: React.CSSProperties = {
   color: '#f8fafc',
   borderRadius: 9,
   padding: '6px 11px',
+  fontSize: 11,
+  fontWeight: 700,
+  cursor: 'pointer'
