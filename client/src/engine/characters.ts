@@ -1,3 +1,6 @@
 import * as THREE from 'three';
 
 export interface HumanAppearance {
+  skinColor: number;
+  shirtColor: number;
+  pantsColor: number;
