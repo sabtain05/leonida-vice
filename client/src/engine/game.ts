@@ -175,3 +175,6 @@ export class LeonidaEngine {
 
     this.resetRun();
     this.resize();
+  }
+
+  public attachMinimap(el: HTMLCanvasElement | null): void {
