@@ -100,3 +100,6 @@ function createSidewalkTexture(): THREE.CanvasTexture {
     g.beginPath(); g.moveTo(p, 0); g.lineTo(p, 512); g.stroke();
     g.beginPath(); g.moveTo(0, p); g.lineTo(512, p); g.stroke();
   }
+  return configureRepeat(new THREE.CanvasTexture(c), 5, 5, true);
+}
+
