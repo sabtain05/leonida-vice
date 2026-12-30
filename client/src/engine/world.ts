@@ -139,3 +139,6 @@ export interface FloridaWorld {
   yachts: { group: THREE.Group; baseY: number; phase: number }[];
   lampGlows: THREE.Mesh[];
   neonSigns: THREE.MeshStandardMaterial[];
+  beaconLights: THREE.MeshBasicMaterial[];
+  missionRing: THREE.Group;
+  applyTimePreset: (
