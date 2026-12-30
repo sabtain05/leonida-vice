@@ -610,3 +610,6 @@ export class LeonidaEngine {
       c.steerAngle += (targetSteer - c.steerAngle) * Math.min(1, 11 * dt);
       c.frontSteerPivots.forEach(pv => {
         pv.rotation.y = c.steerAngle;
+      });
+
+      if (Math.abs(c.speed) > 1.0) {
