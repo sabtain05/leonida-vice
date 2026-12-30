@@ -175,3 +175,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
       g.closePath();
       g.fill();
     }
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
