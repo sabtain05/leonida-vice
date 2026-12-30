@@ -28,3 +28,6 @@ export default function App() {
   return (
     <div style={{ position: 'relative', width: '100vw', height: '100vh', overflow: 'hidden', fontFamily: "'Inter', system-ui, -apple-system, sans-serif", userSelect: 'none' }}>
       <canvas ref={canvasRef} style={{ width: '100%', height: '100%', display: 'block' }} />
+
+      {hud && (
+        <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
