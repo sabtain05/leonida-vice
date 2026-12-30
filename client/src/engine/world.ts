@@ -793,3 +793,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     uniforms['mieDirectionalG'].value = preset.mieDirectionalG;
 
     const phi = THREE.MathUtils.degToRad(90 - preset.elevation);
+    const theta = THREE.MathUtils.degToRad(preset.azimuth);
+    const sunDir = new THREE.Vector3().setFromSphericalCoords(1, phi, theta);
+    uniforms['sunPosition'].value.copy(sunDir);
