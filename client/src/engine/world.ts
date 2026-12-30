@@ -832,3 +832,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     skyScene.add(envSky);
     envRT = pmremGen.fromScene(skyScene, 0.04);
     sc.environment = envRT.texture;
+  };
+
+  const updateWorld = (time: number) => {
