@@ -76,3 +76,6 @@ pub extern "C" fn resolve_circle_aabb(
     radius: f32,
     bx: f32,
     by: f32,
+    bw: f32,
+    bh: f32,
+) -> Vec2 {
