@@ -145,3 +145,6 @@ function createPalmBarkTexture(): THREE.CanvasTexture {
     g.fillStyle = i % 2 === 0 ? 'rgba(255,245,230,0.08)' : 'rgba(30,22,16,0.12)';
     g.fillRect((i * 41) % 256, (i * 89) % 512, 3, 2);
   }
+  return configureRepeat(new THREE.CanvasTexture(c), 1, 3, true);
+}
+
