@@ -877,3 +877,6 @@ export class LeonidaEngine {
         p.x - Math.sin(yaw) * dist + Math.cos(yaw) * shoulderOffset,
         height,
         p.z - Math.cos(yaw) * dist - Math.sin(yaw) * shoulderOffset
+      );
+      const desiredLook = new THREE.Vector3(
+        p.x + Math.sin(yaw) * 8,
