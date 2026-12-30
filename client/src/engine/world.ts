@@ -442,3 +442,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         waterCol = mix(waterCol, skyRefl, fresnel * 0.62);
 
         vec3 halfVec = normalize(uSunDir + viewDir);
+        float spec = pow(max(dot(normal, halfVec), 0.0), 110.0);
+        waterCol += uSunColor * spec * 1.45;
+
