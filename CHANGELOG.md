@@ -34,3 +34,6 @@ All notable changes to Leonida Vice will be documented in this file.
 - Go real-time player telemetry server (`server-go/`)
 - Node.js + Express.js leaderboard REST API (`api-node/`)
 - C procedural city generator (`tools-c/`)
+- C++17 pursuit A* pathfinder (`tools-cpp/`)
+- C# (.NET 8) leaderboard admin CLI (`tools-csharp/`)
+- Cross-platform setup and launch shell scripts (`scripts/`)
