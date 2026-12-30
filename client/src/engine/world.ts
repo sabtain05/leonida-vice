@@ -553,3 +553,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       scene.add(pad);
 
       const isOceanDrive = bx > 140;
+      const isDowntown = bx < 40 && bz < 60;
+      const cw = bw - 13;
+      const cd = bd - 13;
