@@ -76,3 +76,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     name: 'Progen P1 GTR',
     category: 'HYPERCAR • TRACK',
     style: 'track',
+    color: 0x10b981,
+    accentColor: 0x111827,
+    caliperColor: 0xf97316,
