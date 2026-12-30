@@ -34,3 +34,6 @@ switch (command)
 }
 
 async Task ShowLeaderboardAsync()
+{
+    try
+    {
