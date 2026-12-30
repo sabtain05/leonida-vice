@@ -130,3 +130,6 @@ export interface FloridaWorld {
   sky: Sky;
   oceanUniforms: {
     uTime: { value: number };
+    uSunDir: { value: THREE.Vector3 };
+    uShallow: { value: THREE.Color };
+    uDeep: { value: THREE.Color };
