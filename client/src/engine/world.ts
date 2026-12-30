@@ -256,3 +256,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   const woodMat = new THREE.MeshStandardMaterial({ color: 0xc29b6e, roughness: 0.85 });
   const wallMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.55 });
   const trimMat = new THREE.MeshStandardMaterial({ color: accentColor, roughness: 0.45 });
+  const roofMat = new THREE.MeshStandardMaterial({ color: 0x0f766e, roughness: 0.6 });
+
+  const postGeo = new THREE.CylinderGeometry(0.12, 0.14, 3.2, 8);
