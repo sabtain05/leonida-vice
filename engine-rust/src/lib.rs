@@ -25,3 +25,6 @@ pub struct Aabb {
 #[repr(C)]
 #[derive(Clone, Copy, Debug)]
 pub struct BuildingBox3D {
+    pub cx: f32,
+    pub cz: f32,
+    pub width: f32,
