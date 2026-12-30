@@ -265,3 +265,6 @@ export class LeonidaEngine {
       } else if (i < 16) {
         px = BEACH_X - 4.2 + (i % 2 === 0 ? -1.4 : 1.4);
         pz = -180 + i * 24;
+      } else {
+        const gx = ((i % 6) - 3) * BLOCK + (i % 2 === 0 ? 14 : -14);
+        const gz = -220 + ((i * 53) % 440);
