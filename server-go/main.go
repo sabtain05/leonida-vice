@@ -82,3 +82,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		t.Gear = "FOOT"
 	}
 	if t.TimeOfDay == "" {
+		t.TimeOfDay = "Miami Golden Hour"
+	}
+	t.Updated = time.Now().UnixMilli()
