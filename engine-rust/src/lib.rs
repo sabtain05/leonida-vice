@@ -91,3 +91,6 @@ pub extern "C" fn resolve_circle_aabb(
             return Vec2 {
                 x: cx + (dx / d) * overlap,
                 y: cy + (dy / d) * overlap,
+            };
+        }
+        let dl = cx - bx;
