@@ -544,3 +544,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       blockIdx++;
       const bx = x + BLOCK * 0.5;
       const bz = z + BLOCK * 0.5;
+      const bw = BLOCK - ROAD;
+      const bd = BLOCK - ROAD;
+
