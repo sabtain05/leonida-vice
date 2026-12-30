@@ -103,3 +103,6 @@ func (h *Hub) activePlayers() []Telemetry {
 	list := make([]Telemetry, 0, len(h.players))
 	cutoff := time.Now().Add(-2 * time.Minute).UnixMilli()
 	for _, p := range h.players {
+		if p.Updated >= cutoff {
+			list = append(list, p)
+		}
