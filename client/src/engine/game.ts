@@ -757,3 +757,6 @@ export class LeonidaEngine {
       pd.x += Math.sin(pd.angle) * pd.speed * dt;
       pd.z += Math.cos(pd.angle) * pd.speed * dt;
 
+      const minX = pd.isBeachgoer ? BEACH_X + 2 : -305;
+      const maxX = pd.isBeachgoer ? WATER_X - 7 : BEACH_X - 2;
+      if (pd.x < minX || pd.x > maxX || Math.abs(pd.z) > 305 || this.resolveBuildings(pd, 0.7)) {
