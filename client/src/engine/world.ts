@@ -532,3 +532,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const decoMats = mats.artDecoMaps.map(
     map =>
       new THREE.MeshStandardMaterial({
+        map,
+        roughness: 0.58,
+        metalness: 0.12
