@@ -19,3 +19,6 @@ type Telemetry struct {
 	SpeedKmh        int     `json:"speedKmh"`
 	Gear            string  `json:"gear"`
 	RpmRatio        float64 `json:"rpmRatio"`
+	Vehicle         string  `json:"vehicle"`
+	VehicleCategory string  `json:"vehicleCategory"`
+	District        string  `json:"district"`
