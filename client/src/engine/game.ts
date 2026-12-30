@@ -844,3 +844,6 @@ export class LeonidaEngine {
       this.mission.z = next[1];
       this.mission.timer = 95;
       this.world.missionRing.position.set(this.mission.x, 0.8, this.mission.z);
+    }
+
+    // Keep real-time sun shadow frustum centered around player
