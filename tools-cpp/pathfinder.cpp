@@ -46,3 +46,6 @@ static double road_traffic_cost(int col, int row) {
     if (wx <= 0 && world_z(row) <= 0) return 1.15;  // Brickell downtown traffic
     return 1.0;
 }
+
+static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal) {
+    auto heuristic = [&](int c, int r) {
