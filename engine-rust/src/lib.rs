@@ -193,3 +193,6 @@ pub extern "C" fn step_hypercar_physics(
             state.speed + spec.accel * throttle * drag_factor * safe_dt,
             -spec.max_speed * 0.35,
             spec.max_speed,
+        );
+    } else if throttle < 0.0 {
+        let decel = if state.speed > 0.0 {
