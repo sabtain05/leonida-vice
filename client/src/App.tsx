@@ -70,3 +70,6 @@ export default function App() {
                   <span style={{ fontWeight: 700 }}>{hud.weaponName}</span>
                   <span style={{ color: '#fbbf24', fontWeight: 800 }}>{hud.weaponAmmo}</span>
                 </div>
+              </div>
+            </div>
+          </div>
