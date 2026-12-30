@@ -889,3 +889,6 @@ export class LeonidaEngine {
     this.camera.position.copy(this.camPos);
     this.camera.lookAt(this.camLook);
   }
+
+  private renderMinimap(): void {
+    if (!this.minimap || !this.miniCtx) return;
