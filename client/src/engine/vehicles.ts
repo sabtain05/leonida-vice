@@ -61,3 +61,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   },
   {
     id: 'sf90',
+    name: 'Grotti SF90 Stradale',
+    category: 'SUPERCAR • HYBRID V8',
+    style: 'supercar',
