@@ -268,3 +268,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     leftKnee: leftLeg.knee,
     rightHip: rightLeg.hip,
     rightKnee: rightLeg.knee,
+    leftShoulder: leftArm.shoulder,
+    leftElbow: leftArm.elbow,
+    rightShoulder: rightArm.shoulder,
