@@ -394,3 +394,6 @@ export class LeonidaEngine {
       angle: p.angle,
       speed: 0,
       steerAngle: 0,
+      hp: 180,
+      driver: null,
+      aiTimer: 0,
