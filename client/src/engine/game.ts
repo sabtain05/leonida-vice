@@ -484,3 +484,6 @@ export class LeonidaEngine {
     if (p.car) {
       p.car.driver = null;
       p.x = p.car.x - Math.cos(p.car.angle) * 2.8;
+      p.z = p.car.z + Math.sin(p.car.angle) * 2.8;
+      p.car = null;
+      this.playerRig.root.visible = true;
