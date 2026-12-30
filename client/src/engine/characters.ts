@@ -121,3 +121,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     cap.position.set(sx, 1.44, 0);
     bodyPivot.add(cap);
   }
+
+  if (app.isPlayer) {
+    const collar = new THREE.Mesh(
