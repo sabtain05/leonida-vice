@@ -250,3 +250,6 @@ function createPalmTree(
   group.position.set(x, 0, z);
   return { group, crown };
 }
+
+function createLifeguardTower(x: number, z: number, accentColor: number): THREE.Group {
+  const g = new THREE.Group();
