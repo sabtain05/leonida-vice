@@ -133,3 +133,6 @@ pub extern "C" fn resolve_entity_building_3d(
             let push = if dz >= 0.0 { oz } else { -oz };
             return Vec2 { x: ex, y: ez + push };
         }
+    }
+    Vec2 { x: ex, y: ez }
+}
