@@ -79,3 +79,6 @@ int main(void) {
     printf("\"landmarks\":{\"lifeguardTowers\":[");
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
+        printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
+    }
+    printf("],\"pier\":{\"x\":%d,\"z\":65,\"length\":68},\"yachts\":[", water_x + 26);
