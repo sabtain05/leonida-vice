@@ -721,3 +721,6 @@ export class LeonidaEngine {
       });
     }
 
+    // Update Florida pedestrians
+    for (const pd of this.peds) {
+      if (pd.fleeTimer > 0) {
