@@ -31,3 +31,6 @@ switch (command)
         Console.WriteLine();
         await ShowFleetAsync();
         break;
+}
+
+async Task ShowLeaderboardAsync()
