@@ -100,3 +100,6 @@ pub extern "C" fn resolve_circle_aabb(
         let min_d = dl.min(dr).min(dt).min(db);
         if (min_d - dl).abs() < 0.0001 {
             return Vec2 { x: bx - radius, y: cy };
+        }
+        if (min_d - dr).abs() < 0.0001 {
+            return Vec2 { x: bx + bw + radius, y: cy };
