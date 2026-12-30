@@ -316,3 +316,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   hullShape.quadraticCurveTo(3.0, 2.0, 0, 10.5);
   hullShape.quadraticCurveTo(-3.0, 2.0, -2.6, -8.5);
 
+  const hullGeo = new THREE.ExtrudeGeometry(hullShape, { depth: 2.1, bevelEnabled: true, bevelSize: 0.25, bevelThickness: 0.25 });
+  hullGeo.rotateX(Math.PI / 2);
+  const hull = new THREE.Mesh(hullGeo, hullMat);
