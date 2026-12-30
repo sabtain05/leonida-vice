@@ -1000,3 +1000,6 @@ export class LeonidaEngine {
     this.hudEmitAccum += dt;
     if (this.hudEmitAccum >= 0.06) {
       this.hudEmitAccum = 0;
+      this.emitHud();
+    }
+  };
