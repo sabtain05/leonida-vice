@@ -169,3 +169,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 	mux.HandleFunc("/api/pursuits", withCORS(func(w http.ResponseWriter, _ *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
 		active := hub.activePlayers()
+		wanted := make([]Telemetry, 0)
+		for _, p := range active {
+			if p.Wanted > 0 {
