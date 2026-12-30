@@ -43,3 +43,6 @@ static std::string district_for(int col, int row) {
 static double road_traffic_cost(int col, int row) {
     int wx = world_x(col);
     if (wx >= 252) return 1.25;  // Ocean Drive tourist strip
+    if (wx <= 0 && world_z(row) <= 0) return 1.15;  // Brickell downtown traffic
+    return 1.0;
+}
