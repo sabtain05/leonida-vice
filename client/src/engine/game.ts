@@ -952,3 +952,6 @@ export class LeonidaEngine {
 
     this.onHud({
       fps: Math.round(this.fpsSmooth),
+      cash: p.cash,
+      hp: p.hp,
+      armor: p.armor,
