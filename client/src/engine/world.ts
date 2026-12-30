@@ -190,3 +190,6 @@ function buildCurvedPalmFrondGeometry(): THREE.PlaneGeometry {
   return geo;
 }
 
+function createPalmTree(
+  x: number,
+  z: number,
