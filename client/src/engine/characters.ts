@@ -184,3 +184,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   }
 
   const makeLeg = (xOff: number): { hip: THREE.Group; knee: THREE.Group } => {
+    const hip = new THREE.Group();
+    hip.position.set(xOff, 0.88, 0);
+    bodyPivot.add(hip);
