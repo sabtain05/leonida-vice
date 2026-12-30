@@ -58,3 +58,6 @@ export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: b
       shirtColor: 0x162b52,
       pantsColor: 0x0f1b33,
       shoeColor: 0x111318,
+      hairColor: HAIR_PALETTE[seed % 3],
+      hasSunglasses: true,
+      isPolice: true,
