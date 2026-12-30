@@ -622,3 +622,6 @@ export class LeonidaEngine {
       c.z = Math.max(-335, Math.min(335, c.z + Math.cos(c.angle) * c.speed * dt));
 
       if (this.resolveBuildings(c, 2.4)) {
+        if (Math.abs(c.speed) > 20) this.audio.playCrash(Math.abs(c.speed) / 90);
+        c.speed *= -0.25;
+      }
