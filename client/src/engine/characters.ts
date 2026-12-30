@@ -22,3 +22,6 @@ export interface HumanRig {
   leftKnee: THREE.Group;
   rightHip: THREE.Group;
   rightKnee: THREE.Group;
+  leftShoulder: THREE.Group;
+  leftElbow: THREE.Group;
+  rightShoulder: THREE.Group;
