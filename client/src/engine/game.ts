@@ -643,3 +643,6 @@ export class LeonidaEngine {
 
       const sr = Math.abs(c.speed) / c.spec.maxSpeed;
       const gear = Math.min(6, Math.max(1, Math.ceil(sr * 6)));
+      if (gear > p.lastGear && c.speed > 26) {
+        const exX = c.x - Math.sin(c.angle) * 2.8;
+        const exZ = c.z - Math.cos(c.angle) * 2.8;
