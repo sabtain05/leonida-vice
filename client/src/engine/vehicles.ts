@@ -412,3 +412,6 @@ export function buildSculptedCar(
       bodyGroup.add(pylon);
     }
     const wingBlade = new THREE.Mesh(new THREE.BoxGeometry(2.26, 0.08, 0.44), carbonMat);
+    wingBlade.position.set(0, 1.32, -2.44);
+    wingBlade.rotation.x = 0.12;
+    bodyGroup.add(wingBlade);
