@@ -91,3 +91,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
         if (k == start_k) break;
     }
     std::reverse(path.begin(), path.end());
+    return path;
+}
+
