@@ -346,3 +346,6 @@ export function buildSculptedCar(
     const canopyGeo = new THREE.ExtrudeGeometry(canopyShape, {
       depth: 1.44,
       bevelEnabled: true,
+      bevelSegments: 3,
+      steps: 1,
+      bevelSize: 0.09,
