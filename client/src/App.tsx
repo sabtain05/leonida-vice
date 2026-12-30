@@ -97,3 +97,6 @@ export default function App() {
                 </span>
               </div>
               <div style={{ height: 5, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden', margin: '6px 0' }}>
+                <div style={{ height: '100%', width: `${Math.round(hud.rpmRatio * 100)}%`, background: 'linear-gradient(90deg,#38bdf8,#f59e0b,#ef4444)', transition: 'width 60ms linear' }} />
+              </div>
+              <div style={{ fontSize: 12, color: '#f8fafc', fontWeight: 800 }}>{hud.vehicleName}</div>
