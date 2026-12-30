@@ -28,3 +28,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 		TopSpeed    struct {
 			Kmh int `json:"kmh"`
 		} `json:"topSpeed"`
+	}
+	if err := json.Unmarshal(fleetRec.Body.Bytes(), &fleet); err != nil {
+		t.Fatalf("decode fleet: %v", err)
