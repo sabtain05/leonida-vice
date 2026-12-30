@@ -193,3 +193,6 @@ function buildCurvedPalmFrondGeometry(): THREE.PlaneGeometry {
 function createPalmTree(
   x: number,
   z: number,
+  height: number,
+  leanX: number,
+  leanZ: number,
