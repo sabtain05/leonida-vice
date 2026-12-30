@@ -856,3 +856,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     sky,
     oceanUniforms,
     palmCrowns,
+    yachts,
+    lampGlows,
+    neonSigns,
