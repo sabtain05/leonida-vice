@@ -22,3 +22,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 
 	fleetReq := httptest.NewRequest(http.MethodGet, "/api/fleet", nil)
 	fleetRec := httptest.NewRecorder()
+	mux.ServeHTTP(fleetRec, fleetReq)
+	var fleet struct {
+		ActiveCount int `json:"activeCount"`
