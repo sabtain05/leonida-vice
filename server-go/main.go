@@ -127,3 +127,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 	}))
 
 	mux.HandleFunc("/telemetry", withCORS(func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		if r.Method == http.MethodPost {
+			var t Telemetry
