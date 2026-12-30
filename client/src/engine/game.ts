@@ -109,3 +109,6 @@ export class LeonidaEngine {
   private mission = {
     title: 'Ocean Drive Hyper Run',
     desc: 'Enter any supercar or hypercar (E) and blast to the golden beacon.',
+    x: -168,
+    z: -168,
+    reward: 2500,
