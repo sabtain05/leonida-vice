@@ -229,3 +229,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
     g.fillStyle = '#475569';
     g.fillRect(0, r * rh, 512, 4);
   }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 8;
