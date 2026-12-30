@@ -202,3 +202,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
   const [c, g] = makeCanvas(512, 1024);
   g.fillStyle = '#1d2633';
   g.fillRect(0, 0, 512, 1024);
+  const cols = 8;
+  const rows = 20;
+  const cw = 512 / cols;
