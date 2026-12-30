@@ -85,3 +85,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     hasWing: true
   },
   {
+    id: 'gt3rs',
+    name: 'Pfister Comet GT3 RS',
+    category: 'SUPERCAR • FLAT-6',
