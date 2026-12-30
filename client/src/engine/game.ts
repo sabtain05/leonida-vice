@@ -79,3 +79,6 @@ export class LeonidaEngine {
   private lastPointerY = 0;
   private camOrbitYaw = 0;
   private camOrbitPitch = 0.16;
+
+  private cars: CarRig[] = [];
+  private peds: PedestrianEnt[] = [];
