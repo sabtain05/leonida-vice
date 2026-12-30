@@ -454,3 +454,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         gl_FragColor = vec4(waterCol, 1.0);
       }
     `
+  });
+
+  const oceanMesh = new THREE.Mesh(new THREE.PlaneGeometry(760, WORLD_SIZE + 600, 72, 72), oceanMat);
