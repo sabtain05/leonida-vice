@@ -493,3 +493,6 @@ export class LeonidaEngine {
     const best = this.findNearestCar(7.5);
     if (best) {
       if (best.spec.isPolice) p.wanted = Math.min(5, p.wanted + 1);
+      best.driver = 'player';
+      p.car = best;
+      this.playerRig.root.visible = false;
