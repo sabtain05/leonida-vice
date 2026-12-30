@@ -463,3 +463,6 @@ export function buildSculptedCar(
 
   for (const [wx, wz, isFront] of wheelPositions) {
     const w = buildWheelAssembly(spec.caliperColor);
+    w.pivot.position.set(wx, 0.43, wz);
+    if (wx < 0) w.spin.rotation.y = Math.PI;
+    root.add(w.pivot);
