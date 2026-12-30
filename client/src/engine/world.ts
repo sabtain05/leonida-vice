@@ -142,3 +142,6 @@ export interface FloridaWorld {
   beaconLights: THREE.MeshBasicMaterial[];
   missionRing: THREE.Group;
   applyTimePreset: (
+    preset: TimePreset,
+    renderer: THREE.WebGLRenderer,
+    scene: THREE.Scene,
