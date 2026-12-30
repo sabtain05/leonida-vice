@@ -31,3 +31,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     maxSpeed: 108,
     accel: 64,
     profile: 'v10',
+    hasWing: true
+  },
+  {
