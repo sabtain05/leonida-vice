@@ -70,3 +70,6 @@ func withCORS(next http.HandlerFunc) http.HandlerFunc {
 
 func (h *Hub) record(t Telemetry) Telemetry {
 	if t.Player == "" {
+		t.Player = "Driver"
+	}
+	if t.District == "" {
