@@ -226,3 +226,6 @@ function createPalmTree(
   trunk.receiveShadow = true;
   group.add(trunk);
 
+  const crown = new THREE.Group();
+  crown.position.set(leanX, height - 0.15, leanZ);
+  const frondCount = 10;
