@@ -301,3 +301,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
 
   g.position.set(x, 0, z);
   return g;
+}
+
+function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
