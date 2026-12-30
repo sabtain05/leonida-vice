@@ -868,3 +868,6 @@ export class LeonidaEngine {
     } else {
       const dist = p.car
         ? (this.camModeIdx === 1 ? 10.6 : 7.8) + speedRatio * 1.4
+        : this.camModeIdx === 1 ? 6.2 : 4.2;
+      const height = p.car
+        ? (this.camModeIdx === 1 ? 3.8 : 2.6) + this.camOrbitPitch * 4.5
