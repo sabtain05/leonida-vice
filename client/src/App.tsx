@@ -88,3 +88,6 @@ export default function App() {
                 <div><strong style={{ color: '#fff' }}>Right-Drag</strong> Orbit Cam • <strong style={{ color: '#fff' }}>V</strong> Hypercar</div>
               </div>
             </div>
+
+            <div style={{ background: 'rgba(10, 14, 24, 0.82)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 14, padding: '10px 16px', textAlign: 'right', minWidth: 210, boxShadow: '0 10px 28px rgba(0,0,0,0.4)' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 14 }}>
