@@ -19,3 +19,6 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `Space` | Handbrake Drift (in car) |
 | `V` | Summon a random Exotic Hypercar |
 | `C` | Cycle Camera (Chase / Wide / Hood) |
+| `T` | Cycle Time of Day (Golden Hour / Noon / Night / Dawn) |
+| `Right-Drag` | Orbit camera around character or hypercar |
+| `1` – `4` + `Left-Click` | Switch & fire weapons |
