@@ -922,3 +922,6 @@ export class LeonidaEngine {
     mc.fillStyle = '#fbbf24';
     mc.beginPath();
     mc.arc((this.mission.x - p.x) * sc, (this.mission.z - p.z) * sc, 4.5, 0, Math.PI * 2);
+    mc.fill();
+
+    mc.rotate(-p.angle + Math.PI);
