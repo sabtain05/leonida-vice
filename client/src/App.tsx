@@ -31,3 +31,6 @@ export default function App() {
 
       {hud && (
         <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', padding: 16, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+              <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
