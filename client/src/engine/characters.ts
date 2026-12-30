@@ -172,3 +172,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   if (app.isPolice) {
     const capTop = new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.12, 0.07, 14), shirtMat);
     capTop.position.set(0, 0.12, 0);
+    const brim = new THREE.Mesh(new THREE.CylinderGeometry(0.145, 0.145, 0.016, 14, 1, false, -0.9, 1.8), glassMat);
+    brim.position.set(0, 0.085, 0.06);
+    headGroup.add(capTop, brim);
