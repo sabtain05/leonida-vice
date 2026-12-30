@@ -313,3 +313,6 @@ mod tests {
         for _ in 0..80 {
             st = step_hypercar_physics(st, spec, 1.0, 0.0, 0, 0.05);
             if st.exhaust_pop == 1 {
+                saw_pop = true;
+            }
+        }
