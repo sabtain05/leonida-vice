@@ -10,3 +10,6 @@ export interface HudSnapshot {
   speedKmh: number;
   rpmRatio: number;
   gear: string;
+  vehicleName: string;
+  vehicleCategory: string;
+  nearbyVehicle: string | null;
