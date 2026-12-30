@@ -127,3 +127,6 @@ function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTex
   }
   return {
     map: configureRepeat(new THREE.CanvasTexture(c), 4, 24, true),
+    bump: configureRepeat(new THREE.CanvasTexture(bc), 4, 24, false)
+  };
+}
