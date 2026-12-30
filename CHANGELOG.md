@@ -22,3 +22,6 @@ All notable changes to Leonida Vice will be documented in this file.
   - `api-node/`: Added `/api/hypercars`, `/api/districts`, `/api/stats`, and enriched `/api/leaderboard` + `/api/score` with top speed, vehicle, district, and wanted stars
   - `tools-c/`: Upgraded `mapgen.c` to generate realistic 3D Florida city blocks, Art Deco hotels, skyscrapers, curved palms, lifeguard towers, pier, and yachts matching `world.ts`
   - `tools-cpp/`: Upgraded `pathfinder.cpp` to weighted 3D Florida avenue A* routing with traffic costs, turn penalties, district labels, and `--from`/`--to`/`--json` CLI flags
+  - `tools-csharp/`: Upgraded `program.cs` into a multi-command Florida Operations CLI (`summary`, `leaderboard`, `hypercars`, `fleet`, `pursuits`)
+  - `scripts/`: Updated `setup.sh` and `start.sh` to build, test, and launch all 7 polyglot modules
+
