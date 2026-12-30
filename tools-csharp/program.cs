@@ -85,3 +85,6 @@ async Task ShowFleetAsync()
         Console.WriteLine($"--- LIVE FLORIDA TELEMETRY ({fleet?.ActiveCount ?? 0} Active) ---");
         if (fleet?.TopSpeed != null && fleet.TopSpeed.Kmh > 0)
         {
+            Console.WriteLine($"  Speed Record: {fleet.TopSpeed.Kmh} KM/H by {fleet.TopSpeed.Driver} ({fleet.TopSpeed.Vehicle})");
+        }
+        if (fleet?.Drivers == null || fleet.Drivers.Count == 0)
