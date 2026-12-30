@@ -124,3 +124,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 			"version": "2.0.0",
 			"world":   "Florida 3D Open World",
 		})
+	}))
+
+	mux.HandleFunc("/telemetry", withCORS(func(w http.ResponseWriter, r *http.Request) {
