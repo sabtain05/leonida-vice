@@ -751,3 +751,6 @@ export class LeonidaEngine {
         }
       }
 
+      const diff = Math.atan2(Math.sin(pd.targetAngle - pd.angle), Math.cos(pd.targetAngle - pd.angle));
+      pd.angle += diff * Math.min(1, 5.5 * dt);
+
