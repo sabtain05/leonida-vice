@@ -139,3 +139,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     badge.position.set(0.1, 1.38, 0.16);
     bodyPivot.add(badge);
   }
+
+  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.058, 0.068, 0.12, 10), skinMat);
+  neck.position.y = 1.54;
