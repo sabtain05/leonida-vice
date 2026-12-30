@@ -40,3 +40,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
   bg.fillRect(0, 0, 512, 512);
 
   for (let i = 0; i < 18000; i++) {
+    const x = (i * 73 + (i % 19) * 13) % 512;
+    const y = (i * 137 + (i % 23) * 17) % 512;
+    const v = 28 + ((i * 29) % 34);
