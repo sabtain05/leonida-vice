@@ -43,3 +43,6 @@ export interface PedestrianEnt {
   stride: number;
   aiTimer: number;
   fleeTimer: number;
+  idleTimer: number;
+}
+
