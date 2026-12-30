@@ -106,3 +106,6 @@ export default function App() {
         </div>
       )}
 
+      {hud && !hud.paused && hud.nearbyVehicle && (
+        <div style={{ position: 'absolute', bottom: 108, left: '50%', transform: 'translateX(-50%)', background: 'rgba(10, 14, 24, 0.88)', border: '1px solid rgba(56, 189, 248, 0.5)', borderRadius: 999, padding: '7px 16px', fontSize: 12, fontWeight: 700, color: '#f8fafc', pointerEvents: 'none' }}>
+          Press <span style={{ color: '#38bdf8', fontWeight: 900 }}>E</span> to drive <span style={{ color: '#fbbf24' }}>{hud.nearbyVehicle}</span>
