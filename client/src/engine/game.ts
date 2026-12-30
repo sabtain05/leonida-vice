@@ -433,3 +433,6 @@ export class LeonidaEngine {
 
   private onKeyUp = (e: KeyboardEvent): void => {
     this.keys[e.code] = false;
+  };
+
+  private onContextMenu = (e: MouseEvent): void => {
