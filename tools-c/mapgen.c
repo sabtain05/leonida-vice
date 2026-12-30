@@ -85,3 +85,6 @@ int main(void) {
     const int yacht_coords[4][2] = {{412, -40}, {434, 42}, {406, 128}, {453, -155}};
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
+        printf("{\"x\":%d,\"z\":%d,\"phase\":%.2f}", yacht_coords[i][0], yacht_coords[i][1], next_rand() * 6.28);
+    }
+    printf("]}}\n");
