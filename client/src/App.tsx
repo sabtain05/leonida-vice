@@ -49,3 +49,6 @@ export default function App() {
                 <button type="button" onClick={() => engineRef.current?.summonHypercar()} style={btnStyle}>Summon Hypercar (V)</button>
                 <button type="button" onClick={() => engineRef.current?.cycleCamera()} style={btnStyle}>{hud.cameraLabel} (C)</button>
                 <button type="button" onClick={() => engineRef.current?.cycleTime()} style={btnStyle}>{hud.timeLabel} (T)</button>
+                <button type="button" onClick={() => setMuted(Boolean(engineRef.current?.toggleMute()))} style={btnStyle}>Audio: {muted ? 'Off' : 'On'}</button>
+                <button type="button" onClick={() => engineRef.current?.setPaused(!hud.paused)} style={btnStyle}>Pause</button>
+              </div>
