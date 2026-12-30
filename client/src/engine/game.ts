@@ -274,3 +274,6 @@ export class LeonidaEngine {
 
       const angle = (i % 2 === 0 ? 0 : Math.PI) + ((i % 5) - 2) * 0.15;
       rig.root.position.set(px, 0, pz);
+      rig.root.rotation.y = angle;
+      const walkSpeed = isCop ? 4.4 : i % 4 === 0 ? 5.4 : 2.8 + (i % 3) * 0.55;
+
