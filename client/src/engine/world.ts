@@ -463,3 +463,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const seawallMat = new THREE.MeshStandardMaterial({ map: mats.sidewalkMap, roughness: 0.78 });
   const boardwalk = new THREE.Mesh(new THREE.BoxGeometry(10.5, 0.62, WORLD_SIZE + 80), seawallMat);
+  boardwalk.position.set(BEACH_X - 3, 0.31, 0);
+  boardwalk.receiveShadow = true;
+  scene.add(boardwalk);
