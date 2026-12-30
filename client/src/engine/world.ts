@@ -346,3 +346,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
 
   g.position.set(x, 0.2, z);
   g.rotation.y = yaw;
+  return g;
+}
+
