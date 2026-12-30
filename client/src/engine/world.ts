@@ -379,3 +379,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     bumpScale: 0.18,
     roughness: 0.92,
     metalness: 0.02
+  });
+  const beachGeo = new THREE.PlaneGeometry(WATER_X - BEACH_X + 26, WORLD_SIZE + 180, 12, 4);
+  const bPos = beachGeo.attributes.position;
