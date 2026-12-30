@@ -67,3 +67,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
   }
 
   g.fillStyle = 'rgba(255,255,255,0.03)';
+  g.fillRect(96, 0, 64, 512);
+  g.fillRect(352, 0, 64, 512);
+
