@@ -253,3 +253,6 @@ export function buildSculptedCar(
     map: mats.carbonMap,
     color: 0x22262e,
     roughness: 0.36,
+    metalness: 0.55
+  });
+  const glassMat = new THREE.MeshPhysicalMaterial({
