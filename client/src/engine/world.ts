@@ -163,3 +163,6 @@ function createNeonSignTexture(text: string, color: string): THREE.CanvasTexture
   g.strokeRect(4, 4, 248, 56);
   g.font = 'bold 28px system-ui, sans-serif';
   g.textAlign = 'center';
+  g.textBaseline = 'middle';
+  g.shadowColor = color;
+  g.shadowBlur = 12;
