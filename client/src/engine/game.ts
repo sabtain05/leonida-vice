@@ -496,3 +496,6 @@ export class LeonidaEngine {
       best.driver = 'player';
       p.car = best;
       this.playerRig.root.visible = false;
+      this.audio.playDoorSlam(true);
+      this.banner = {
+        title: best.spec.name,
