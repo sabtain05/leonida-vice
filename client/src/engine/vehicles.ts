@@ -322,3 +322,6 @@ export function buildSculptedCar(
   }
 
   if (spec.style === 'convertible') {
+    const ws = new THREE.Mesh(new THREE.BoxGeometry(1.74, 0.54, 0.08), glassMat);
+    ws.position.set(0, 1.16, 0.78);
+    ws.rotation.x = -0.62;
