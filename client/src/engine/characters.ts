@@ -124,3 +124,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
   if (app.isPlayer) {
     const collar = new THREE.Mesh(
+      new THREE.TorusGeometry(0.082, 0.02, 8, 14),
+      new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.6 })
+    );
