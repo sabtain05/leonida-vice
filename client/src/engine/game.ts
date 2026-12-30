@@ -673,3 +673,6 @@ export class LeonidaEngine {
       p.x = Math.max(-335, Math.min(WATER_X - 3, p.x + Math.sin(p.angle) * p.speed * dt));
       p.z = Math.max(-335, Math.min(335, p.z + Math.cos(p.angle) * p.speed * dt));
       this.resolveBuildings(p, 0.7);
+
+      const moveRatio = Math.abs(p.speed) / 6.8;
+      if (moveRatio > 0.05) {
