@@ -103,3 +103,6 @@ function createSidewalkTexture(): THREE.CanvasTexture {
   return configureRepeat(new THREE.CanvasTexture(c), 5, 5, true);
 }
 
+function createSandTextures(): { map: THREE.CanvasTexture; bump: THREE.CanvasTexture } {
+  const [c, g] = makeCanvas(512, 512);
+  const [bc, bg] = makeCanvas(512, 512);
