@@ -148,3 +148,6 @@ const pillStyle: React.CSSProperties = {
   borderRadius: 999,
   padding: '5px 12px',
   fontSize: 11,
+  fontWeight: 800,
+  color: '#38bdf8',
+  letterSpacing: '0.05em'
