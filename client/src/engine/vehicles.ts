@@ -46,3 +46,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     profile: 'v10',
     hasWing: true
   },
+  {
+    id: 'jesko',
+    name: 'Overflod Jesko Absolut',
