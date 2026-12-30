@@ -205,3 +205,6 @@ export class LeonidaEngine {
       built.mesh.position.set(x, 0, z);
       built.mesh.rotation.y = angle;
       this.cars.push({
+        spec,
+        mesh: built.mesh,
+        bodyGroup: built.bodyGroup,
