@@ -520,3 +520,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const hotelNames = ['OCEAN PALMS', 'STARLIGHT', 'VICE ROYAL', 'CORAL BAY', 'SUNSET CLUB', 'MIAMI GRAND'];
   const neonPalette = ['#ff3b9a', '#22d3ee', '#fbbf24', '#34d399', '#fb7185'];
 
+  const towerMats = mats.glassTowerMaps.map(
+    map =>
+      new THREE.MeshStandardMaterial({
