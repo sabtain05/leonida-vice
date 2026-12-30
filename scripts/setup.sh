@@ -19,3 +19,6 @@ fi
 if command -v go >/dev/null 2>&1; then
   echo "[4/7] Testing & building Go 3D telemetry server..."
   (cd "$ROOT_DIR/server-go" && go test ./... && go build -o server-go .)
+fi
+
+if command -v gcc >/dev/null 2>&1; then
