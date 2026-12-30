@@ -52,3 +52,6 @@ export default function App() {
                 <button type="button" onClick={() => setMuted(Boolean(engineRef.current?.toggleMute()))} style={btnStyle}>Audio: {muted ? 'Off' : 'On'}</button>
                 <button type="button" onClick={() => engineRef.current?.setPaused(!hud.paused)} style={btnStyle}>Pause</button>
               </div>
+              <div style={{ background: 'rgba(10, 14, 24, 0.8)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,0.14)', borderRadius: 12, padding: '10px 14px', minWidth: 224, boxShadow: '0 8px 24px rgba(0,0,0,0.35)' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', fontWeight: 900 }}>
+                  <span style={{ color: '#4ade80', fontSize: 20 }}>${hud.cash.toLocaleString()}</span>
