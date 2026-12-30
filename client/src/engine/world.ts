@@ -592,3 +592,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
           emissive: new THREE.Color(0xffffff),
           emissiveIntensity: 1.35,
           roughness: 0.2
+        });
+        neonSigns.push(signMat);
+        const marquee = new THREE.Mesh(new THREE.BoxGeometry(0.45, 2.8, 12.0), signMat);
