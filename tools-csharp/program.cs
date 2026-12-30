@@ -130,3 +130,6 @@ record LeaderboardResponse(List<ScoreEntry> Leaderboard);
 record HypercarSpec(string Id, string Name, string Category, int TopSpeedKmh, int Accel, string Style, string Color);
 record HypercarCatalogResponse(int Count, List<HypercarSpec> Hypercars);
 record TopSpeedRecord(int Kmh, string Driver, string Vehicle);
+record LiveDriver(string Player, int SpeedKmh, string Vehicle, string District, int Wanted);
+record FleetResponse(int ActiveCount, TopSpeedRecord? TopSpeed, List<LiveDriver> Drivers);
+record PursuitsResponse(string Dispatch, List<LiveDriver> Pursuits);
