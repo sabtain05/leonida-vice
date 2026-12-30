@@ -328,3 +328,6 @@ export class LeonidaEngine {
     window.addEventListener('mouseup', this.onMouseUp);
     window.addEventListener('mousemove', this.onMouseMove);
     this.containerCanvas.addEventListener('contextmenu', this.onContextMenu);
+    this.rafId = requestAnimationFrame(this.loop);
+  }
+
