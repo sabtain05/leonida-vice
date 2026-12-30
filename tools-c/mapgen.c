@@ -88,3 +88,5 @@ int main(void) {
         printf("{\"x\":%d,\"z\":%d,\"phase\":%.2f}", yacht_coords[i][0], yacht_coords[i][1], next_rand() * 6.28);
     }
     printf("]}}\n");
+    return 0;
+}
