@@ -124,3 +124,6 @@ pub extern "C" fn resolve_entity_building_3d(
     let dx = ex - b.cx;
     let dz = ez - b.cz;
     if dx.abs() < half_w && dz.abs() < half_d {
+        let ox = half_w - dx.abs();
+        let oz = half_d - dz.abs();
+        if ox < oz {
