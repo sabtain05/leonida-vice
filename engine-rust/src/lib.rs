@@ -40,3 +40,6 @@ pub struct HypercarSpec {
     pub brake_force: f32,
     pub aero_drag: f32,
     pub steer_rate: f32,
+    pub drift_rate: f32,
+}
+
