@@ -973,3 +973,6 @@ export class LeonidaEngine {
       missionDesc: this.mission.desc,
       missionsDone: this.missionsDone,
       paused: this.paused,
+      gameOver: this.gameOver,
+      bannerTitle: this.banner.title,
+      bannerSub: this.banner.sub,
