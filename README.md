@@ -37,3 +37,6 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 ## Local Run
 ```bash
 bash scripts/setup.sh
+bash scripts/start.sh
+```
+
