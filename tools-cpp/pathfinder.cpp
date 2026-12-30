@@ -133,3 +133,6 @@ int main(int argc, char** argv) {
                       << ",\"district\":\"" << district_for(route[i].col, route[i].row) << "\"}";
         }
         std::cout << "]}\n";
+        return 0;
+    }
+
