@@ -274,3 +274,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   deck.receiveShadow = true;
   g.add(deck);
 
+  const cabin = new THREE.Mesh(new THREE.BoxGeometry(2.8, 2.3, 2.8), wallMat);
+  cabin.position.set(-0.2, 4.35, 0);
+  cabin.castShadow = true;
