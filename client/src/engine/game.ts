@@ -976,3 +976,6 @@ export class LeonidaEngine {
       gameOver: this.gameOver,
       bannerTitle: this.banner.title,
       bannerSub: this.banner.sub,
+      bannerVisible: this.banner.timer > 0
+    });
+  }
