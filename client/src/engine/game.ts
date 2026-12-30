@@ -865,3 +865,6 @@ export class LeonidaEngine {
       const hoodLook = new THREE.Vector3(p.x + Math.sin(p.angle) * 28, 1.15, p.z + Math.cos(p.angle) * 28);
       this.camPos.lerp(hoodPos, Math.min(1, 22 * dt));
       this.camLook.lerp(hoodLook, Math.min(1, 22 * dt));
+    } else {
+      const dist = p.car
+        ? (this.camModeIdx === 1 ? 10.6 : 7.8) + speedRatio * 1.4
