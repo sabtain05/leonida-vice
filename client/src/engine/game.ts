@@ -760,3 +760,6 @@ export class LeonidaEngine {
       const minX = pd.isBeachgoer ? BEACH_X + 2 : -305;
       const maxX = pd.isBeachgoer ? WATER_X - 7 : BEACH_X - 2;
       if (pd.x < minX || pd.x > maxX || Math.abs(pd.z) > 305 || this.resolveBuildings(pd, 0.7)) {
+        pd.targetAngle += Math.PI * 0.75;
+        pd.x = Math.max(minX, Math.min(maxX, pd.x));
+        pd.z = Math.max(-305, Math.min(305, pd.z));
