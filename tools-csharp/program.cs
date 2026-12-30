@@ -28,3 +28,6 @@ switch (command)
         await ShowLeaderboardAsync();
         Console.WriteLine();
         await ShowHypercarsAsync();
+        Console.WriteLine();
+        await ShowFleetAsync();
+        break;
