@@ -73,3 +73,6 @@ app.get('/api/stats', (_req, res) => {
     totalRuns: scores.length,
     topCash,
     topSpeedKmh,
+    totalContracts,
+    featuredHypercars: HYPERCARS.length
+  });
