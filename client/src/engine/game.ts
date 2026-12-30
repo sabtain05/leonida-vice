@@ -928,3 +928,6 @@ export class LeonidaEngine {
     mc.fillStyle = '#ff3b9a';
     mc.beginPath();
     mc.moveTo(0, -6);
+    mc.lineTo(-4.2, 4.5);
+    mc.lineTo(4.2, 4.5);
+    mc.closePath();
