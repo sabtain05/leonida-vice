@@ -172,3 +172,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
       g.moveTo(128, y);
       g.quadraticCurveTo(128 + side * span * 0.55, y - 10, 128 + side * span, y + droop);
       g.quadraticCurveTo(128 + side * span * 0.5, y + 6, 128, y + 7);
+      g.closePath();
+      g.fill();
+    }
