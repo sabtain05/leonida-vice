@@ -1003,3 +1003,4 @@ export class LeonidaEngine {
       this.emitHud();
     }
   };
+}
