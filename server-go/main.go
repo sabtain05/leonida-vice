@@ -118,3 +118,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 
 	mux.HandleFunc("/health", withCORS(func(w http.ResponseWriter, _ *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
+		_ = json.NewEncoder(w).Encode(map[string]any{
+			"status":  "ok",
+			"service": "leonida-telemetry-go",
