@@ -46,3 +46,6 @@ app.get('/api/health', (_req, res) => {
     status: 'ok',
     service: 'leonida-vice-api',
     version: '2.0.0',
+    world: 'Florida 3D Open World',
+    uptime: Math.round(process.uptime())
+  });
