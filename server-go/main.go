@@ -31,3 +31,6 @@ type Telemetry struct {
 }
 
 type Hub struct {
+	mu          sync.RWMutex
+	players     map[string]Telemetry
+	topSpeedKmh int
