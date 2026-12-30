@@ -517,3 +517,6 @@ export class LeonidaEngine {
         const oz = hd - Math.abs(dz);
         if (ox < oz) ent.x += dx > 0 ? ox : -ox;
         else ent.z += dz > 0 ? oz : -oz;
+        hit = true;
+      }
+    }
