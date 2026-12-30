@@ -235,3 +235,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
 
     let gun: THREE.Object3D | undefined;
     if (withGun) {
+      const gunGroup = new THREE.Group();
+      const gunMat = new THREE.MeshStandardMaterial({ color: 0x1e2430, metalness: 0.85, roughness: 0.28 });
+      const slide = new THREE.Mesh(new THREE.BoxGeometry(0.042, 0.065, 0.26), gunMat);
