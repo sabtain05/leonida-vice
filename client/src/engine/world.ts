@@ -394,3 +394,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   beachMesh.position.set((BEACH_X + WATER_X) * 0.5 + 8, 0.04, 0);
   beachMesh.receiveShadow = true;
   scene.add(beachMesh);
+
+  const oceanUniforms = {
+    uTime: { value: 0 },
