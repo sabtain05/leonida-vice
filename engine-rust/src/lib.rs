@@ -151,3 +151,6 @@ pub extern "C" fn integrate_drift_velocity(
     let grip = if drifting != 0 { 2.4 } else { 8.5 };
     let factor = clamp_f32(grip * dt, 0.0, 1.0);
     Vec2 {
+        x: vx + (target_vx - vx) * factor,
+        y: vy + (target_vy - vy) * factor,
+    }
