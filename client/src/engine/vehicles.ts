@@ -148,3 +148,6 @@ export interface CarRig {
 function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
   const noseLow = style === 'hypercar' || style === 'track' ? 0.54 : 0.64;
+  const deckY = style === 'convertible' ? 0.94 : 0.96;
+
+  s.moveTo(-2.58, 0.3);
