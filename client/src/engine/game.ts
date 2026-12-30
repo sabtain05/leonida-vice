@@ -520,3 +520,6 @@ export class LeonidaEngine {
         hit = true;
       }
     }
+    return hit;
+  }
+
