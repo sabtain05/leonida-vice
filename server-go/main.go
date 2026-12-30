@@ -136,3 +136,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 			}
 			saved := hub.record(t)
 			_ = json.NewEncoder(w).Encode(map[string]any{"ok": true, "telemetry": saved})
+			return
+		}
+		_ = json.NewEncoder(w).Encode(map[string]any{"active": hub.activePlayers()})
