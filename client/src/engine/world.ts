@@ -718,3 +718,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     const ux = BEACH_X + 16 + (i % 3) * 7.5;
     const uz = -245 + i * 23;
     const umb = new THREE.Group();
+    const p = new THREE.Mesh(umbPoleGeo, chromeMat);
+    p.position.y = 1.2;
+    const top = new THREE.Mesh(
