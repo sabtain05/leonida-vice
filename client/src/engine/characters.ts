@@ -256,3 +256,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   const leftArm = makeArm(-0.275, false);
   const rightArm = makeArm(0.275, Boolean(app.hasGun));
 
+  const sc = app.heightScale ?? 1.0;
+  root.scale.setScalar(sc);
+  scene.add(root);
