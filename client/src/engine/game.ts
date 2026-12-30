@@ -34,3 +34,6 @@ interface BulletEnt {
   y: number;
   z: number;
   vx: number;
+  vy: number;
+  vz: number;
+  life: number;
