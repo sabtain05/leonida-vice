@@ -298,3 +298,6 @@ export function animateHumanRig(
     rig.leftElbow.rotation.x = -0.25 - Math.max(0, lSwing) * 0.45;
 
     if (aiming) {
+      rig.rightShoulder.rotation.x = -1.42;
+      rig.rightElbow.rotation.x = -0.12;
+    } else {
