@@ -79,3 +79,6 @@ export default function App() {
               <div style={{ position: 'relative', width: 158, height: 158, borderRadius: 16, border: '2px solid rgba(255,255,255,0.28)', overflow: 'hidden', background: '#0b101d', boxShadow: '0 10px 30px rgba(0,0,0,0.45)' }}>
                 <canvas ref={miniRef} width={158} height={158} style={{ width: '100%', height: '100%', display: 'block' }} />
                 <div style={{ position: 'absolute', bottom: 5, left: 6, right: 6, textAlign: 'center', background: 'rgba(8,12,22,0.86)', borderRadius: 6, padding: '2px 6px', fontSize: 9, fontWeight: 800, letterSpacing: '0.06em', color: '#e2e8f0' }}>
+                  {hud.district}
+                </div>
+              </div>
