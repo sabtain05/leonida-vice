@@ -841,3 +841,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       c.rotation.z = Math.sin(time * 1.35 + i * 0.7) * 0.045;
       c.rotation.x = Math.cos(time * 1.05 + i * 0.9) * 0.032;
     }
+    for (const y of yachts) {
+      y.group.position.y = y.baseY + Math.sin(time * 1.5 + y.phase) * 0.22;
+      y.group.rotation.z = Math.sin(time * 1.2 + y.phase) * 0.035;
