@@ -559,3 +559,6 @@ export class LeonidaEngine {
         y: 1.38,
         z: m.position.z,
         vx: Math.sin(a) * w.speed,
+        vy: 0,
+        vz: Math.cos(a) * w.speed,
+        life: w.range / w.speed,
