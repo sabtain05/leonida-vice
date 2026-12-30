@@ -625,3 +625,6 @@ export class LeonidaEngine {
         if (Math.abs(c.speed) > 20) this.audio.playCrash(Math.abs(c.speed) / 90);
         c.speed *= -0.25;
       }
+
+      const rollTarget = -turn * Math.min(1, Math.abs(c.speed) / 48) * (drift ? 0.085 : 0.048);
+      const pitchTarget = (fwd > 0 ? -0.028 : braking ? 0.042 : 0) * Math.min(1, Math.abs(c.speed) / 30);
