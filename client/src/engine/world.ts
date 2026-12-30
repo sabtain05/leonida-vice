@@ -211,3 +211,6 @@ function createPalmTree(
 
   const tube = new THREE.TubeGeometry(curve, 12, 0.32, 8, false);
   const pos = tube.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const py = pos.getY(i);
+    const t = Math.max(0, Math.min(1, py / height));
