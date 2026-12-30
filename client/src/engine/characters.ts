@@ -205,3 +205,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     const shoe = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.08, 0.23), shoeMat);
     shoe.position.set(0, -0.42, 0.045);
     shoe.castShadow = true;
+    knee.add(shoe);
+
+    return { hip, knee };
