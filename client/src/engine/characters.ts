@@ -154,3 +154,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   headGroup.add(cranium);
 
   const nose = new THREE.Mesh(new THREE.ConeGeometry(0.022, 0.055, 6), skinMat);
+  nose.rotation.x = Math.PI * 0.45;
+  nose.position.set(0, -0.01, 0.13);
+  headGroup.add(nose);
