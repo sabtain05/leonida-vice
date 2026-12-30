@@ -211,3 +211,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   };
 
   const makeArm = (xOff: number, withGun: boolean): { shoulder: THREE.Group; elbow: THREE.Group; gun?: THREE.Object3D } => {
+    const shoulder = new THREE.Group();
+    shoulder.position.set(xOff, 1.44, 0);
+    bodyPivot.add(shoulder);
