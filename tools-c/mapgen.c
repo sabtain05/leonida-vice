@@ -13,3 +13,6 @@ int main(void) {
     const int world_size = 760;
     const int block_size = 84;
     const int road_width = 24;
+    const int beach_x = 276;
+    const int water_x = 338;
+    const char *hotel_names[6] = {
