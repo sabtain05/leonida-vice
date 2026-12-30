@@ -445,3 +445,6 @@ export class LeonidaEngine {
       this.orbiting = true;
       this.lastPointerX = e.clientX;
       this.lastPointerY = e.clientY;
+    } else if (e.button === 0) {
+      this.mouseDown = true;
+    }
