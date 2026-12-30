@@ -385,3 +385,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   for (let i = 0; i < bPos.count; i++) {
     const px = bPos.getX(i);
     const t = (px + (WATER_X - BEACH_X + 26) * 0.5) / (WATER_X - BEACH_X + 26);
+    const slope = Math.max(0, 1 - t * 1.15) * 0.72 - Math.max(0, t - 0.78) * 1.6;
+    bPos.setZ(i, slope);
+  }
