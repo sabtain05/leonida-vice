@@ -712,3 +712,6 @@ export class LeonidaEngine {
       c.z += Math.cos(c.angle) * c.speed * dt;
 
       if (c.x < -315 || c.x > BEACH_X - 18 || Math.abs(c.z) > 315 || this.resolveBuildings(c, 2.5)) {
+        c.angle += Math.PI * 0.5;
+      }
+      c.mesh.position.set(c.x, 0, c.z);
