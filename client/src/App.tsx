@@ -127,3 +127,6 @@ export default function App() {
               Ocean Drive • Vice Beach • Brickell Skyline • Realistic Hypercars & Living Florida Streets
             </div>
             <button
+              type="button"
+              id="enter-leonida-btn"
+              onClick={() => engineRef.current?.setPaused(false)}
