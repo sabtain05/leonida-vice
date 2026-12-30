@@ -706,3 +706,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   for (let i = 0; i < 4; i++) {
     const z = -210 + i * 140;
     scene.add(createLifeguardTower(BEACH_X + 34, z, towerColors[i]));
+  }
+
+  const umbrellaColors = [0x06b6d4, 0xf43f5e, 0xfacc15, 0xf97316, 0x3b82f6];
