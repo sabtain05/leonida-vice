@@ -31,3 +31,6 @@ export interface TimePreset {
   sunIntensity: number;
   hemiSky: number;
   hemiGround: number;
+  hemiIntensity: number;
+  exposure: number;
+  waterShallow: number;
