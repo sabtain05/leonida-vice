@@ -259,3 +259,6 @@ export class LeonidaEngine {
 
       let px: number;
       let pz: number;
+      if (isBeach) {
+        px = BEACH_X + 3 + (i % 5) * 6.5;
+        pz = -240 + ((i * 39) % 480);
