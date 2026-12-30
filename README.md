@@ -16,3 +16,6 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `W A S D` / Arrows | Walk / Drive & Steer |
 | `Shift` | Sprint on foot |
 | `E` / `F` | Enter / Exit nearby supercar or hypercar |
+| `Space` | Handbrake Drift (in car) |
+| `V` | Summon a random Exotic Hypercar |
+| `C` | Cycle Camera (Chase / Wide / Hood) |
