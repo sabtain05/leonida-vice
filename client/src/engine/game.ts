@@ -193,3 +193,6 @@ export class LeonidaEngine {
     this.particles = [];
 
     const spawnCar = (
+      specIdx: number,
+      x: number,
+      z: number,
