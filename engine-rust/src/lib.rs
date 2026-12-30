@@ -202,3 +202,6 @@ pub extern "C" fn step_hypercar_physics(
         };
         state.speed = clamp_f32(
             state.speed + throttle * decel * safe_dt,
+            -spec.max_speed * 0.32,
+            spec.max_speed,
+        );
