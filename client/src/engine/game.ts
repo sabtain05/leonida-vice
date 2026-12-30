@@ -859,3 +859,6 @@ export class LeonidaEngine {
     this.camera.fov += (targetFov - this.camera.fov) * Math.min(1, 5 * dt);
     this.camera.updateProjectionMatrix();
 
+    const yaw = p.angle + this.camOrbitYaw;
+    if (this.camModeIdx === 2 && p.car) {
+      const hoodPos = new THREE.Vector3(p.x + Math.sin(p.angle) * 0.65, 1.38, p.z + Math.cos(p.angle) * 0.65);
