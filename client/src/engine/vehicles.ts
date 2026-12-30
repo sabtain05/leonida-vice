@@ -421,3 +421,6 @@ export function buildSculptedCar(
       endplate.position.set(ex, 1.3, -2.44);
       bodyGroup.add(endplate);
     }
+  }
+
+  let lightBar: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial] | undefined;
