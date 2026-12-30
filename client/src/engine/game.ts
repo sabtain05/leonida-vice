@@ -421,3 +421,6 @@ export class LeonidaEngine {
     this.keys[e.code] = true;
     if (e.code === 'KeyP' || e.code === 'Escape') this.setPaused(!this.paused);
     if (this.paused || this.gameOver) return;
+    if (e.code === 'KeyE' || e.code === 'KeyF') this.toggleVehicle();
+    if (e.code === 'KeyC') this.cycleCamera();
+    if (e.code === 'KeyT') this.cycleTime();
