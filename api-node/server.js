@@ -91,3 +91,6 @@ app.post('/api/score', (req, res) => {
     id: Date.now(),
     player,
     cash,
+    missions,
+    topSpeedKmh,
+    wanted,
