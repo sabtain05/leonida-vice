@@ -103,3 +103,6 @@ export default function App() {
               <div style={{ fontSize: 10, color: '#f472b6', fontWeight: 700, letterSpacing: '0.07em' }}>{hud.vehicleCategory}</div>
             </div>
           </div>
+        </div>
+      )}
+
