@@ -85,3 +85,6 @@ pub extern "C" fn resolve_circle_aabb(
     let dy = cy - closest_y;
     let d2 = dx * dx + dy * dy;
     if d2 < radius * radius {
+        if d2 > 0.0001 {
+            let d = d2.sqrt();
+            let overlap = radius - d;
