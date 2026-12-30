@@ -16,3 +16,6 @@ switch (command)
         await ShowLeaderboardAsync();
         break;
     case "hypercars":
+        await ShowHypercarsAsync();
+        break;
+    case "fleet":
