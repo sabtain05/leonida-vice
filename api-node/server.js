@@ -34,3 +34,6 @@ function readScores() {
     return JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
   } catch {
     return [];
+  }
+}
+
