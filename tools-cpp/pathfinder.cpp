@@ -7,3 +7,6 @@
 #include <unordered_map>
 #include <vector>
 
+struct GridPos {
+    int col;
+    int row;
