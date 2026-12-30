@@ -31,3 +31,6 @@ int main(void) {
     for (int x = -336; x < beach_x - 42; x += block_size) {
         for (int z = -336; z < 294; z += block_size) {
             idx++;
+            double bx = x + block_size * 0.5;
+            double bz = z + block_size * 0.5;
+            double cw = (block_size - road_width) - 13.0;
