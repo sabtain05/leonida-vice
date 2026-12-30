@@ -541,3 +541,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   let blockIdx = 0;
   for (let x = -336; x < BEACH_X - 42; x += BLOCK) {
     for (let z = -336; z < 294; z += BLOCK) {
+      blockIdx++;
+      const bx = x + BLOCK * 0.5;
+      const bz = z + BLOCK * 0.5;
