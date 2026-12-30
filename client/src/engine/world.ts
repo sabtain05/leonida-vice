@@ -469,3 +469,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const curbMat = new THREE.MeshStandardMaterial({ color: 0xd6cfc2, roughness: 0.75 });
   const wallCap = new THREE.Mesh(new THREE.BoxGeometry(0.9, 1.05, WORLD_SIZE + 80), curbMat);
+  wallCap.position.set(BEACH_X + 2.2, 0.52, 0);
+  wallCap.castShadow = true;
+  wallCap.receiveShadow = true;
