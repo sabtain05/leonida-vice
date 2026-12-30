@@ -178,3 +178,6 @@ export class LeonidaEngine {
   }
 
   public attachMinimap(el: HTMLCanvasElement | null): void {
+    this.minimap = el;
+    this.miniCtx = el ? el.getContext('2d') : null;
+  }
