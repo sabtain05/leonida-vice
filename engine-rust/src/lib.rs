@@ -316,3 +316,6 @@ mod tests {
                 saw_pop = true;
             }
         }
+        assert!(st.speed > 75.0);
+        assert!(st.gear >= 5);
+        assert!(saw_pop);
