@@ -88,3 +88,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     id: 'gt3rs',
     name: 'Pfister Comet GT3 RS',
     category: 'SUPERCAR • FLAT-6',
+    style: 'track',
+    color: 0xfacc15,
+    accentColor: 0x111827,
