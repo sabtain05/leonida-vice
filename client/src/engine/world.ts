@@ -559,3 +559,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
       if (isOceanDrive) {
         const h = 15 + ((blockIdx * 7) % 14);
+        const decoMat = decoMats[blockIdx % decoMats.length];
+        const bld = new THREE.Mesh(new THREE.BoxGeometry(cw, h, cd), decoMat);
+        bld.position.set(bx, h * 0.5 + 0.34, bz);
