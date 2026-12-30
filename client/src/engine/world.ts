@@ -499,3 +499,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       const line = new THREE.Mesh(new THREE.PlaneGeometry(BEACH_X + 340, 0.24), yellowLineMat);
       line.rotation.x = -Math.PI / 2;
       line.position.set((BEACH_X - 340) * 0.5, 0.025, z + off);
+      scene.add(line);
+    }
+    for (let x = -336; x <= BEACH_X - 24; x += BLOCK) {
