@@ -1,3 +1,6 @@
 using System.Net.Http.Json;
 
 var apiBase = Environment.GetEnvironmentVariable("LEONIDA_API") ?? "http://localhost:4000";
+var telemetryBase = Environment.GetEnvironmentVariable("LEONIDA_TELEMETRY") ?? "http://localhost:8080";
+var command = args.Length > 0 ? args[0].ToLowerInvariant() : "summary";
+
