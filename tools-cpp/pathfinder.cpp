@@ -124,3 +124,6 @@ int main(int argc, char** argv) {
     double total_meters = route.empty() ? 0.0 : static_cast<double>(route.size() - 1) * BLOCK;
 
     if (json_mode) {
+        std::cout << "{\"unit\":\"VCPD Vice Interceptor\",\"distanceMeters\":" << total_meters
+                  << ",\"waypoints\":[";
+        for (size_t i = 0; i < route.size(); ++i) {
