@@ -280,3 +280,6 @@ export function animateHumanRig(
   rig: HumanRig,
   stridePhase: number,
   speedRatio: number,
+  time: number,
+  aiming: boolean
+): void {
