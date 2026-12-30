@@ -370,3 +370,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   });
   const roadBase = new THREE.Mesh(new THREE.PlaneGeometry(WORLD_SIZE + 80, WORLD_SIZE + 80), asphaltMat);
   roadBase.rotation.x = -Math.PI / 2;
+  roadBase.receiveShadow = true;
+  scene.add(roadBase);
+
