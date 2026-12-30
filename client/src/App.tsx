@@ -19,3 +19,6 @@ export default function App() {
     return () => eng.destroy();
   }, []);
 
+  useEffect(() => {
+    if (engineRef.current && miniRef.current) {
+      engineRef.current.attachMinimap(miniRef.current);
