@@ -295,3 +295,6 @@ export class LeonidaEngine {
       });
     }
 
+    this.player = {
+      x: 248,
+      z: 4,
