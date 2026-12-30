@@ -271,3 +271,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     leftShoulder: leftArm.shoulder,
     leftElbow: leftArm.elbow,
     rightShoulder: rightArm.shoulder,
+    rightElbow: rightArm.elbow,
+    gunMesh: rightArm.gun
+  };
