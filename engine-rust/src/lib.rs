@@ -325,3 +325,6 @@ mod tests {
     fn ocean_wave_stays_within_physical_bounds() {
         for i in 0..20 {
             let h = sample_ocean_wave(360.0 + i as f32 * 5.0, -40.0 + i as f32 * 7.0, i as f32 * 0.4);
+            assert!(h.abs() <= 0.45);
+        }
+    }
