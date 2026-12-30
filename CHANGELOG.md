@@ -19,3 +19,6 @@ All notable changes to Leonida Vice will be documented in this file.
 - **Polyglot Stack Upgrades (v2.0)**:
   - `engine-rust/` (v0.2.0): Added 3D Florida building collision (`resolve_entity_building_3d`), 6-speed hypercar aerodynamic & drift physics (`step_hypercar_physics`), exhaust backfire detection, Atlantic ocean wave sampler (`sample_ocean_wave`), and unit tests
   - `server-go/`: Upgraded to 3D telemetry (`x, y, z, heading, speedKmh, gear, rpmRatio, vehicle, district, timeOfDay`), added `/api/fleet` and `/api/pursuits` VCPD dispatch endpoints plus `main_test.go`
+  - `api-node/`: Added `/api/hypercars`, `/api/districts`, `/api/stats`, and enriched `/api/leaderboard` + `/api/score` with top speed, vehicle, district, and wanted stars
+  - `tools-c/`: Upgraded `mapgen.c` to generate realistic 3D Florida city blocks, Art Deco hotels, skyscrapers, curved palms, lifeguard towers, pier, and yachts matching `world.ts`
+  - `tools-cpp/`: Upgraded `pathfinder.cpp` to weighted 3D Florida avenue A* routing with traffic costs, turn penalties, district labels, and `--from`/`--to`/`--json` CLI flags
