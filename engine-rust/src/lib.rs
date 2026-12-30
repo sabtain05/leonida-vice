@@ -274,3 +274,6 @@ mod tests {
         assert!(out.x <= 100.0 || out.y <= 100.0);
     }
 
+    #[test]
+    fn resolves_3d_centered_florida_building_collision() {
+        let b = BuildingBox3D {
