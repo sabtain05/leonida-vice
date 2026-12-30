@@ -427,3 +427,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       uniform vec3 uDeep;
       uniform vec3 uSunColor;
       varying vec3 vWorldPos;
+      varying float vWave;
+      void main() {
+        float shoreDist = clamp((vWorldPos.x - 332.0) / 145.0, 0.0, 1.0);
