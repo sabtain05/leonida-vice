@@ -7,3 +7,6 @@ PIDS=()
 cleanup() {
   for pid in "${PIDS[@]:-}"; do
     kill "$pid" 2>/dev/null || true
+  done
+}
+trap cleanup EXIT INT TERM
