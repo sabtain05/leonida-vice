@@ -25,3 +25,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     name: 'Truffade Veyra Chiron',
     category: 'HYPERCAR • W16',
     style: 'hypercar',
+    color: 0x0b4fd6,
+    accentColor: 0x0c1324,
+    caliperColor: 0x38bdf8,
