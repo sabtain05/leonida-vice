@@ -70,3 +70,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     maxSpeed: 98,
     accel: 58,
     profile: 'v10'
+  },
+  {
+    id: 'p1gtr',
