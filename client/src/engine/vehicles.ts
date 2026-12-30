@@ -466,3 +466,6 @@ export function buildSculptedCar(
     w.pivot.position.set(wx, 0.43, wz);
     if (wx < 0) w.spin.rotation.y = Math.PI;
     root.add(w.pivot);
+    wheelSpins.push(w.spin);
+    if (isFront) frontSteerPivots.push(w.pivot);
+  }
