@@ -13,3 +13,6 @@ export interface BuildingBox {
   z: number;
   w: number;
   d: number;
+  h: number;
+}
+
