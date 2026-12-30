@@ -964,3 +964,6 @@ export class LeonidaEngine {
       gear: p.car ? (p.car.speed < -1 ? 'R' : String(gearNum)) : 'FOOT',
       vehicleName: p.car ? p.car.spec.name : 'ON FOOT',
       vehicleCategory: p.car ? p.car.spec.category : 'OCEAN DRIVE',
+      nearbyVehicle: nearCar ? nearCar.spec.name : null,
+      cameraLabel: CAMERA_MODES[this.camModeIdx],
+      timeLabel: tm.label,
