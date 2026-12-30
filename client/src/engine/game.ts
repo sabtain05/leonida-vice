@@ -430,3 +430,6 @@ export class LeonidaEngine {
     if (e.code === 'Digit3') this.player.weaponIdx = 2;
     if (e.code === 'Digit4') this.player.weaponIdx = 3;
   };
+
+  private onKeyUp = (e: KeyboardEvent): void => {
+    this.keys[e.code] = false;
