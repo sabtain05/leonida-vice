@@ -502,3 +502,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       scene.add(line);
     }
     for (let x = -336; x <= BEACH_X - 24; x += BLOCK) {
+      for (let s = -7; s <= 7; s += 2.3) {
+        const cw1 = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 3.8), whiteLineMat);
+        cw1.rotation.x = -Math.PI / 2;
