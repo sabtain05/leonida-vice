@@ -10,3 +10,6 @@ import (
 	"time"
 )
 
+type Telemetry struct {
+	Player          string  `json:"player"`
+	X               float64 `json:"x"`
