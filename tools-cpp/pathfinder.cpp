@@ -103,3 +103,6 @@ static GridPos parse_pair(const char* arg, GridPos fallback) {
         return {c, r};
     }
     return fallback;
+}
+
+int main(int argc, char** argv) {
