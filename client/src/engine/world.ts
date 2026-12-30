@@ -727,3 +727,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     top.position.y = 2.45;
     top.castShadow = true;
     const l1 = new THREE.Mesh(loungerGeo, loungerMat);
+    l1.position.set(1.1, 0.16, 0.2);
+    umb.add(p, top, l1);
+    umb.position.set(ux, 0.2, uz);
