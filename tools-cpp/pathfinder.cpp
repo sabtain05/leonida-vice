@@ -121,3 +121,6 @@ int main(int argc, char** argv) {
     }
 
     auto route = find_vcpd_pursuit_route(start, goal);
+    double total_meters = route.empty() ? 0.0 : static_cast<double>(route.size() - 1) * BLOCK;
+
+    if (json_mode) {
