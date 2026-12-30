@@ -43,3 +43,6 @@ interface BulletEnt {
 interface ParticleEnt {
   mesh: THREE.Mesh;
   vx: number;
+  vy: number;
+  vz: number;
+  life: number;
