@@ -244,3 +244,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
       grip.rotation.x = 0.22;
       gunGroup.add(slide, grip);
       gunGroup.position.set(0, -0.29, 0.05);
+      elbow.add(gunGroup);
+      gun = gunGroup;
+    }
