@@ -85,3 +85,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   const skinMat = new THREE.MeshStandardMaterial({ color: app.skinColor, roughness: 0.68, metalness: 0.02 });
   const shirtMat = new THREE.MeshStandardMaterial({ color: app.shirtColor, roughness: 0.78, metalness: 0.04 });
   const pantsMat = new THREE.MeshStandardMaterial({ color: app.pantsColor, roughness: 0.84, metalness: 0.03 });
+  const shoeMat = new THREE.MeshStandardMaterial({ color: app.shoeColor, roughness: 0.52, metalness: 0.08 });
+  const hairMat = new THREE.MeshStandardMaterial({ color: app.hairColor, roughness: 0.72, metalness: 0.08 });
+  const glassMat = new THREE.MeshPhysicalMaterial({ color: 0x0a0e17, metalness: 0.9, roughness: 0.08, clearcoat: 1.0 });
