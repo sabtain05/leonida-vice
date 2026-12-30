@@ -88,3 +88,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 
 	h.mu.Lock()
 	h.players[t.Player] = t
+	if t.SpeedKmh > h.topSpeedKmh {
+		h.topSpeedKmh = t.SpeedKmh
+		h.topDriver = t.Player
