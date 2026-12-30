@@ -397,3 +397,6 @@ export function buildSculptedCar(
     hl.position.set(hx, 0.64, 2.55);
     hl.rotation.y = hx > 0 ? -0.22 : 0.22;
     bodyGroup.add(hl);
+  }
+
+  const tailBlade = new THREE.Mesh(new THREE.BoxGeometry(1.96, 0.11, 0.12), brakeMat);
