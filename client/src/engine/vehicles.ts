@@ -169,3 +169,6 @@ function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
   s.quadraticCurveTo(0.54, roofY + 0.03, -0.28, roofY);
   s.quadraticCurveTo(-1.18, roofY - 0.1, -1.82, 0.9);
   s.closePath();
+  return s;
+}
+
