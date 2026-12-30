@@ -10,3 +10,6 @@ export interface HumanAppearance {
   isPolice?: boolean;
   isPlayer?: boolean;
   longHair?: boolean;
+  hasGun?: boolean;
+  heightScale?: number;
+}
