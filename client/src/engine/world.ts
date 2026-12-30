@@ -28,3 +28,6 @@ export interface TimePreset {
   fogColor: number;
   fogDensity: number;
   sunColor: number;
+  sunIntensity: number;
+  hemiSky: number;
+  hemiGround: number;
