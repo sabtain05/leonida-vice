@@ -115,3 +115,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     category: 'PURSUIT • HYPER',
     style: 'police',
     color: 0x0f172a,
+    accentColor: 0xf8fafc,
+    caliperColor: 0x38bdf8,
+    maxSpeed: 102,
