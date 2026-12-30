@@ -91,3 +91,6 @@ export const TIME_PRESETS: TimePreset[] = [
     mieCoefficient: 0.006,
     mieDirectionalG: 0.8,
     fogColor: 0x0b1226,
+    fogDensity: 0.0021,
+    sunColor: 0x7c9cf8,
+    sunIntensity: 0.55,
