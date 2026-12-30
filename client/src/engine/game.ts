@@ -157,3 +157,6 @@ export class LeonidaEngine {
     this.scene.add(this.sunLight);
     this.scene.add(this.sunLight.target);
 
+    this.mats = createMaterialLibrary();
+    this.world = buildFloridaWorld(this.scene, this.mats);
+    this.world.applyTimePreset(TIME_PRESETS[this.timeIdx], this.renderer, this.scene, this.sunLight, this.hemiLight);
