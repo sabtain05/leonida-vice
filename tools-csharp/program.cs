@@ -100,3 +100,6 @@ async Task ShowFleetAsync()
     catch (Exception ex)
     {
         Console.WriteLine($"Unable to reach Go Telemetry at {telemetryBase}: {ex.Message}");
+    }
+}
+
