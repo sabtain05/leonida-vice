@@ -703,3 +703,6 @@ export class LeonidaEngine {
         c.angle = desired;
         c.speed = 34 + p.wanted * 5;
       } else {
+        const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
+        c.speed = distPlayer < 9.5 ? 0 : 18;
+        c.brakeMat.emissiveIntensity = c.speed === 0 ? 3.8 : 1.4;
