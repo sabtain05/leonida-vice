@@ -10,3 +10,6 @@ echo "[1/7] Installing Node/Express Florida API dependencies..."
 
 echo "[2/7] Installing & building Three.js + React + TypeScript 3D client..."
 (cd "$ROOT_DIR/client" && npm install && npm run build)
+
+if command -v cargo >/dev/null 2>&1; then
+  echo "[3/7] Testing Rust 3D hypercar physics engine..."
