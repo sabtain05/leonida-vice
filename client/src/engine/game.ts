@@ -676,3 +676,6 @@ export class LeonidaEngine {
 
       const moveRatio = Math.abs(p.speed) / 6.8;
       if (moveRatio > 0.05) {
+        p.stride += dt * (7.2 + moveRatio * 3.8);
+      }
+      animateHumanRig(this.playerRig, p.stride, moveRatio, this.worldTime, this.mouseDown);
