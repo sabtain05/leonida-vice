@@ -187,3 +187,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     const hip = new THREE.Group();
     hip.position.set(xOff, 0.88, 0);
     bodyPivot.add(hip);
+
+    const thigh = new THREE.Mesh(new THREE.CapsuleGeometry(0.076, 0.3, 6, 10), pantsMat);
+    thigh.position.y = -0.21;
