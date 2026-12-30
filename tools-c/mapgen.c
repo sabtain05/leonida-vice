@@ -19,3 +19,6 @@ int main(void) {
         "OCEAN PALMS", "STARLIGHT", "VICE ROYAL", "CORAL BAY", "SUNSET CLUB", "MIAMI GRAND"
     };
     const char *neon_colors[5] = {
+        "#ff3b9a", "#22d3ee", "#fbbf24", "#34d399", "#fb7185"
+    };
+
