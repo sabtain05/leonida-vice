@@ -37,3 +37,6 @@ pub struct BuildingBox3D {
 pub struct HypercarSpec {
     pub max_speed: f32,
     pub accel: f32,
+    pub brake_force: f32,
+    pub aero_drag: f32,
+    pub steer_rate: f32,
