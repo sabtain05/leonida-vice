@@ -121,3 +121,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		_ = json.NewEncoder(w).Encode(map[string]any{
 			"status":  "ok",
 			"service": "leonida-telemetry-go",
+			"version": "2.0.0",
+			"world":   "Florida 3D Open World",
+		})
