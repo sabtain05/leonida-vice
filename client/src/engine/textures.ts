@@ -220,3 +220,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
       } else {
         grad.addColorStop(0, '#2a3d55');
         grad.addColorStop(1, '#121c2b');
+      }
+      g.fillStyle = grad;
+      g.fillRect(col * cw + 4, r * rh + 5, cw - 8, rh - 10);
