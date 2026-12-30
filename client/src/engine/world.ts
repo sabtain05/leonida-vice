@@ -304,3 +304,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
 }
 
 function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
+  const g = new THREE.Group();
+  const hullMat = new THREE.MeshPhysicalMaterial({ color: 0xf8fafc, roughness: 0.18, metalness: 0.1, clearcoat: 0.9 });
+  const navyMat = new THREE.MeshPhysicalMaterial({ color: 0x0f2947, roughness: 0.22, clearcoat: 0.8 });
