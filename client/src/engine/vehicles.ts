@@ -370,3 +370,6 @@ export function buildSculptedCar(
   bodyGroup.add(splitter);
 
   const skirtGeo = new THREE.BoxGeometry(0.18, 0.1, 2.8);
+  for (const sx of [-1.06, 1.06]) {
+    const skirt = new THREE.Mesh(skirtGeo, carbonMat);
+    skirt.position.set(sx, 0.28, 0);
