@@ -871,3 +871,6 @@ export class LeonidaEngine {
         : this.camModeIdx === 1 ? 6.2 : 4.2;
       const height = p.car
         ? (this.camModeIdx === 1 ? 3.8 : 2.6) + this.camOrbitPitch * 4.5
+        : 2.15 + this.camOrbitPitch * 2.8;
+      const shoulderOffset = p.car ? 0 : 0.42;
+      const desiredPos = new THREE.Vector3(
