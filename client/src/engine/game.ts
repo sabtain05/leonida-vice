@@ -298,3 +298,6 @@ export class LeonidaEngine {
     this.player = {
       x: 248,
       z: 4,
+      angle: 0,
+      speed: 0,
+      stride: 0,
