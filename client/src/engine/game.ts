@@ -448,3 +448,6 @@ export class LeonidaEngine {
     } else if (e.button === 0) {
       this.mouseDown = true;
     }
+  };
+
+  private onMouseUp = (): void => {
