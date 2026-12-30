@@ -151,3 +151,6 @@ const pillStyle: React.CSSProperties = {
   fontWeight: 800,
   color: '#38bdf8',
   letterSpacing: '0.05em'
+};
+
+const btnStyle: React.CSSProperties = {
