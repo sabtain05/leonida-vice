@@ -19,3 +19,6 @@ echo "  • 3D Client:     http://localhost:5173"
 (cd "$ROOT_DIR/api-node" && npm start) &
 PIDS+=($!)
 
+if command -v go >/dev/null 2>&1; then
+  (cd "$ROOT_DIR/server-go" && go run .) &
+  PIDS+=($!)
