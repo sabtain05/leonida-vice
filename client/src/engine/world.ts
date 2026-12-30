@@ -649,3 +649,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const barkMat = new THREE.MeshStandardMaterial({ map: mats.palmBarkMap, roughness: 0.92 });
   const frondGeo = buildCurvedPalmFrondGeometry();
+  const frondMat = new THREE.MeshStandardMaterial({
+    map: mats.palmFrondMap,
+    alphaTest: 0.38,
