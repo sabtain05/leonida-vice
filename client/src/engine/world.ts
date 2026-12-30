@@ -235,3 +235,6 @@ function createPalmTree(
     frond.rotation.y = yaw;
     frond.rotation.x = i % 2 === 0 ? -0.14 : 0.18;
     const sc = 0.85 + (i % 3) * 0.12;
+    frond.scale.set(sc, sc, sc);
+    crown.add(frond);
+  }
