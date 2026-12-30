@@ -790,3 +790,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     uniforms['turbidity'].value = preset.turbidity;
     uniforms['rayleigh'].value = preset.rayleigh;
     uniforms['mieCoefficient'].value = preset.mieCoefficient;
+    uniforms['mieDirectionalG'].value = preset.mieDirectionalG;
+
+    const phi = THREE.MathUtils.degToRad(90 - preset.elevation);
