@@ -25,3 +25,6 @@ const FLORIDA_DISTRICTS = [
   { id: 'port-leonida', name: 'PORT LEONIDA', vibe: 'Coastal Industrial Causeways & Night Street Circuits', spawn: { x: -84, z: 168 } }
 ];
 
+app.use(cors());
+app.use(express.json());
+
