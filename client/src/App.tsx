@@ -67,3 +67,6 @@ export default function App() {
                   <div style={{ height: '100%', width: `${hud.armor}%`, background: 'linear-gradient(90deg,#0284c7,#38bdf8)' }} />
                 </div>
                 <div style={{ fontSize: 12, display: 'flex', justifyContent: 'space-between', marginTop: 8, color: '#e2e8f0' }}>
+                  <span style={{ fontWeight: 700 }}>{hud.weaponName}</span>
+                  <span style={{ color: '#fbbf24', fontWeight: 800 }}>{hud.weaponAmmo}</span>
+                </div>
