@@ -550,3 +550,6 @@ export class LeonidaEngine {
     const oz = p.car ? p.car.z : p.z;
     for (let i = 0; i < w.pellets; i++) {
       const a = p.angle + (Math.random() * 2 - 1) * w.spread;
+      const m = new THREE.Mesh(this.bulletGeo, this.bulletMat);
+      m.position.set(ox + Math.sin(a) * 1.4, 1.38, oz + Math.cos(a) * 1.4);
+      this.scene.add(m);
