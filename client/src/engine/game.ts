@@ -826,3 +826,6 @@ export class LeonidaEngine {
     // Mission check
     this.mission.timer -= dt;
     if (this.mission.timer <= 0 || Math.hypot(p.x - this.mission.x, p.z - this.mission.z) < 9.5) {
+      if (this.mission.timer > 0) {
+        p.cash += this.mission.reward;
+        this.missionsDone += 1;
