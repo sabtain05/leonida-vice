@@ -724,3 +724,6 @@ export class LeonidaEngine {
     // Update Florida pedestrians
     for (const pd of this.peds) {
       if (pd.fleeTimer > 0) {
+        pd.fleeTimer -= dt;
+        pd.speed = pd.walkSpeed * 2.15;
+      } else if (pd.idleTimer > 0) {
