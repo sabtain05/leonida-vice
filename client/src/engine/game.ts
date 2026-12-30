@@ -4,3 +4,6 @@ import {
   animateHumanRig,
   buildHumanRig,
   HumanRig,
+  PedestrianEnt,
+  randomFloridaAppearance
+} from './characters';
