@@ -34,3 +34,6 @@ fi
 if command -v dotnet >/dev/null 2>&1; then
   echo "[7/7] Building C# Florida Operations Admin CLI..."
   (cd "$ROOT_DIR/tools-csharp" && dotnet build)
+fi
+
+echo "All Leonida Vice polyglot modules are ready."
