@@ -4,3 +4,6 @@
 
 static unsigned int lcg_state = 20261230u;
 
+static double next_rand(void) {
+    lcg_state = (lcg_state * 16807u) % 2147483647u;
+    return (double)(lcg_state - 1u) / 2147483646.0;
