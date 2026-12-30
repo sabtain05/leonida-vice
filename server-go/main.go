@@ -97,3 +97,6 @@ func (h *Hub) record(t Telemetry) Telemetry {
 	return t
 }
 
+func (h *Hub) activePlayers() []Telemetry {
+	h.mu.RLock()
+	defer h.mu.RUnlock()
