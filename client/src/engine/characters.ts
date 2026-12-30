@@ -208,3 +208,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     knee.add(shoe);
 
     return { hip, knee };
+  };
+
+  const makeArm = (xOff: number, withGun: boolean): { shoulder: THREE.Group; elbow: THREE.Group; gun?: THREE.Object3D } => {
