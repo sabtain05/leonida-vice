@@ -100,3 +100,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'portofino',
     name: 'Enus Vice Spyder',
+    category: 'LUXURY • DROP-TOP',
+    style: 'convertible',
+    color: 0xec4899,
