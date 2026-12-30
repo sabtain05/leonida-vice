@@ -448,3 +448,6 @@ export function buildSculptedCar(
     depthWrite: false
   });
   const contactShadow = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 6.4), shadowMat);
+  contactShadow.rotation.x = -Math.PI / 2;
+  contactShadow.position.y = 0.035;
+  root.add(contactShadow);
