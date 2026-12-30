@@ -166,3 +166,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   if (app.longHair) {
     const backHair = new THREE.Mesh(new THREE.CapsuleGeometry(0.085, 0.16, 6, 10), hairMat);
     backHair.position.set(0, -0.06, -0.085);
+    headGroup.add(backHair);
+  }
+
