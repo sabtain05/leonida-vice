@@ -412,3 +412,6 @@ export class LeonidaEngine {
     const r = this.containerCanvas.parentElement?.getBoundingClientRect();
     const w = Math.max(320, Math.floor(r?.width || window.innerWidth));
     const h = Math.max(240, Math.floor(r?.height || window.innerHeight));
+    this.renderer.setSize(w, h, false);
+    this.camera.aspect = w / h;
+    this.camera.updateProjectionMatrix();
