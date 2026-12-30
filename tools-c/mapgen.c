@@ -16,3 +16,6 @@ int main(void) {
     const int beach_x = 276;
     const int water_x = 338;
     const char *hotel_names[6] = {
+        "OCEAN PALMS", "STARLIGHT", "VICE ROYAL", "CORAL BAY", "SUNSET CLUB", "MIAMI GRAND"
+    };
+    const char *neon_colors[5] = {
