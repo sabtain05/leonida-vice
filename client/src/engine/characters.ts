@@ -145,3 +145,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   bodyPivot.add(neck);
 
   const headGroup = new THREE.Group();
+  headGroup.position.set(0, 1.68, 0);
+  bodyPivot.add(headGroup);
+
