@@ -184,3 +184,6 @@ export class LeonidaEngine {
 
   public resetRun(): void {
     this.cars.forEach(c => this.scene.remove(c.mesh));
+    this.peds.forEach(p => this.scene.remove(p.rig.root));
+    this.bullets.forEach(b => this.scene.remove(b.mesh));
+    this.particles.forEach(pt => this.scene.remove(pt.mesh));
