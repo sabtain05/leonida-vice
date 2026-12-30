@@ -304,3 +304,6 @@ mod tests {
             speed: 0.0,
             steer_angle: 0.0,
             body_roll: 0.0,
+            body_pitch: 0.0,
+            gear: 1,
+            rpm_ratio: 0.2,
