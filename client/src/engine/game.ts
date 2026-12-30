@@ -76,3 +76,6 @@ export class LeonidaEngine {
   private mouseDown = false;
   private orbiting = false;
   private lastPointerX = 0;
+  private lastPointerY = 0;
+  private camOrbitYaw = 0;
+  private camOrbitPitch = 0.16;
