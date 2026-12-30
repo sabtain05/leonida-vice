@@ -322,3 +322,6 @@ export function animateHumanRig(
       rig.rightShoulder.rotation.x *= 0.82;
       rig.rightElbow.rotation.x = -0.12;
     }
+    rig.bodyPivot.position.y = Math.sin(time * 2.2) * 0.012;
+    rig.bodyPivot.rotation.z = 0;
+    rig.headGroup.rotation.y = Math.sin(time * 0.7) * 0.14;
