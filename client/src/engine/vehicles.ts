@@ -136,3 +136,6 @@ export interface CarRig {
   headlightBeam?: THREE.SpotLight;
   x: number;
   z: number;
+  angle: number;
+  speed: number;
+  steerAngle: number;
