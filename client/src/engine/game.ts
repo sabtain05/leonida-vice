@@ -199,3 +199,6 @@ export class LeonidaEngine {
       angle: number,
       driver: 'npc' | 'cop' | null,
       laneDir = 1
+    ) => {
+      const spec = HYPERCAR_SPECS[specIdx % HYPERCAR_SPECS.length];
+      const built = buildSculptedCar(this.scene, spec, this.mats);
