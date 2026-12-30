@@ -244,3 +244,6 @@ export class LeonidaEngine {
         const rz = -220 + ((i * 63) % 440);
         spawnCar(i, rx, rz, dir > 0 ? 0 : Math.PI, i === 7 ? 'cop' : 'npc', dir);
       } else {
+        const rz = roadIdx * BLOCK + (dir > 0 ? 5.2 : -5.2);
+        const rx = -220 + ((i * 71) % 390);
+        spawnCar(i + 2, rx, rz, dir > 0 ? Math.PI * 0.5 : -Math.PI * 0.5, 'npc', dir);
