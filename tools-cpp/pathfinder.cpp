@@ -145,3 +145,4 @@ int main(int argc, char** argv) {
                   << district_for(route[i].col, route[i].row) << "]\n";
     }
     return 0;
+}
