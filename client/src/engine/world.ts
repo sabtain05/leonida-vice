@@ -523,3 +523,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const towerMats = mats.glassTowerMaps.map(
     map =>
       new THREE.MeshStandardMaterial({
+        map,
+        roughness: 0.18,
+        metalness: 0.62,
