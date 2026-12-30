@@ -34,3 +34,6 @@ export interface PedestrianEnt {
   x: number;
   z: number;
   angle: number;
+  targetAngle: number;
+  walkSpeed: number;
+  speed: number;
