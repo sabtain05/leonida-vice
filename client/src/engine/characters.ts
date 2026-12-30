@@ -289,3 +289,6 @@ export function animateHumanRig(
     const lSwing = Math.sin(stridePhase) * legAmp;
     const rSwing = -lSwing;
 
+    rig.leftHip.rotation.x = lSwing;
+    rig.rightHip.rotation.x = rSwing;
+    rig.leftKnee.rotation.x = Math.max(0, Math.cos(stridePhase)) * 0.72 * Math.min(1.2, move);
