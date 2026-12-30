@@ -52,3 +52,6 @@ cd server-go && go test ./...
 ./tools-c/mapgen | head -c 300
 
 # C++17 VCPD pursuit pathfinder
+./tools-cpp/pathfinder --from 1,1 --to 7,4 --json
+
+# C# Florida Operations Admin CLI
