@@ -481,3 +481,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     for (const off of [-0.28, 0.28]) {
       const line = new THREE.Mesh(new THREE.PlaneGeometry(0.24, WORLD_SIZE), yellowLineMat);
       line.rotation.x = -Math.PI / 2;
+      line.position.set(x + off, 0.025, 0);
+      scene.add(line);
+    }
