@@ -115,3 +115,6 @@ int main(int argc, char** argv) {
             json_mode = true;
         } else if (std::strcmp(argv[i], "--from") == 0 && i + 1 < argc) {
             start = parse_pair(argv[++i], start);
+        } else if (std::strcmp(argv[i], "--to") == 0 && i + 1 < argc) {
+            goal = parse_pair(argv[++i], goal);
+        }
