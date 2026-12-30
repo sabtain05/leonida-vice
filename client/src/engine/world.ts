@@ -628,3 +628,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         upper.position.set(bx, 6.8 + baseH + upperH * 0.5, bz);
         upper.castShadow = true;
         scene.add(upper);
+
+        const cap = new THREE.Mesh(new THREE.BoxGeometry(cw * 0.65, 0.8, cd * 0.65), roofMat);
+        cap.position.set(bx, 6.8 + baseH + upperH + 0.4, bz);
