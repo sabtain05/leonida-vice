@@ -754,3 +754,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     [WATER_X + 96, 42, -0.35],
     [WATER_X + 68, 128, 0.15],
     [WATER_X + 115, -155, -0.2]
+  ];
+  yachtCoords.forEach(([yx, yz, yyaw], idx) => {
+    const yGroup = createLuxuryYacht(yx, yz, yyaw);
