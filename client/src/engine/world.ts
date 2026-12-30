@@ -61,3 +61,6 @@ export const TIME_PRESETS: TimePreset[] = [
     isNight: false
   },
   {
+    label: 'Tropical Noon',
+    clock: '13:20',
+    elevation: 44,
