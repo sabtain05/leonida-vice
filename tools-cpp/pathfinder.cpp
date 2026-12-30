@@ -106,3 +106,6 @@ static GridPos parse_pair(const char* arg, GridPos fallback) {
 }
 
 int main(int argc, char** argv) {
+    GridPos start{1, 1};
+    GridPos goal{7, 4};
+    bool json_mode = false;
