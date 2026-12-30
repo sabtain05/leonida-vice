@@ -580,3 +580,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
           roughness: 0.25
         });
         neonSigns.push(neonMat);
+
+        const topBar = new THREE.Mesh(new THREE.BoxGeometry(cw + 0.6, 0.42, cd + 0.6), neonMat);
+        topBar.position.set(bx, h + 0.1, bz);
