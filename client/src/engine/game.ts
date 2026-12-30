@@ -691,3 +691,6 @@ export class LeonidaEngine {
     // Update NPC & VCPD traffic
     for (const c of this.cars) {
       if (c === p.car) continue;
+      if (c.lightBar) {
+        const fl = Math.sin(this.worldTime * 16) > 0;
+        c.lightBar[0].emissiveIntensity = fl ? 4.5 : 0.2;
