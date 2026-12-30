@@ -208,3 +208,6 @@ function createPalmTree(
     new THREE.Vector3(leanX * 0.78, height * 0.72, leanZ * 0.78),
     new THREE.Vector3(leanX, height, leanZ)
   ]);
+
+  const tube = new THREE.TubeGeometry(curve, 12, 0.32, 8, false);
+  const pos = tube.attributes.position;
