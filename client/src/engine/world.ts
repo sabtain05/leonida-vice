@@ -814,3 +814,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     renderer.toneMappingExposure = preset.exposure;
 
     const neonBoost = preset.isNight ? 2.6 : preset.elevation < 12 ? 1.5 : 0.45;
+    neonSigns.forEach(m => {
+      m.emissiveIntensity = neonBoost;
+    });
