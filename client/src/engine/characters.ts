@@ -313,3 +313,6 @@ export function animateHumanRig(
     rig.rightHip.rotation.x *= 0.82;
     rig.leftKnee.rotation.x *= 0.82;
     rig.rightKnee.rotation.x *= 0.82;
+    rig.leftShoulder.rotation.x *= 0.82;
+    rig.leftElbow.rotation.x = -0.12;
+    if (aiming) {
