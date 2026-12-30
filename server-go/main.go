@@ -40,3 +40,6 @@ type Hub struct {
 
 func newHub() *Hub {
 	return &Hub{players: make(map[string]Telemetry)}
+}
+
+func classifyDistrict(x, z float64) string {
