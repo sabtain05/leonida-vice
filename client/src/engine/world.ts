@@ -451,3 +451,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         float foam = clamp(foamLine * 0.85 + crestFoam, 0.0, 1.0);
         waterCol = mix(waterCol, vec3(0.95, 0.98, 1.0), foam * 0.82);
 
+        gl_FragColor = vec4(waterCol, 1.0);
+      }
+    `
