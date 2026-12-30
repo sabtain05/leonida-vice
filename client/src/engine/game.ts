@@ -268,3 +268,6 @@ export class LeonidaEngine {
       } else {
         const gx = ((i % 6) - 3) * BLOCK + (i % 2 === 0 ? 14 : -14);
         const gz = -220 + ((i * 53) % 440);
+        px = gx;
+        pz = gz;
+      }
