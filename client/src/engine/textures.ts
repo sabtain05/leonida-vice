@@ -208,3 +208,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
   const rh = 1024 / rows;
 
   for (let r = 0; r < rows; r++) {
+    for (let col = 0; col < cols; col++) {
+      const h = (r * 37 + col * 19 + seed * 13) % 17;
+      const grad = g.createLinearGradient(col * cw, r * rh, col * cw, (r + 1) * rh);
