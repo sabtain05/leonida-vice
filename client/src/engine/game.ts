@@ -829,3 +829,6 @@ export class LeonidaEngine {
       if (this.mission.timer > 0) {
         p.cash += this.mission.reward;
         this.missionsDone += 1;
+        this.audio.playMissionPass();
+        this.banner = { title: 'CONTRACT COMPLETED', sub: `+$${this.mission.reward.toLocaleString()}`, timer: 2.8 };
+      }
