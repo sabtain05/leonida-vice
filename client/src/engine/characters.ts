@@ -307,3 +307,6 @@ export function animateHumanRig(
 
     rig.bodyPivot.position.y = Math.abs(Math.sin(stridePhase)) * 0.048 * Math.min(1.1, move);
     rig.bodyPivot.rotation.z = Math.sin(stridePhase) * 0.032 * Math.min(1.0, move);
+    rig.headGroup.rotation.y = Math.sin(stridePhase * 0.5) * 0.04;
+  } else {
+    rig.leftHip.rotation.x *= 0.82;
