@@ -472,3 +472,6 @@ export class LeonidaEngine {
     for (const c of this.cars) {
       const d = Math.hypot(c.x - p.x, c.z - p.z);
       if (d < bestD) {
+        bestD = d;
+        best = c;
+      }
