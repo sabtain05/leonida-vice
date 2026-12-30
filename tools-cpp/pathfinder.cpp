@@ -31,3 +31,6 @@ static int state_key(int col, int row) { return row * COLS + col; }
 
 static int world_x(int col) { return ORIGIN_X + col * BLOCK; }
 static int world_z(int row) { return ORIGIN_Z + row * BLOCK; }
+
+static std::string district_for(int col, int row) {
+    int wx = world_x(col);
