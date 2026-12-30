@@ -286,3 +286,6 @@ export class LeonidaEngine {
         walkSpeed,
         speed: walkSpeed,
         hp: 60,
+        isCop,
+        isBeachgoer: isBeach,
+        stride: i * 1.1,
