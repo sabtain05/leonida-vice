@@ -73,3 +73,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
   return {
     map: configureRepeat(new THREE.CanvasTexture(c), 34, 34, true),
     bump: configureRepeat(new THREE.CanvasTexture(bc), 34, 34, false)
+  };
+}
+
