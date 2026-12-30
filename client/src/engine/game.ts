@@ -886,3 +886,6 @@ export class LeonidaEngine {
       this.camPos.lerp(desiredPos, Math.min(1, 8.5 * dt));
       this.camLook.lerp(desiredLook, Math.min(1, 12 * dt));
     }
+    this.camera.position.copy(this.camPos);
+    this.camera.lookAt(this.camLook);
+  }
