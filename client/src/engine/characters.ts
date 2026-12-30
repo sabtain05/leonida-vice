@@ -274,3 +274,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     rightElbow: rightArm.elbow,
     gunMesh: rightArm.gun
   };
+}
+
+export function animateHumanRig(
