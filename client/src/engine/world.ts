@@ -490,3 +490,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         dash.rotation.x = -Math.PI / 2;
         dash.position.set(x + lane, 0.025, z);
         scene.add(dash);
+      }
+    }
+  }
