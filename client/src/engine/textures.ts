@@ -13,3 +13,6 @@ export interface MaterialLibrary {
   artDecoMaps: THREE.CanvasTexture[];
   resortMaps: THREE.CanvasTexture[];
   softShadowMap: THREE.CanvasTexture;
+}
+
+function makeCanvas(w: number, h: number): [HTMLCanvasElement, CanvasRenderingContext2D] {
