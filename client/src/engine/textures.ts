@@ -286,3 +286,6 @@ export function createMaterialLibrary(): MaterialLibrary {
     sidewalkMap: createSidewalkTexture(),
     sandMap: sand.map,
     sandBump: sand.bump,
+    palmBarkMap: createPalmBarkTexture(),
+    palmFrondMap: createPalmFrondTexture(),
+    carbonMap: createCarbonTexture(),
