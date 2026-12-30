@@ -538,3 +538,6 @@ export class LeonidaEngine {
   }
 
   private fire(): void {
+    const p = this.player;
+    if (p.fireCd > 0) return;
+    const w = p.weapons[p.weaponIdx];
