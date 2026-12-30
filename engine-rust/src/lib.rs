@@ -127,3 +127,6 @@ pub extern "C" fn resolve_entity_building_3d(
         let ox = half_w - dx.abs();
         let oz = half_d - dz.abs();
         if ox < oz {
+            let push = if dx >= 0.0 { ox } else { -ox };
+            return Vec2 { x: ex + push, y: ez };
+        } else {
