@@ -448,3 +448,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         float surfWave = sin(vWorldPos.z * 0.09 + uTime * 1.7) * 3.5;
         float foamLine = 1.0 - smoothstep(0.0, 10.5, vWorldPos.x - (333.0 + surfWave));
         float crestFoam = smoothstep(0.28, 0.42, vWave) * 0.3;
+        float foam = clamp(foamLine * 0.85 + crestFoam, 0.0, 1.0);
+        waterCol = mix(waterCol, vec3(0.95, 0.98, 1.0), foam * 0.82);
+
