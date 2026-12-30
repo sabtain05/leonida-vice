@@ -7,3 +7,6 @@ import {
   PedestrianEnt,
   randomFloridaAppearance
 } from './characters';
+import { createMaterialLibrary, MaterialLibrary } from './textures';
+import { HudSnapshot } from './types';
+import { buildSculptedCar, CarRig, HYPERCAR_SPECS } from './vehicles';
