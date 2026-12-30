@@ -172,3 +172,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		wanted := make([]Telemetry, 0)
 		for _, p := range active {
 			if p.Wanted > 0 {
+				wanted = append(wanted, p)
+			}
+		}
