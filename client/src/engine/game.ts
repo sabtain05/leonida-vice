@@ -766,3 +766,6 @@ export class LeonidaEngine {
       }
 
       const pedRatio = pd.speed / 4.2;
+      if (pedRatio > 0.05) {
+        pd.stride += dt * (6.2 + pedRatio * 3.4);
+      }
