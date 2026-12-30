@@ -187,3 +187,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 func main() {
 	hub := newHub()
 	port := os.Getenv("GO_PORT")
+	if port == "" {
+		port = "8080"
+	}
