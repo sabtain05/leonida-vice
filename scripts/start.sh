@@ -10,3 +10,6 @@ cleanup() {
   done
 }
 trap cleanup EXIT INT TERM
+
+echo "Starting Leonida Vice — Florida 3D Open World Stack..."
+echo "  • Node API:      http://localhost:${PORT:-4000}/api/health"
