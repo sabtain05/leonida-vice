@@ -37,3 +37,6 @@ function readScores() {
   }
 }
 
+function writeScores(scores) {
+  fs.writeFileSync(DATA_FILE, JSON.stringify(scores, null, 2), 'utf8');
+}
