@@ -541,3 +541,6 @@ export class LeonidaEngine {
     const p = this.player;
     if (p.fireCd > 0) return;
     const w = p.weapons[p.weaponIdx];
+    if (w.ammo <= 0) return;
+    p.fireCd = w.rate;
+    if (w.ammo !== Infinity) w.ammo -= 1;
