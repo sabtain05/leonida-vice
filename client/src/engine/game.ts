@@ -574,3 +574,6 @@ export class LeonidaEngine {
       }
     }
   }
+
+  private update(dt: number): void {
+    const p = this.player;
