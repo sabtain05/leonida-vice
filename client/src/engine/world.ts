@@ -808,3 +808,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     sunLight.position.copy(sunDir).multiplyScalar(220);
     sunLight.position.y = Math.max(28, sunLight.position.y);
 
+    hemiLight.color.setHex(preset.hemiSky);
+    hemiLight.groundColor.setHex(preset.hemiGround);
+    hemiLight.intensity = preset.hemiIntensity;
