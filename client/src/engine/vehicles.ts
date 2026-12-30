@@ -10,3 +10,6 @@ export interface CarSpec {
   category: string;
   style: CarStyle;
   color: number;
+  accentColor: number;
+  caliperColor: number;
+  maxSpeed: number;
