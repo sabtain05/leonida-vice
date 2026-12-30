@@ -148,3 +148,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		for _, p := range active {
 			byDistrict[p.District]++
 		}
+		hub.mu.RLock()
+		recSpeed := hub.topSpeedKmh
+		recDriver := hub.topDriver
