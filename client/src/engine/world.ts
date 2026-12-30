@@ -133,3 +133,6 @@ export interface FloridaWorld {
     uSunDir: { value: THREE.Vector3 };
     uShallow: { value: THREE.Color };
     uDeep: { value: THREE.Color };
+    uSunColor: { value: THREE.Color };
+  };
+  palmCrowns: THREE.Object3D[];
