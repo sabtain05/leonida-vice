@@ -22,3 +22,6 @@ struct SearchNode {
 };
 
 static constexpr int COLS = 8;
+static constexpr int ROWS = 9;
+static constexpr int BLOCK = 84;
+static constexpr int ORIGIN_X = -336;
