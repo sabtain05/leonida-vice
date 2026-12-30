@@ -211,3 +211,6 @@ function createGlassTowerTexture(tint: string, warmTone: string, seed: number): 
     for (let col = 0; col < cols; col++) {
       const h = (r * 37 + col * 19 + seed * 13) % 17;
       const grad = g.createLinearGradient(col * cw, r * rh, col * cw, (r + 1) * rh);
+      if (h < 4) {
+        grad.addColorStop(0, warmTone);
+        grad.addColorStop(1, '#3b4a62');
