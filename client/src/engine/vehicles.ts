@@ -406,3 +406,6 @@ export function buildSculptedCar(
   if (spec.hasWing) {
     const pylonGeo = new THREE.BoxGeometry(0.08, 0.42, 0.24);
     for (const px of [-0.58, 0.58]) {
+      const pylon = new THREE.Mesh(pylonGeo, carbonMat);
+      pylon.position.set(px, 1.12, -2.35);
+      pylon.rotation.x = 0.22;
