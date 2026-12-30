@@ -82,3 +82,6 @@ int main(void) {
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
     }
     printf("],\"pier\":{\"x\":%d,\"z\":65,\"length\":68},\"yachts\":[", water_x + 26);
+    const int yacht_coords[4][2] = {{412, -40}, {434, 42}, {406, 128}, {453, -155}};
+    for (int i = 0; i < 4; i++) {
+        if (i > 0) printf(",");
