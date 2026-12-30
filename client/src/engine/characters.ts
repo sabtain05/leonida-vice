@@ -223,3 +223,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
     const elbow = new THREE.Group();
     elbow.position.set(0, -0.3, 0);
     shoulder.add(elbow);
+
+    const forearm = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.21, 6, 10), skinMat);
+    forearm.position.y = -0.14;
