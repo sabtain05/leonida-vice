@@ -763,3 +763,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
 
   const missionRing = new THREE.Group();
   const ringMesh = new THREE.Mesh(
+    new THREE.TorusGeometry(5.6, 0.32, 12, 40),
+    new THREE.MeshBasicMaterial({ color: 0xffb800 })
+  );
