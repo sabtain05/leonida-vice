@@ -163,3 +163,6 @@ pub extern "C" fn compute_hypercar_gear(speed: f32, max_speed: f32) -> u8 {
     }
     let ratio = clamp_f32(speed.abs() / max_speed, 0.0, 1.0);
     let gear = (ratio * 6.0).ceil() as u8;
+    if gear < 1 {
+        1
+    } else if gear > 6 {
