@@ -148,3 +148,6 @@ function createPalmBarkTexture(): THREE.CanvasTexture {
   return configureRepeat(new THREE.CanvasTexture(c), 1, 3, true);
 }
 
+function createPalmFrondTexture(): THREE.CanvasTexture {
+  const [c, g] = makeCanvas(256, 512);
+  g.clearRect(0, 0, 256, 512);
