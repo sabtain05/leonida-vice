@@ -262,3 +262,6 @@ pub extern "C" fn sample_ocean_wave(world_x: f32, world_z: f32, time: f32) -> f3
     let w2 = (world_x * 0.11 - time * 1.9 + world_z * 0.05).cos() * 0.14;
     let w3 = ((world_x + world_z) * 0.22 + time * 2.5).sin() * 0.06;
     w1 + w2 + w3
+}
+
+#[cfg(test)]
