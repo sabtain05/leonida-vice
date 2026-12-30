@@ -22,3 +22,6 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `T` | Cycle Time of Day (Golden Hour / Noon / Night / Dawn) |
 | `Right-Drag` | Orbit camera around character or hypercar |
 | `1` – `4` + `Left-Click` | Switch & fire weapons |
+| `P` / `Esc` | Pause menu |
+
+## Polyglot Architecture
