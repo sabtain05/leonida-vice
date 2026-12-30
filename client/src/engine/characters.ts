@@ -13,3 +13,6 @@ export interface HumanAppearance {
   hasGun?: boolean;
   heightScale?: number;
 }
+
+export interface HumanRig {
+  root: THREE.Group;
