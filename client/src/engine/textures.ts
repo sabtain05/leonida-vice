@@ -43,3 +43,6 @@ function createAsphaltTextures(): { map: THREE.CanvasTexture; bump: THREE.Canvas
     const x = (i * 73 + (i % 19) * 13) % 512;
     const y = (i * 137 + (i % 23) * 17) % 512;
     const v = 28 + ((i * 29) % 34);
+    const sz = i % 7 === 0 ? 2 : 1;
+    g.fillStyle = `rgb(${v},${v + 2},${v + 5})`;
+    g.fillRect(x, y, sz, sz);
