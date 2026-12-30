@@ -73,3 +73,6 @@ export function randomFloridaAppearance(seed: number, isCop: boolean, isBeach: b
     hairColor: HAIR_PALETTE[(seed * 11) % HAIR_PALETTE.length],
     hasSunglasses: seed % 3 === 0 || isBeach,
     longHair: seed % 2 === 1,
+    heightScale: 0.94 + (seed % 5) * 0.03
+  };
+}
