@@ -4,3 +4,6 @@ export interface HumanAppearance {
   skinColor: number;
   shirtColor: number;
   pantsColor: number;
+  shoeColor: number;
+  hairColor: number;
+  hasSunglasses?: boolean;
