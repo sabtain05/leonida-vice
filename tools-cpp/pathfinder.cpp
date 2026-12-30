@@ -28,3 +28,6 @@ static constexpr int ORIGIN_X = -336;
 static constexpr int ORIGIN_Z = -336;
 
 static int state_key(int col, int row) { return row * COLS + col; }
+
+static int world_x(int col) { return ORIGIN_X + col * BLOCK; }
+static int world_z(int row) { return ORIGIN_Z + row * BLOCK; }
