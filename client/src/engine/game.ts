@@ -358,3 +358,6 @@ export class LeonidaEngine {
     this.paused = v;
     if (v) this.audio.updateCar(false, 0, 'v10', 0, 0, 1, 0.016);
     this.emitHud();
+  }
+
+  public cycleTime(): void {
