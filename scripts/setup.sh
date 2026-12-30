@@ -22,3 +22,6 @@ if command -v go >/dev/null 2>&1; then
 fi
 
 if command -v gcc >/dev/null 2>&1; then
+  echo "[5/7] Compiling C 3D Florida city generator..."
+  gcc -Wall -Wextra -O2 "$ROOT_DIR/tools-c/mapgen.c" -lm -o "$ROOT_DIR/tools-c/mapgen"
+fi
