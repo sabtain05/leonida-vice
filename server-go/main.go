@@ -154,3 +154,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 		recVehicle := hub.topVehicle
 		hub.mu.RUnlock()
 
+		_ = json.NewEncoder(w).Encode(map[string]any{
+			"activeCount": len(active),
+			"byDistrict":  byDistrict,
