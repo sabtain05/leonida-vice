@@ -298,3 +298,6 @@ function createLifeguardTower(x: number, z: number, accentColor: number): THREE.
   buoy.position.set(1.25, 4.2, 0.9);
   buoy.rotation.y = Math.PI * 0.5;
   g.add(buoy);
+
+  g.position.set(x, 0, z);
+  return g;
