@@ -958,3 +958,6 @@ export class LeonidaEngine {
       wanted: p.wanted,
       weaponName: w.name,
       weaponAmmo: w.ammo === Infinity ? 'INF' : String(w.ammo),
+      district,
+      speedKmh: kmh,
+      rpmRatio,
