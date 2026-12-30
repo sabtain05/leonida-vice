@@ -655,3 +655,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     side: THREE.DoubleSide,
     roughness: 0.62
   });
+  const coconutMat = new THREE.MeshStandardMaterial({ color: 0x5c3c20, roughness: 0.85 });
+
+  for (let z = -310; z <= 310; z += 22) {
