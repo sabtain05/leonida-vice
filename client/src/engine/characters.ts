@@ -178,3 +178,6 @@ export function buildHumanRig(scene: THREE.Scene, app: HumanAppearance): HumanRi
   }
 
   if (app.hasSunglasses) {
+    const frame = new THREE.Mesh(new THREE.BoxGeometry(0.21, 0.048, 0.03), glassMat);
+    frame.position.set(0, 0.015, 0.118);
+    headGroup.add(frame);
