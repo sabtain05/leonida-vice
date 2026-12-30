@@ -70,3 +70,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
         if (cur.g > best_g[ck] + 1e-6) continue;
 
         for (int d = 0; d < 4; ++d) {
+            int nc = cur.col + dirs[d][0];
+            int nr = cur.row + dirs[d][1];
+            if (nc < 0 || nr < 0 || nc >= COLS || nr >= ROWS) continue;
