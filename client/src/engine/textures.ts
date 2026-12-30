@@ -289,3 +289,6 @@ export function createMaterialLibrary(): MaterialLibrary {
     palmBarkMap: createPalmBarkTexture(),
     palmFrondMap: createPalmFrondTexture(),
     carbonMap: createCarbonTexture(),
+    glassTowerMaps: [
+      createGlassTowerTexture('#5aa3c8', '#f5cb86', 1),
+      createGlassTowerTexture('#4c8ab0', '#ffd8a8', 2),
