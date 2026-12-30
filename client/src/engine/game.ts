@@ -67,3 +67,6 @@ export class LeonidaEngine {
   private rafId = 0;
   private lastTime = 0;
   private worldTime = 0;
+  private fpsSmooth = 60;
+  private timeIdx = 0;
+  private camModeIdx = 0;
