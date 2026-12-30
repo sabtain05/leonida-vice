@@ -184,3 +184,6 @@ pub extern "C" fn step_hypercar_physics(
     let safe_dt = clamp_f32(dt, 0.001, 0.05);
     let prev_gear = state.gear.max(1);
     let is_drifting = drifting != 0;
+    let braking = (throttle < 0.0 && state.speed > 1.5) || is_drifting;
+
+    if throttle > 0.0 {
