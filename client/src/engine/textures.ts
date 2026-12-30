@@ -163,3 +163,6 @@ function createPalmFrondTexture(): THREE.CanvasTexture {
     const y = 492 - t * 470;
     const span = Math.sin(t * Math.PI) * 114 + 14;
     const droop = 18 + t * 28;
+    const hue = 104 + ((i * 7) % 16);
+    const light = 25 + ((i * 5) % 14);
+    g.fillStyle = `hsl(${hue}, 56%, ${light}%)`;
