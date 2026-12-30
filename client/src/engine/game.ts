@@ -598,3 +598,6 @@ export class LeonidaEngine {
       } else if (fwd < 0) {
         const brakePower = c.speed > 0 ? c.spec.accel * 1.45 : c.spec.accel * 0.65;
         c.speed = Math.max(-c.spec.maxSpeed * 0.32, c.speed - brakePower * dt);
+      } else {
+        c.speed *= Math.pow(0.42, dt);
+      }
