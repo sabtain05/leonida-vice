@@ -46,3 +46,6 @@ int main(void) {
                 : (is_downtown ? "BRICKELL DOWNTOWN" : "PORT LEONIDA");
             const char *style = is_ocean_drive
                 ? "art_deco_hotel"
+                : (is_downtown ? "glass_skyscraper" : "coastal_tower");
+
+            if (!first) printf(",");
