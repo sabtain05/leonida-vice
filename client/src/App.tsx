@@ -16,3 +16,6 @@ export default function App() {
     eng.attachMinimap(miniRef.current);
     engineRef.current = eng;
     eng.start();
+    return () => eng.destroy();
+  }, []);
+
