@@ -58,3 +58,6 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal)
 
     int start_k = state_key(start.col, start.row);
     int goal_k = state_key(goal.col, goal.row);
+    open.push({start.col, start.row, -1, 0.0, heuristic(start.col, start.row)});
+    best_g[start_k] = 0.0;
+
