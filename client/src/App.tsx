@@ -13,3 +13,6 @@ export default function App() {
   useEffect(() => {
     if (!canvasRef.current) return;
     const eng = new LeonidaEngine(canvasRef.current, setHud);
+    eng.attachMinimap(miniRef.current);
+    engineRef.current = eng;
+    eng.start();
