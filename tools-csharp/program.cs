@@ -61,3 +61,6 @@ async Task ShowLeaderboardAsync()
 
 async Task ShowHypercarsAsync()
 {
+    try
+    {
+        var data = await http.GetFromJsonAsync<HypercarCatalogResponse>($"{apiBase}/api/hypercars");
