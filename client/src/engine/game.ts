@@ -61,3 +61,6 @@ export class LeonidaEngine {
   private world: FloridaWorld;
   private minimap: HTMLCanvasElement | null = null;
   private miniCtx: CanvasRenderingContext2D | null = null;
+  private onHud: (hud: HudSnapshot) => void;
+  public audio = new RealisticSoundEngine();
+
