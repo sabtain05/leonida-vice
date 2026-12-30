@@ -511,3 +511,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         scene.add(cw1, cw2);
       }
     }
+  }
+
+  const sidewalkMat = new THREE.MeshStandardMaterial({ map: mats.sidewalkMap, roughness: 0.82 });
