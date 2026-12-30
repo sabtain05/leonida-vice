@@ -22,3 +22,6 @@ export default function App() {
   useEffect(() => {
     if (engineRef.current && miniRef.current) {
       engineRef.current.attachMinimap(miniRef.current);
+    }
+  }, [hud?.paused]);
+
