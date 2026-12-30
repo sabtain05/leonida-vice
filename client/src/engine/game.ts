@@ -37,3 +37,6 @@ interface BulletEnt {
   vy: number;
   vz: number;
   life: number;
+  dmg: number;
+}
+
