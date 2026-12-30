@@ -163,3 +163,6 @@ func buildMux(hub *Hub) *http.ServeMux {
 				"vehicle": recVehicle,
 			},
 			"drivers": active,
+		})
+	}))
+
