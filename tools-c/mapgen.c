@@ -22,3 +22,6 @@ int main(void) {
         "#ff3b9a", "#22d3ee", "#fbbf24", "#34d399", "#fb7185"
     };
 
+    printf("{\"world\":\"Florida 3D Open World\",\"worldSize\":%d,\"blockSize\":%d,\"roadWidth\":%d,\"beachX\":%d,\"waterX\":%d,",
+           world_size, block_size, road_width, beach_x, water_x);
+
