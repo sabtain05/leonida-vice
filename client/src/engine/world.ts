@@ -670,3 +670,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       scene.add(palm2.group);
       palmCrowns.push(palm2.crown);
     }
+  }
+
+  for (let x = -252; x <= 180; x += BLOCK) {
