@@ -241,3 +241,6 @@ function createArtDecoTexture(base: string, trim: string, seed: number): THREE.C
   g.fillRect(0, 0, 512, 512);
   for (let i = 0; i < 4000; i++) {
     g.fillStyle = i % 2 === 0 ? 'rgba(255,255,255,0.04)' : 'rgba(60,40,30,0.04)';
+    g.fillRect((i * 59) % 512, (i * 97) % 512, 3, 3);
+  }
+  const rows = 6;
