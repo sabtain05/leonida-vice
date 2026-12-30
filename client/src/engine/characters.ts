@@ -310,3 +310,6 @@ export function animateHumanRig(
     rig.headGroup.rotation.y = Math.sin(stridePhase * 0.5) * 0.04;
   } else {
     rig.leftHip.rotation.x *= 0.82;
+    rig.rightHip.rotation.x *= 0.82;
+    rig.leftKnee.rotation.x *= 0.82;
+    rig.rightKnee.rotation.x *= 0.82;
