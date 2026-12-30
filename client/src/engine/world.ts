@@ -439,3 +439,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         vec3 viewDir = normalize(cameraPosition - vWorldPos);
         float fresnel = pow(1.0 - max(dot(viewDir, normal), 0.0), 3.6);
         vec3 skyRefl = mix(vec3(0.45, 0.72, 0.92), uSunColor, 0.45);
+        waterCol = mix(waterCol, skyRefl, fresnel * 0.62);
+
+        vec3 halfVec = normalize(uSunDir + viewDir);
