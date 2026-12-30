@@ -28,3 +28,6 @@ fi
 
 if command -v g++ >/dev/null 2>&1; then
   echo "[6/7] Compiling C++17 VCPD pursuit pathfinder..."
+  g++ -std=c++17 -Wall -Wextra -O2 "$ROOT_DIR/tools-cpp/pathfinder.cpp" -o "$ROOT_DIR/tools-cpp/pathfinder"
+fi
+
