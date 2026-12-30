@@ -25,3 +25,6 @@ switch (command)
         await ShowPursuitsAsync();
         break;
     default:
+        await ShowLeaderboardAsync();
+        Console.WriteLine();
+        await ShowHypercarsAsync();
