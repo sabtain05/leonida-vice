@@ -16,3 +16,6 @@ import {
   buildFloridaWorld,
   FloridaWorld,
   TIME_PRESETS,
+  WATER_X
+} from './world';
+
