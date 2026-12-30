@@ -157,3 +157,6 @@ pub extern "C" fn integrate_drift_velocity(
 }
 
 #[no_mangle]
+pub extern "C" fn compute_hypercar_gear(speed: f32, max_speed: f32) -> u8 {
+    if max_speed <= 0.01 {
+        return 1;
