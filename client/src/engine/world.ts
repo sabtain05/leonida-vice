@@ -433,3 +433,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         vec3 waterCol = mix(uShallow, uDeep, pow(shoreDist, 0.65));
 
         float r1 = sin(vWorldPos.x * 0.55 + uTime * 2.4) * cos(vWorldPos.z * 0.45 - uTime * 1.8);
+        float r2 = sin(vWorldPos.x * 1.25 - uTime * 3.1 + vWorldPos.z * 0.9);
+        vec3 normal = normalize(vec3(r1 * 0.14 + r2 * 0.06, 1.0, r2 * 0.11 - r1 * 0.08));
+
