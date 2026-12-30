@@ -34,3 +34,6 @@ func TestTelemetryFleetAndPursuits(t *testing.T) {
 	}
 	if fleet.ActiveCount != 1 || fleet.TopSpeed.Kmh != 342 {
 		t.Fatalf("unexpected fleet response: %+v", fleet)
+	}
+
+	pursuitReq := httptest.NewRequest(http.MethodGet, "/api/pursuits", nil)
