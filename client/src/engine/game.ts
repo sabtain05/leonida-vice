@@ -700,3 +700,6 @@ export class LeonidaEngine {
 
       if (c.driver === 'cop' && p.wanted > 0) {
         const desired = Math.atan2(p.x - c.x, p.z - c.z);
+        c.angle = desired;
+        c.speed = 34 + p.wanted * 5;
+      } else {
