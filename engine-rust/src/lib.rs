@@ -196,3 +196,6 @@ pub extern "C" fn step_hypercar_physics(
         );
     } else if throttle < 0.0 {
         let decel = if state.speed > 0.0 {
+            spec.brake_force
+        } else {
+            spec.accel * 0.65
