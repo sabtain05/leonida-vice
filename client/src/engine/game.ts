@@ -937,3 +937,6 @@ export class LeonidaEngine {
 
   private emitHud(): void {
     const p = this.player;
+    const w = p.weapons[p.weaponIdx];
+    const tm = TIME_PRESETS[this.timeIdx];
+    const kmh = p.car ? Math.round(Math.abs(p.car.speed) * 3.45) : Math.round(Math.abs(p.speed) * 3.6);
