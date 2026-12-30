@@ -256,3 +256,6 @@ function createArtDecoTexture(base: string, trim: string, seed: number): THREE.C
       g.fillRect(col * cw + 12, r * rh + 16, cw - 24, rh - 28);
       g.fillStyle = lit ? '#ffdf9e' : '#35506d';
       g.fillRect(col * cw + 16, r * rh + 20, cw - 32, rh - 36);
+      g.fillStyle = 'rgba(255,255,255,0.22)';
+      g.fillRect(col * cw + 14, r * rh + 12, cw - 28, 4);
+    }
