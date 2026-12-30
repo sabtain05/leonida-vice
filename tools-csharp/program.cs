@@ -55,3 +55,6 @@ async Task ShowLeaderboardAsync()
     }
     catch (Exception ex)
     {
+        Console.WriteLine($"Unable to reach Node API at {apiBase}: {ex.Message}");
+    }
+}
