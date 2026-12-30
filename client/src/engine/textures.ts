@@ -10,3 +10,6 @@ export interface MaterialLibrary {
   palmFrondMap: THREE.CanvasTexture;
   carbonMap: THREE.CanvasTexture;
   glassTowerMaps: THREE.CanvasTexture[];
+  artDecoMaps: THREE.CanvasTexture[];
+  resortMaps: THREE.CanvasTexture[];
+  softShadowMap: THREE.CanvasTexture;
