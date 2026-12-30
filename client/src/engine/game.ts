@@ -361,3 +361,6 @@ export class LeonidaEngine {
   }
 
   public cycleTime(): void {
+    this.timeIdx = (this.timeIdx + 1) % TIME_PRESETS.length;
+    this.world.applyTimePreset(TIME_PRESETS[this.timeIdx], this.renderer, this.scene, this.sunLight, this.hemiLight);
+    this.emitHud();
