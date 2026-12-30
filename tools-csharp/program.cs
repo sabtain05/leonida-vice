@@ -43,3 +43,6 @@ async Task ShowLeaderboardAsync()
         {
             Console.WriteLine("No scores recorded yet.");
             return;
+        }
+        int rank = 1;
+        foreach (var e in data.Leaderboard)
