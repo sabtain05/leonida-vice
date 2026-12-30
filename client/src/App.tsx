@@ -145,3 +145,6 @@ const pillStyle: React.CSSProperties = {
   background: 'rgba(10, 14, 24, 0.78)',
   backdropFilter: 'blur(8px)',
   border: '1px solid rgba(255,255,255,0.14)',
+  borderRadius: 999,
+  padding: '5px 12px',
+  fontSize: 11,
