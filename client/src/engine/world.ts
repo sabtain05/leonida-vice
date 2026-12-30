@@ -550,3 +550,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       const pad = new THREE.Mesh(new THREE.BoxGeometry(bw, 0.34, bd), sidewalkMat);
       pad.position.set(bx, 0.17, bz);
       pad.receiveShadow = true;
+      scene.add(pad);
+
+      const isOceanDrive = bx > 140;
