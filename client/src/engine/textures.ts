@@ -271,3 +271,6 @@ function createSoftShadowTexture(): THREE.CanvasTexture {
   const grad = g.createRadialGradient(64, 64, 12, 64, 64, 62);
   grad.addColorStop(0, 'rgba(6, 9, 16, 0.72)');
   grad.addColorStop(0.55, 'rgba(6, 9, 16, 0.36)');
+  grad.addColorStop(1, 'rgba(6, 9, 16, 0.0)');
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 128, 128);
