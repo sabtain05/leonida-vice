@@ -319,3 +319,6 @@ export class LeonidaEngine {
     this.missionsDone = 0;
     this.emitHud();
   }
+
+  public start(): void {
+    window.addEventListener('resize', this.resize);
