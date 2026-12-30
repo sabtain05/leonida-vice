@@ -94,3 +94,6 @@ app.post('/api/score', (req, res) => {
     missions,
     topSpeedKmh,
     wanted,
+    vehicle,
+    district,
+    timestamp: new Date().toISOString()
