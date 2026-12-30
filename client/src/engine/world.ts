@@ -55,3 +55,6 @@ export const TIME_PRESETS: TimePreset[] = [
     hemiSky: 0xffcaa0,
     hemiGround: 0x352e3f,
     hemiIntensity: 0.68,
+    exposure: 0.78,
+    waterShallow: 0x16a3ab,
+    waterDeep: 0x0a4468,
