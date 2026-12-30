@@ -13,3 +13,6 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 ## Controls
 | Key | Action |
 |---|---|
+| `W A S D` / Arrows | Walk / Drive & Steer |
+| `Shift` | Sprint on foot |
+| `E` / `F` | Enter / Exit nearby supercar or hypercar |
