@@ -340,3 +340,6 @@ function createLuxuryYacht(x: number, z: number, yaw: number): THREE.Group {
   visor.position.set(0, 3.05, 0.2);
   g.add(visor);
 
+  const flybridge = new THREE.Mesh(new THREE.BoxGeometry(3.1, 1.1, 5.0), hullMat);
+  flybridge.position.set(0, 4.2, -2.4);
+  g.add(flybridge);
