@@ -199,3 +199,6 @@ pub extern "C" fn step_hypercar_physics(
             spec.brake_force
         } else {
             spec.accel * 0.65
+        };
+        state.speed = clamp_f32(
+            state.speed + throttle * decel * safe_dt,
