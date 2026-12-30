@@ -598,3 +598,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         marquee.position.set(bx + cw * 0.5 + 0.35, 6.2, bz);
         scene.add(marquee);
 
+        const awning = new THREE.Mesh(
+          new THREE.BoxGeometry(3.4, 0.22, cw * 0.65),
+          new THREE.MeshStandardMaterial({ color: awningColors[blockIdx % awningColors.length], roughness: 0.65 })
