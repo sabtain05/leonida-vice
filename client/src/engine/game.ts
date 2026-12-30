@@ -718,3 +718,6 @@ export class LeonidaEngine {
       c.mesh.rotation.y = c.angle;
       c.wheelSpins.forEach(w => {
         w.rotation.x += c.speed * dt * 1.1;
+      });
+    }
+
