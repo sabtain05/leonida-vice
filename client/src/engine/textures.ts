@@ -265,3 +265,6 @@ function createArtDecoTexture(base: string, trim: string, seed: number): THREE.C
   tex.anisotropy = 8;
   return tex;
 }
+
+function createSoftShadowTexture(): THREE.CanvasTexture {
+  const [c, g] = makeCanvas(128, 128);
