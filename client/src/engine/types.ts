@@ -13,3 +13,6 @@ export interface HudSnapshot {
   vehicleName: string;
   vehicleCategory: string;
   nearbyVehicle: string | null;
+  cameraLabel: string;
+  timeLabel: string;
+  clock: string;
