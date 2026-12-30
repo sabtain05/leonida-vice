@@ -418,3 +418,6 @@ export class LeonidaEngine {
   };
 
   private onKeyDown = (e: KeyboardEvent): void => {
+    this.keys[e.code] = true;
+    if (e.code === 'KeyP' || e.code === 'Escape') this.setPaused(!this.paused);
+    if (this.paused || this.gameOver) return;
