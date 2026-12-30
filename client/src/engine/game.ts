@@ -838,3 +838,6 @@ export class LeonidaEngine {
         [-84, 168],
         [168, -168],
         [244, -210]
+      ];
+      const next = targets[(this.missionsDone + 1) % targets.length];
+      this.mission.x = next[0];
