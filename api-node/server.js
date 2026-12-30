@@ -103,3 +103,6 @@ app.post('/api/score', (req, res) => {
   scores.sort((a, b) => b.cash - a.cash);
   writeScores(scores.slice(0, 60));
   res.status(201).json({ saved: entry });
+});
+
+app.listen(PORT, () => {
