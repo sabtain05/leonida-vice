@@ -740,6 +740,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     map: welcomeTex,
     emissiveMap: welcomeTex,
     emissive: new THREE.Color(0xffffff),
+    emissiveIntensity: 1.7,
+    roughness: 0.2
+  });
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
