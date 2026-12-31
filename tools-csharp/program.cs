@@ -36,6 +36,8 @@ switch (command)
         await ShowContractsAsync();
         Console.WriteLine();
         await ShowFleetAsync();
+        Console.WriteLine();
+        await ShowRecordsAsync();
         break;
 }
 
