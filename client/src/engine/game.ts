@@ -411,6 +411,9 @@ export class LeonidaEngine {
   }
 
   public toggleUnderglow(): boolean {
+    this.underglowOn = !this.underglowOn;
+    this.syncCarLights();
+    this.emitHud();
   }
 
   public summonHypercar(): void {
