@@ -13,6 +13,7 @@ export interface HudSnapshot {
   nitroPct: number;
   nitroActive: boolean;
   underglowOn: boolean;
+  radioOn: boolean;
   gear: string;
   vehicleName: string;
   vehicleCategory: string;
