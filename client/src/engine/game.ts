@@ -967,6 +967,9 @@ export class LeonidaEngine {
       this.world.missionRing.position.set(this.mission.x, 0.8, this.mission.z);
     }
 
+    // District entry welcome toast
+    }
+
     // Keep real-time sun shadow frustum centered around player
     const sunDir = this.world.oceanUniforms.uSunDir.value;
     this.sunLight.position.set(p.x + sunDir.x * 160, Math.max(38, sunDir.y * 160), p.z + sunDir.z * 160);
