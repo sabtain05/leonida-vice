@@ -174,6 +174,8 @@ record ScoreEntry(long Id, string Player, int Cash, int Missions, int TopSpeedKm
 record LeaderboardResponse(List<ScoreEntry> Leaderboard);
 record HypercarSpec(string Id, string Name, string Category, int TopSpeedKmh, int NitroTopKmh, int Accel, string Style, string Color, string NeonColor);
 record HypercarCatalogResponse(int Count, List<HypercarSpec> Hypercars);
+record ContractSpec(string Id, string Kind, string Title, string Target, int Reward);
+record ContractsResponse(int Count, List<ContractSpec> Contracts);
 record TopSpeedRecord(int Kmh, string Driver, string Vehicle);
 record LiveDriver(string Player, int SpeedKmh, string Vehicle, string District, int Wanted);
 record FleetResponse(int ActiveCount, TopSpeedRecord? TopSpeed, List<LiveDriver> Drivers);
