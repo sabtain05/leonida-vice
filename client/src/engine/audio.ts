@@ -375,4 +375,7 @@ export class RealisticSoundEngine {
   toggleRadio(): boolean {
     this.init();
     this.radioOn = !this.radioOn;
+    return this.radioOn;
+  }
+
 }
