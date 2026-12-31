@@ -44,6 +44,8 @@ type Hub struct {
 	topDriver     string
 	topVehicle    string
 	bestDriftSec  float64
+	bestDriftUser string
+	nitroActivations int
 }
 
 func newHub() *Hub {
