@@ -77,7 +77,7 @@ async Task ShowHypercarsAsync()
         if (data?.Hypercars == null) return;
         foreach (var c in data.Hypercars)
         {
-            Console.WriteLine($"  • {c.Name,-24} [{c.Category,-20}] Top: {c.TopSpeedKmh} KM/H");
+            Console.WriteLine($"  • {c.Name,-24} [{c.Category,-20}] Top: {c.TopSpeedKmh} KM/H | Nitro: {c.NitroTopKmh} KM/H");
         }
     }
     catch (Exception ex)
