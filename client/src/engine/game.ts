@@ -1034,7 +1034,9 @@ export class LeonidaEngine {
       this.camPos.lerp(desiredPos, Math.min(1, 8.5 * dt));
       this.camLook.lerp(desiredLook, Math.min(1, 12 * dt));
     }
-    this.camera.position.copy(this.camPos);
+    const shake = p.nitroActive ? 0.065 : speedRatio > 0.92 ? 0.025 : 0;
+    this.camera.position.set(
+      this.camPos.x + (Math.random() - 0.5) * shake,
     this.camera.lookAt(this.camLook);
   }
 
