@@ -477,6 +477,9 @@ export function buildSculptedCar(
     blending: THREE.AdditiveBlending,
     depthWrite: false
   });
+  const beamGeo = new THREE.PlaneGeometry(2.6, 13.5);
+  for (const hx of [-0.72, 0.72]) {
+    const beam = new THREE.Mesh(beamGeo, coneMat);
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
