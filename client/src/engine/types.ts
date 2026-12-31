@@ -10,6 +10,9 @@ export interface HudSnapshot {
   speedKmh: number;
   topSpeedKmh: number;
   rpmRatio: number;
+  nitroPct: number;
+  nitroActive: boolean;
+  underglowOn: boolean;
   gear: string;
   vehicleName: string;
   vehicleCategory: string;
