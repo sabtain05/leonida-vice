@@ -97,6 +97,9 @@ int main(void) {
                beach_x + 26 + (i % 3) * 28, -160 + i * 38, 18 + (i % 4) * 9,
                19.0 + (double)(i % 5) * 4.5, 0.34 + (double)(i % 3) * 0.08);
     }
+    printf("],");
+
+    printf("\"landmarks\":{\"welcomeArch\":{\"text\":\"WELCOME TO LEONIDA\",\"x\":252,\"z\":56,\"height\":11.55,\"neonTrim\":\"#ff3b9a\"},\"lifeguardTowers\":[");
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
