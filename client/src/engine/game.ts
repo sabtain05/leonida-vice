@@ -976,6 +976,9 @@ export class LeonidaEngine {
       }
     }
 
+    // Dynamic real SpotLight headlight beam for driven hypercar at sunset/night
+    }
+
     // Keep real-time sun shadow frustum centered around player
     const sunDir = this.world.oceanUniforms.uSunDir.value;
     this.sunLight.position.set(p.x + sunDir.x * 160, Math.max(38, sunDir.y * 160), p.z + sunDir.z * 160);
