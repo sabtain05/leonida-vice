@@ -366,4 +366,7 @@ export class RealisticSoundEngine {
     if (isPolice) {
       this.tone(720, 1180, 0.14, 'triangle', 0.12);
       this.tone(1180, 720, 0.16, 'triangle', 0.12, 0.15);
+      return;
+    }
+    this.tone(415, 412, 0.28, 'sawtooth', 0.075);
 }
