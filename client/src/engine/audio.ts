@@ -360,4 +360,7 @@ export class RealisticSoundEngine {
   playNitroIgnition(): void {
     this.noiseBurst(this.brownBuf, 'lowpass', 520, 120, 1.1, 0.18, 0.28, 0, true);
     this.tone(180, 620, 0.22, 'sawtooth', 0.08);
+  }
+
+  playHorn(isPolice = false): void {
 }
