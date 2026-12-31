@@ -93,8 +93,9 @@ static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal,
             int nr = cur.row + dirs[d][1];
             if (nc < 0 || nr < 0 || nc >= COLS || nr >= ROWS) continue;
             int nk = state_key(nc, nr);
-            double turn_penalty = (cur.dir != -1 && cur.dir != d) ? 0.35 : 0.0;
-            double ng = cur.g + road_traffic_cost(nc, nr) + turn_penalty;
+            bool is_straight = (cur.dir == -1 || cur.dir == d);
+            double turn_penalty = is_straight ? 0.0 : (nitro_mode ? 0.55 : 0.35);
+            double ng = cur.g + road_segment_cost(nc, nr, nitro_mode, is_straight, sim_sec) + turn_penalty;
             if (!best_g.count(nk) || ng < best_g[nk]) {
                 best_g[nk] = ng;
                 parent[nk] = ck;
