@@ -307,6 +307,9 @@ mod tests {
         }
     }
 
+    fn base_state(x: f32) -> HypercarState {
+        HypercarState {
+            x,
 
     #[test]
     fn pushes_circle_outside_building() {
