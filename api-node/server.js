@@ -8,9 +8,9 @@ const PORT = Number(process.env.PORT || 4000);
 const DATA_FILE = path.resolve(process.cwd(), 'leaderboard.json');
 
 const HYPERCARS = [
-  { id: 'chiron', name: 'Truffade Veyra Chiron', category: 'HYPERCAR • W16', topSpeedKmh: 373, accel: 64, style: 'hypercar', color: '#0b4fd6' },
-  { id: 'revuelto', name: 'Pegassi Revuelto SVJ', category: 'HYPERCAR • V12', topSpeedKmh: 359, accel: 62, style: 'track', color: '#ff5a00' },
-  { id: 'jesko', name: 'Overflod Jesko Absolut', category: 'MEGACAR • V8 TT', topSpeedKmh: 386, accel: 66, style: 'hypercar', color: '#d8e0eb' },
+  { id: 'chiron', name: 'Truffade Veyra Chiron', category: 'HYPERCAR • W16', topSpeedKmh: 373, nitroTopKmh: 477, accel: 64, style: 'hypercar', color: '#0b4fd6', neonColor: '#38bdf8' },
+  { id: 'revuelto', name: 'Pegassi Revuelto SVJ', category: 'HYPERCAR • V12', topSpeedKmh: 359, nitroTopKmh: 459, accel: 62, style: 'track', color: '#ff5a00', neonColor: '#facc15' },
+  { id: 'jesko', name: 'Overflod Jesko Absolut', category: 'MEGACAR • V8 TT', topSpeedKmh: 386, nitroTopKmh: 494, accel: 66, style: 'hypercar', color: '#d8e0eb', neonColor: '#f59e0b' },
   { id: 'sf90', name: 'Grotti SF90 Stradale', category: 'SUPERCAR • HYBRID V8', topSpeedKmh: 338, accel: 58, style: 'supercar', color: '#dc1428' },
   { id: 'p1gtr', name: 'Progen P1 GTR', category: 'HYPERCAR • TRACK', topSpeedKmh: 352, accel: 60, style: 'track', color: '#10b981' },
   { id: 'gt3rs', name: 'Pfister Comet GT3 RS', category: 'SUPERCAR • FLAT-6', topSpeedKmh: 324, accel: 56, style: 'track', color: '#facc15' },
