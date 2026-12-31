@@ -726,9 +726,9 @@ export class LeonidaEngine {
       p.z = c.z;
       p.angle = c.angle;
 
-      const sr = Math.abs(c.speed) / c.spec.maxSpeed;
-      const gear = Math.min(6, Math.max(1, Math.ceil(sr * 6)));
-      if (gear > p.lastGear && c.speed > 26) {
+      const curKmh = Math.round(Math.abs(c.speed) * 3.45);
+      if (curKmh > this.topSpeedKmh) this.topSpeedKmh = curKmh;
+
         const exX = c.x - Math.sin(c.angle) * 2.8;
         const exZ = c.z - Math.cos(c.angle) * 2.8;
         this.spawnParticle(exX, 0.38, exZ, -Math.sin(c.angle) * 4, 0.5, -Math.cos(c.angle) * 4, 0x38bdf8, 0.16, 2.0, true);
