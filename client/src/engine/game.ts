@@ -1131,6 +1131,7 @@ export class LeonidaEngine {
       missionTag: `CONTRACT #${this.missionsDone + 1} • ${Math.max(0, Math.ceil(this.mission.timer))}s`,
       missionTitle: this.mission.title,
       missionDesc: this.mission.desc,
+      missionProgress: this.mission.progress,
       missionsDone: this.missionsDone,
       paused: this.paused,
       gameOver: this.gameOver,
