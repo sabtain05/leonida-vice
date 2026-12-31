@@ -163,6 +163,9 @@ export class RealisticSoundEngine {
 
     const ns = this.ctx.createBufferSource();
     ns.buffer = this.whiteBuf;
+    ns.loop = true;
+    this.nitroFilter = this.ctx.createBiquadFilter();
+    this.nitroFilter.type = 'bandpass';
   }
 
   setMuted(m: boolean): void {
