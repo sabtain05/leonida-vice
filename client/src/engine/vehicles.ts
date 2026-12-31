@@ -483,6 +483,9 @@ export function buildSculptedCar(
     beam.rotation.x = -Math.PI / 2;
     beam.position.set(hx, 0.06, 9.4);
     headlightCone.add(beam);
+  }
+  root.add(headlightCone);
+
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
