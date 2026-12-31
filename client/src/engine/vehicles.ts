@@ -462,6 +462,9 @@ export function buildSculptedCar(
     transparent: true,
     opacity: 0.45,
     blending: THREE.AdditiveBlending,
+    depthWrite: false
+  });
+  const underglowMesh = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 6.8), underglowMat);
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
