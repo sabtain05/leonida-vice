@@ -7,6 +7,9 @@ All notable changes to Leonida Vice will be documented in this file.
 ### Added
 - **Neon Vice Night Overhaul & Vehicle Lighting (`client/src/engine/world.ts`, `vehicles.ts`, `game.ts`)**:
   - Luminous indigo twilight sky, emissive glowing Brickell skyscraper windows, warm streetlight ground illumination pools, dynamic `THREE.SpotLight` player headlight beam, dual road projection cones, and toggleable additive **Neon Underglow** (`U`)
+- **Hypercar Nitrous Boost, Beach Sand FX & Audio (`client/src/engine/game.ts`, `audio.ts`, `App.tsx`)**:
+  - Rechargeable **NITRO** boost (`Shift` while driving, faster recharge while drifting) with `+28%` top speed, twin cyan/violet exhaust afterburner flames, FOV widen, camera vibration, and turbo audio
+  - Golden sand tire-dust plumes & sand traction drag when driving on Vice Beach
 
 ## [30-12-2026] — Realistic 3D Florida Open World & Polyglot v2.0
 
