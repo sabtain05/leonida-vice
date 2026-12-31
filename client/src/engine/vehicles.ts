@@ -480,6 +480,9 @@ export function buildSculptedCar(
   const beamGeo = new THREE.PlaneGeometry(2.6, 13.5);
   for (const hx of [-0.72, 0.72]) {
     const beam = new THREE.Mesh(beamGeo, coneMat);
+    beam.rotation.x = -Math.PI / 2;
+    beam.position.set(hx, 0.06, 9.4);
+    headlightCone.add(beam);
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
