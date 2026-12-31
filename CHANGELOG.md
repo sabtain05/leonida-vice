@@ -13,6 +13,9 @@ All notable changes to Leonida Vice will be documented in this file.
   - Procedural **Vice FM 98.4** synthwave radio (`R`) and dual-tone car horn / VCPD siren chirp (`H`)
 - **Living Florida Landmarks & 5 Rotating Contracts (`world.ts`, `game.ts`, `types.ts`)**:
   - Illuminated **`WELCOME TO LEONIDA`** Ocean Drive landmark arch (`512px` neon marquee), 9 animated intersection traffic signal gantries, and 10 circling flapping coastal seagulls over Vice Beach
+  - 5 rotating Florida contracts (Ocean Drive Hyper Run, Vice Beach Speed Trap 320+ KM/H, Sunset Drift King 3.0s, Coastal Nitro Blitz 360+ KM/H, Port Leonida Express) with live HUD progress bar, district entry toasts, and personal Top Speed badge
+- **Polyglot Stack Sync (v3.0)**:
+  - `engine-rust/` (v0.3.0): Added Nitrous boost, drift nitro recharge, Vice Beach sand traction drag, and 2 new unit tests (`6/6` passing)
 
 ## [30-12-2026] — Realistic 3D Florida Open World & Polyglot v2.0
 
