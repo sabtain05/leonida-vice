@@ -920,7 +920,7 @@ export class LeonidaEngine {
       (pt.mesh.material as THREE.MeshBasicMaterial).opacity = ratio * 0.45;
     }
 
-    // Mission check
+    // Multi-type Florida Contract evaluation (checkpoint, speed trap, drift, nitro blitz)
     this.mission.timer -= dt;
     if (this.mission.timer <= 0 || Math.hypot(p.x - this.mission.x, p.z - this.mission.z) < 9.5) {
       if (this.mission.timer > 0) {
