@@ -758,6 +758,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   // Animated Florida intersection traffic signals
   const signalRedMats: THREE.MeshBasicMaterial[] = [];
   const signalGreenMats: THREE.MeshBasicMaterial[] = [];
+  const signalBoxMat = new THREE.MeshStandardMaterial({ color: 0x1e2530, roughness: 0.5, metalness: 0.6 });
+  for (const ix of [168, 84, 0]) {
+    for (const iz of [-84, 0, 84]) {
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
