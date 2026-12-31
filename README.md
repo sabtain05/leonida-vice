@@ -45,7 +45,7 @@ bash scripts/start.sh
 
 ### Run Polyglot Tools Individually
 ```bash
-# Rust 3D physics tests
+# Rust 3D physics + Nitrous & sand tests
 cd engine-rust && cargo test
 
 # Go 3D telemetry tests
