@@ -172,7 +172,7 @@ async Task ShowPursuitsAsync()
 
 record ScoreEntry(long Id, string Player, int Cash, int Missions, int TopSpeedKmh, int Wanted, string? Vehicle, string? District, bool NitroUsed, bool UnderglowOn, string Timestamp);
 record LeaderboardResponse(List<ScoreEntry> Leaderboard);
-record HypercarSpec(string Id, string Name, string Category, int TopSpeedKmh, int Accel, string Style, string Color);
+record HypercarSpec(string Id, string Name, string Category, int TopSpeedKmh, int NitroTopKmh, int Accel, string Style, string Color, string NeonColor);
 record HypercarCatalogResponse(int Count, List<HypercarSpec> Hypercars);
 record TopSpeedRecord(int Kmh, string Driver, string Vehicle);
 record LiveDriver(string Player, int SpeedKmh, string Vehicle, string District, int Wanted);
