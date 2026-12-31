@@ -944,6 +944,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     lampGlows.forEach(b => {
       b.visible = showLamps;
     });
+    lampPools.forEach(pl => {
+      pl.visible = showLamps;
+    });
 
     if (!pmremGen) pmremGen = new THREE.PMREMGenerator(renderer);
     if (envRT) envRT.dispose();
