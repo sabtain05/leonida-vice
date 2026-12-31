@@ -89,6 +89,9 @@ async Task ShowHypercarsAsync()
 async Task ShowContractsAsync()
 {
     try
+    {
+        var data = await http.GetFromJsonAsync<ContractsResponse>($"{apiBase}/api/contracts");
+        Console.WriteLine($"--- ROTATING FLORIDA CONTRACTS ({data?.Count ?? 0}) ---");
 async Task ShowFleetAsync()
 {
     try
