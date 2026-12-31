@@ -25,6 +25,9 @@ export class RealisticSoundEngine {
   private popTimer = 0;
   private lastGear = 1;
   private prevThrottle = 0;
+  private radioStep = 0;
+  private radioTimer = 0;
+  public radioOn = false;
   public muted = false;
 
   init(): void {
