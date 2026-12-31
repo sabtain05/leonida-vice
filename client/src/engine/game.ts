@@ -955,6 +955,9 @@ export class LeonidaEngine {
         targetVal: number;
         reward: number;
       }> = [
+        { kind: 'checkpoint', title: 'Ocean Drive Hyper Run', desc: 'Blast to the golden Brickell beacon in any hypercar.', x: -168, z: -168, targetVal: 1, reward: 2500 },
+        { kind: 'speed', title: 'Vice Beach Speed Trap', desc: 'Push a hypercar past 320 KM/H on Ocean Drive!', x: 252, z: 168, targetVal: 320, reward: 3000 },
+        { kind: 'drift', title: 'Sunset Drift King', desc: 'Hold a continuous tire-smoking drift (Space) for 3.0s.', x: 168, z: -168, targetVal: 3.0, reward: 3200 },
       ];
       const next = targets[(this.missionsDone + 1) % targets.length];
       this.mission.x = next[0];
