@@ -387,6 +387,9 @@ export class LeonidaEngine {
   }
 
   private syncCarLights(): void {
+    const preset = TIME_PRESETS[this.timeIdx];
+    const showBeams = preset.isNight || preset.elevation < 12;
+    const showGlow = this.underglowOn && (preset.isNight || preset.elevation < 16);
   }
 
   public cycleTime(): void {
