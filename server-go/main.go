@@ -169,6 +169,9 @@ func buildMux(hub *Hub) *http.ServeMux {
 			if p.UnderglowOn {
 				neonCount++
 			}
+			if p.RadioOn {
+				radioListeners++
+			}
 		}
 		hub.mu.RLock()
 		recSpeed := hub.topSpeedKmh
