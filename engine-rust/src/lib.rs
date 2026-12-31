@@ -304,6 +304,9 @@ mod tests {
             aero_drag: 0.42,
             steer_rate: 1.75,
             drift_rate: 2.45,
+        }
+    }
+
 
     #[test]
     fn pushes_circle_outside_building() {
