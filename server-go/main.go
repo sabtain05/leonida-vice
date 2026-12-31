@@ -23,9 +23,9 @@ type Telemetry struct {
 	NitroActive      bool    `json:"nitroActive"`
 	UnderglowOn      bool    `json:"underglowOn"`
 	RadioOn          bool    `json:"radioOn"`
-	Wanted          int     `json:"wanted"`
-	Cash            int     `json:"cash"`
-	Hp              int     `json:"hp"`
+	DriftSec         float64 `json:"driftSec"`
+	Vehicle          string  `json:"vehicle"`
+	VehicleCategory  string  `json:"vehicleCategory"`
 	Armor           int     `json:"armor"`
 	Updated         int64   `json:"updated"`
 }
