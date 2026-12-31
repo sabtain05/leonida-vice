@@ -183,6 +183,7 @@ func buildMux(hub *Hub) *http.ServeMux {
 			"activeCount":    len(active),
 			"neonCars":       neonCount,
 			"viceFmOnline":   radioListeners,
+			"byDistrict":     byDistrict,
 			"topSpeed": map[string]any{
 				"kmh":     recSpeed,
 				"driver":  recDriver,
