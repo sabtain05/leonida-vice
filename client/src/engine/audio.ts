@@ -166,6 +166,9 @@ export class RealisticSoundEngine {
     ns.loop = true;
     this.nitroFilter = this.ctx.createBiquadFilter();
     this.nitroFilter.type = 'bandpass';
+    this.nitroFilter.frequency.value = 920;
+    this.nitroFilter.Q.value = 1.6;
+    this.nitroGain = this.ctx.createGain();
   }
 
   setMuted(m: boolean): void {
