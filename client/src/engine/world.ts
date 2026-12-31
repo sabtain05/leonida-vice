@@ -524,6 +524,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     map =>
       new THREE.MeshStandardMaterial({
         map,
+        emissiveMap: map,
+        emissive: new THREE.Color(0x7cb8e8),
+        emissiveIntensity: 0.14,
         roughness: 0.18,
         metalness: 0.62,
         envMapIntensity: 1.45
