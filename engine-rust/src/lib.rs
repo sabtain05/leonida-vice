@@ -185,6 +185,7 @@ pub extern "C" fn step_hypercar_physics(
     throttle: f32,
     steer_input: f32,
     drifting: u8,
+    nitro_input: u8,
     dt: f32,
 ) -> HypercarState {
     let safe_dt = clamp_f32(dt, 0.001, 0.05);
