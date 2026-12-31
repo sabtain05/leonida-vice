@@ -17,9 +17,9 @@ type Telemetry struct {
 	Z                float64 `json:"z"`
 	Heading          float64 `json:"heading"`
 	SpeedKmh         int     `json:"speedKmh"`
-	Gear            string  `json:"gear"`
-	RpmRatio        float64 `json:"rpmRatio"`
-	Vehicle         string  `json:"vehicle"`
+	Gear             string  `json:"gear"`
+	RpmRatio         float64 `json:"rpmRatio"`
+	NitroPct         int     `json:"nitroPct"`
 	VehicleCategory string  `json:"vehicleCategory"`
 	District        string  `json:"district"`
 	TimeOfDay       string  `json:"timeOfDay"`
