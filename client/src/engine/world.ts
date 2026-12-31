@@ -770,6 +770,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       housing.position.set(-5.2, 6.75, 0);
       const rMat = new THREE.MeshBasicMaterial({ color: 0xff2244 });
       const gMat = new THREE.MeshBasicMaterial({ color: 0x10b981 });
+      signalRedMats.push(rMat);
+      signalGreenMats.push(gMat);
+      const rLens = new THREE.Mesh(new THREE.SphereGeometry(0.16, 8, 8), rMat);
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
