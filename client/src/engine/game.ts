@@ -934,6 +934,9 @@ export class LeonidaEngine {
     } else if (this.mission.kind === 'drift') {
       this.mission.progress = Math.min(100, Math.round((p.driftAccum / this.mission.targetVal) * 100));
       if (p.driftAccum >= this.mission.targetVal) contractWon = true;
+    } else if (this.mission.kind === 'nitro') {
+      this.mission.progress = p.nitroActive ? Math.min(100, Math.round((liveKmh / this.mission.targetVal) * 100)) : 0;
+      if (p.nitroActive && liveKmh >= this.mission.targetVal) contractWon = true;
         p.cash += this.mission.reward;
         this.missionsDone += 1;
         this.audio.playMissionPass();
