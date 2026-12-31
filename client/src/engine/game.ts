@@ -331,6 +331,8 @@ export class LeonidaEngine {
       car: null,
       lastGear: 1
     };
+    this.topSpeedKmh = 0;
+    this.lastDistrict = 'OCEAN DRIVE';
     this.playerRig.root.visible = true;
     this.playerRig.root.position.set(this.player.x, 0, this.player.z);
     this.camPos.set(this.player.x, 3.2, this.player.z - 6.5);
