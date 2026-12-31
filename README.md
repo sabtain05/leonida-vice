@@ -51,7 +51,7 @@ cd engine-rust && cargo test
 # Go 3D telemetry, fleet & records tests
 cd server-go && go test ./...
 
-# C 3D Florida map generator
+# C 3D Florida map, arch, traffic signals & seagulls generator
 ./tools-c/mapgen | head -c 300
 
 # C++17 VCPD pursuit pathfinder
