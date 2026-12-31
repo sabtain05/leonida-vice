@@ -126,5 +126,5 @@ app.post('/api/score', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  process.stdout.write(`leonida-vice-api v2.0 listening on http://localhost:${PORT}\n`);
+  process.stdout.write(`leonida-vice-api v3.0 listening on http://localhost:${PORT}\n`);
 });
