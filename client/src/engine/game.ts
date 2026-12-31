@@ -666,6 +666,9 @@ export class LeonidaEngine {
       if (wantsBoost) {
         p.nitro = Math.max(0, p.nitro - 28 * dt);
       } else {
+        const recharge = drift && Math.abs(c.speed) > 16 ? 22 : 9.5;
+        p.nitro = Math.min(100, p.nitro + recharge * dt);
+      }
       if (fwd > 0) {
         const drag = 1 - (Math.abs(c.speed) / c.spec.maxSpeed) * 0.42;
         c.speed = Math.min(c.spec.maxSpeed, c.speed + c.spec.accel * drag * dt);
