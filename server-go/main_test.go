@@ -42,6 +42,9 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	recRes := httptest.NewRecorder()
 	mux.ServeHTTP(recRes, recReq)
 	var records struct {
+		TopSpeedKmh      int     `json:"topSpeedKmh"`
+		LongestDriftSec  float64 `json:"longestDriftSec"`
+		NitroActivations int     `json:"nitroActivations"`
 	}
 
 	pursuitReq := httptest.NewRequest(http.MethodGet, "/api/pursuits", nil)
