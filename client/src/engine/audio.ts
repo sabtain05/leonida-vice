@@ -169,6 +169,9 @@ export class RealisticSoundEngine {
     this.nitroFilter.frequency.value = 920;
     this.nitroFilter.Q.value = 1.6;
     this.nitroGain = this.ctx.createGain();
+    this.nitroGain.gain.value = 0;
+    ns.connect(this.nitroFilter);
+    this.nitroFilter.connect(this.nitroGain);
   }
 
   setMuted(m: boolean): void {
