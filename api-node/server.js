@@ -88,7 +88,9 @@ app.get('/api/stats', (_req, res) => {
     topCash,
     topSpeedKmh,
     totalContracts,
-    featuredHypercars: HYPERCARS.length
+    nitroRuns,
+    featuredHypercars: HYPERCARS.length,
+    activeContracts: FLORIDA_CONTRACTS.length
   });
 });
 
