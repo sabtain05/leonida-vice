@@ -316,6 +316,9 @@ mod tests {
             steer_angle: 0.0,
             body_roll: 0.0,
             body_pitch: 0.0,
+            gear: 1,
+            rpm_ratio: 0.2,
+            nitro_pct: 100.0,
 
     #[test]
     fn pushes_circle_outside_building() {
