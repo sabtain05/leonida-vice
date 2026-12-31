@@ -809,6 +809,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     g.add(body, lw, rw);
     scene.add(g);
     seagulls.push({
+      group: g,
+      leftWing: lw,
+      rightWing: rw,
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
