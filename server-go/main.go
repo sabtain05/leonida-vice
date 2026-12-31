@@ -14,9 +14,9 @@ type Telemetry struct {
 	Player           string  `json:"player"`
 	X                float64 `json:"x"`
 	Y                float64 `json:"y"`
-	Z               float64 `json:"z"`
-	Heading         float64 `json:"heading"`
-	SpeedKmh        int     `json:"speedKmh"`
+	Z                float64 `json:"z"`
+	Heading          float64 `json:"heading"`
+	SpeedKmh         int     `json:"speedKmh"`
 	Gear            string  `json:"gear"`
 	RpmRatio        float64 `json:"rpmRatio"`
 	Vehicle         string  `json:"vehicle"`
