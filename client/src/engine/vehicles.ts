@@ -459,6 +459,9 @@ export function buildSculptedCar(
   const underglowMat = new THREE.MeshBasicMaterial({
     color: spec.caliperColor,
     alphaMap: mats.softShadowMap,
+    transparent: true,
+    opacity: 0.45,
+    blending: THREE.AdditiveBlending,
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
