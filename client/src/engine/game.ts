@@ -1115,6 +1115,7 @@ export class LeonidaEngine {
       weaponAmmo: w.ammo === Infinity ? 'INF' : String(w.ammo),
       district,
       speedKmh: kmh,
+      topSpeedKmh: this.topSpeedKmh,
       rpmRatio,
       gear: p.car ? (p.car.speed < -1 ? 'R' : String(gearNum)) : 'FOOT',
       vehicleName: p.car ? p.car.spec.name : 'ON FOOT',
