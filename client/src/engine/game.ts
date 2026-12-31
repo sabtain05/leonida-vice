@@ -958,6 +958,8 @@ export class LeonidaEngine {
         { kind: 'checkpoint', title: 'Ocean Drive Hyper Run', desc: 'Blast to the golden Brickell beacon in any hypercar.', x: -168, z: -168, targetVal: 1, reward: 2500 },
         { kind: 'speed', title: 'Vice Beach Speed Trap', desc: 'Push a hypercar past 320 KM/H on Ocean Drive!', x: 252, z: 168, targetVal: 320, reward: 3000 },
         { kind: 'drift', title: 'Sunset Drift King', desc: 'Hold a continuous tire-smoking drift (Space) for 3.0s.', x: 168, z: -168, targetVal: 3.0, reward: 3200 },
+        { kind: 'nitro', title: 'Coastal Nitro Blitz', desc: 'Engage Nitrous (Shift) and break 360 KM/H!', x: 252, z: -210, targetVal: 360, reward: 4000 },
+        { kind: 'checkpoint', title: 'Port Leonida Express', desc: 'Deliver the package to the Port Leonida golden beacon.', x: -84, z: 168, targetVal: 1, reward: 3500 }
       ];
       const next = targets[(this.missionsDone + 1) % targets.length];
       this.mission.x = next[0];
