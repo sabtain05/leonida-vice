@@ -89,6 +89,9 @@ export class LeonidaEngine {
   private camPos = new THREE.Vector3(244, 3.6, -12);
   private camLook = new THREE.Vector3(244, 1.5, 4);
   private hudEmitAccum = 0;
+  private underglowOn = true;
+  private topSpeedKmh = 0;
+  private lastDistrict = 'OCEAN DRIVE';
 
   private player = {
     x: 248,
