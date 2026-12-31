@@ -50,7 +50,9 @@ static bool has_red_signal(int col, int row, int sim_sec) {
     return phase != idx;
 }
 
-static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal) {
+static double road_segment_cost(int col, int row, bool nitro_mode, bool is_straight, int sim_sec) {
+    int wx = world_x(col);
+    double cost = 1.0;
     auto heuristic = [&](int c, int r) {
         return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row));
     };
