@@ -12,7 +12,7 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	hub := newHub()
 	mux := buildMux(hub)
 
-	body := []byte(`{"player":"Sabtain","x":258,"y":0,"z":12,"speedKmh":342,"gear":"6","vehicle":"Truffade Veyra Chiron","wanted":3,"cash":12500}`)
+	body := []byte(`{"player":"Sabtain","x":258,"y":0,"z":12,"speedKmh":418,"gear":"6","nitroPct":64,"nitroActive":true,"underglowOn":true,"radioOn":true,"driftSec":3.6,"vehicle":"Truffade Veyra Chiron","contractTitle":"Coastal Nitro Blitz","contractProgress":100,"wanted":3,"cash":16500}`)
 	req := httptest.NewRequest(http.MethodPost, "/telemetry", bytes.NewReader(body))
 	rec := httptest.NewRecorder()
 	mux.ServeHTTP(rec, req)
