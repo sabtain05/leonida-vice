@@ -167,7 +167,7 @@ function createNeonSignTexture(text: string, color: string): THREE.CanvasTexture
   g.shadowColor = color;
   g.shadowBlur = 14;
   g.fillStyle = '#ffffff';
-  g.fillText(text, 128, 33);
+  g.fillText(text, 256, 41, 476);
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   return tex;
