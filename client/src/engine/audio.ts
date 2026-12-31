@@ -381,4 +381,7 @@ export class RealisticSoundEngine {
   updateRadio(dt: number): void {
     if (!this.radioOn || this.muted || !this.ctx || !this.master) return;
     this.radioTimer -= dt;
+    if (this.radioTimer > 0) return;
+    this.radioTimer = 0.24;
+    const bassNotes = [110, 110, 130.81, 146.83, 98, 98, 123.47, 130.81];
 }
