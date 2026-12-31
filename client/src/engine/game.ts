@@ -686,6 +686,9 @@ export class LeonidaEngine {
 
       if (drift && Math.abs(c.speed) > 12) {
         c.speed *= Math.pow(0.76, dt);
+        p.driftAccum += dt;
+      } else {
+        p.driftAccum = Math.max(0, p.driftAccum - dt * 1.8);
       }
 
       const targetSteer = turn * 0.46;
