@@ -160,6 +160,9 @@ export class RealisticSoundEngine {
     this.sirenOsc.connect(this.sirenGain);
     this.sirenGain.connect(this.master);
     this.sirenOsc.start();
+
+    const ns = this.ctx.createBufferSource();
+    ns.buffer = this.whiteBuf;
   }
 
   setMuted(m: boolean): void {
