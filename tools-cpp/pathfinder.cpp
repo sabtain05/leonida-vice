@@ -135,6 +135,9 @@ int main(int argc, char** argv) {
     for (int i = 1; i < argc; ++i) {
         if (std::strcmp(argv[i], "--json") == 0) {
             json_mode = true;
+        } else if (std::strcmp(argv[i], "--nitro") == 0) {
+            nitro_mode = true;
+        } else if (std::strcmp(argv[i], "--time-sec") == 0 && i + 1 < argc) {
         } else if (std::strcmp(argv[i], "--from") == 0 && i + 1 < argc) {
             start = parse_pair(argv[++i], start);
         } else if (std::strcmp(argv[i], "--to") == 0 && i + 1 < argc) {
