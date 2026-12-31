@@ -101,6 +101,9 @@ async Task ShowContractsAsync()
     catch (Exception ex)
     {
         Console.WriteLine($"Unable to fetch contracts from {apiBase}: {ex.Message}");
+    }
+}
+
 async Task ShowFleetAsync()
 {
     try
