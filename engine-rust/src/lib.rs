@@ -349,9 +349,6 @@ mod tests {
     fn hypercar_accelerates_shifts_gears_and_triggers_backfire() {
         let spec = chiron_spec();
         let mut st = base_state(258.0);
-            body_pitch: 0.0,
-            gear: 1,
-            rpm_ratio: 0.2,
             exhaust_pop: 0,
         };
         let mut saw_pop = false;
