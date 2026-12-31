@@ -209,8 +209,8 @@ pub extern "C" fn step_hypercar_physics(
     let eff_accel = spec.accel * if wants_boost { 1.65 } else { 1.0 };
 
     if throttle > 0.0 {
-        let ratio = clamp_f32(state.speed.abs() / spec.max_speed.max(1.0), 0.0, 1.0);
-        let drag_factor = 1.0 - ratio * clamp_f32(spec.aero_drag, 0.1, 0.85);
+        let ratio = clamp_f32(state.speed.abs() / eff_max, 0.0, 1.0);
+        let drag_factor = (1.0 - ratio * clamp_f32(spec.aero_drag, 0.1, 0.85)).max(0.18);
         state.speed = clamp_f32(
             state.speed + spec.accel * throttle * drag_factor * safe_dt,
             -spec.max_speed * 0.35,
