@@ -16,7 +16,9 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `W A S D` / Arrows | Walk / Drive & Steer |
 | `Shift` | Nitrous Boost (in car) / Sprint (on foot) |
 | `E` / `F` | Enter / Exit nearby supercar or hypercar |
-| `Space` | Handbrake Drift (in car) |
+| `Space` | Handbrake Drift & Rapid Nitro Recharge |
+| `U` | Toggle Hypercar Neon Underglow |
+| `R` | Toggle Vice FM 98.4 Synthwave Radio |
 | `V` | Summon a random Exotic Hypercar |
 | `C` | Cycle Camera (Chase / Wide / Hood) |
 | `T` | Cycle Time of Day (Golden Hour / Noon / Night / Dawn) |
