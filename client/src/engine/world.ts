@@ -153,8 +153,8 @@ export interface FloridaWorld {
 
 function createNeonSignTexture(text: string, color: string): THREE.CanvasTexture {
   const c = document.createElement('canvas');
-  c.width = 256;
-  c.height = 64;
+  c.width = 512;
+  c.height = 80;
   const g = c.getContext('2d')!;
   g.fillStyle = '#0c0f1a';
   g.fillRect(0, 0, 256, 64);
