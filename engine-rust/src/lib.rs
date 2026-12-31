@@ -234,6 +234,9 @@ pub extern "C" fn step_hypercar_physics(
 
     if is_drifting && state.speed.abs() > 12.0 {
         state.speed *= 0.76_f32.powf(safe_dt);
+        state.drift_accum += safe_dt;
+    } else {
+        state.drift_accum = (state.drift_accum - safe_dt * 1.8).max(0.0);
     }
 
     let target_steer = clamp_f32(steer_input, -1.0, 1.0) * 0.46;
