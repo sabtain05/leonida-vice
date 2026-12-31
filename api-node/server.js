@@ -71,6 +71,7 @@ app.get('/api/districts', (_req, res) => {
 app.get('/api/contracts', (_req, res) => {
   res.json({ count: FLORIDA_CONTRACTS.length, contracts: FLORIDA_CONTRACTS });
 });
+
 app.get('/api/leaderboard', (_req, res) => {
   const scores = readScores().sort((a, b) => b.cash - a.cash).slice(0, 25);
   res.json({ leaderboard: scores });
