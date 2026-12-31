@@ -38,6 +38,9 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 		t.Fatalf("unexpected fleet response: %+v", fleet)
 	}
 
+	recReq := httptest.NewRequest(http.MethodGet, "/api/records", nil)
+	}
+
 	pursuitReq := httptest.NewRequest(http.MethodGet, "/api/pursuits", nil)
 	pursuitRec := httptest.NewRecorder()
 	mux.ServeHTTP(pursuitRec, pursuitReq)
