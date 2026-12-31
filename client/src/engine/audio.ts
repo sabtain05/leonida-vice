@@ -390,4 +390,7 @@ export class RealisticSoundEngine {
     if (this.radioStep % 2 === 0) {
       this.tone(arpNotes[idx], arpNotes[idx] * 1.005, 0.18, 'triangle', 0.032);
     }
+    if (this.radioStep % 4 === 0) {
+      this.tone(115, 38, 0.11, 'sine', 0.075);
+    } else if (this.radioStep % 4 === 2) {
 }
