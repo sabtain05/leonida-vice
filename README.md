@@ -19,6 +19,7 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `Space` | Handbrake Drift & Rapid Nitro Recharge |
 | `U` | Toggle Hypercar Neon Underglow |
 | `R` | Toggle Vice FM 98.4 Synthwave Radio |
+| `H` | Honk Horn / VCPD Siren Chirp |
 | `V` | Summon a random Exotic Hypercar |
 | `C` | Cycle Camera (Chase / Wide / Hood) |
 | `T` | Cycle Time of Day (Golden Hour / Noon / Night / Dawn) |
