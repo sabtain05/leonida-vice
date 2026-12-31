@@ -19,6 +19,8 @@ All notable changes to Leonida Vice will be documented in this file.
   - `server-go/` (v3.0): Extended telemetry with Nitrous, Neon Underglow, Vice FM, drift duration, and contract progress; added `/api/records` endpoint and updated unit tests
   - `api-node/` (v3.0): Added `/api/contracts`, Nitrous top speed & neon colors on `/api/hypercars`, Vice FM metadata, and `nitroRuns` analytics on `/api/stats`
   - `tools-c/`: Added `WELCOME TO LEONIDA` arch, 9 intersection traffic signals, emissive skyscraper metadata, and 10 circling seagulls to `mapgen.c`
+  - `tools-cpp/`: Added traffic signal phase timing (`--time-sec`) and Nitrous straightaway routing (`--nitro`) with ETA calculation to `pathfinder.cpp`
+  - `tools-csharp/`: Added `contracts` and `records` CLI commands plus live N2O/Neon/Vice FM telemetry display in `program.cs`
 
 ## [30-12-2026] — Realistic 3D Florida Open World & Polyglot v2.0
 
