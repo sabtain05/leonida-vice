@@ -961,9 +961,9 @@ export class LeonidaEngine {
         { kind: 'nitro', title: 'Coastal Nitro Blitz', desc: 'Engage Nitrous (Shift) and break 360 KM/H!', x: 252, z: -210, targetVal: 360, reward: 4000 },
         { kind: 'checkpoint', title: 'Port Leonida Express', desc: 'Deliver the package to the Port Leonida golden beacon.', x: -84, z: 168, targetVal: 1, reward: 3500 }
       ];
-      const next = targets[(this.missionsDone + 1) % targets.length];
-      this.mission.x = next[0];
-      this.mission.z = next[1];
+      const next = catalog[(this.missionsDone + (contractWon ? 0 : 1)) % catalog.length];
+      this.mission = { ...next, progress: 0, timer: 95 };
+      this.world.missionRing.visible = next.kind === 'checkpoint';
       this.mission.timer = 95;
       this.world.missionRing.position.set(this.mission.x, 0.8, this.mission.z);
     }
