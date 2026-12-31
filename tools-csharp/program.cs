@@ -109,7 +109,7 @@ async Task ShowFleetAsync()
     try
     {
         var fleet = await http.GetFromJsonAsync<FleetResponse>($"{telemetryBase}/api/fleet");
-        Console.WriteLine($"--- LIVE FLORIDA TELEMETRY ({fleet?.ActiveCount ?? 0} Active) ---");
+        Console.WriteLine($"--- LIVE FLORIDA TELEMETRY ({fleet?.ActiveCount ?? 0} Active | Neon: {fleet?.NeonCars ?? 0} | Vice FM: {fleet?.ViceFmOnline ?? 0}) ---");
         if (fleet?.TopSpeed != null && fleet.TopSpeed.Kmh > 0)
         {
             Console.WriteLine($"  Speed Record: {fleet.TopSpeed.Kmh} KM/H by {fleet.TopSpeed.Driver} ({fleet.TopSpeed.Vehicle})");
