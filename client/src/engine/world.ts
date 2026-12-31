@@ -947,6 +947,7 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     lampPools.forEach(pl => {
       pl.visible = showLamps;
     });
+    poolMat.opacity = preset.isNight ? 0.24 : 0.1;
 
     if (!pmremGen) pmremGen = new THREE.PMREMGenerator(renderer);
     if (envRT) envRT.dispose();
