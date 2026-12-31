@@ -67,7 +67,8 @@ static double road_segment_cost(int col, int row, bool nitro_mode, bool is_strai
 
 static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal, bool nitro_mode, int sim_sec) {
     auto heuristic = [&](int c, int r) {
-        return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row));
+        double scale = nitro_mode ? 0.78 : 1.0;
+        return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row)) * scale;
     };
 
     std::priority_queue<SearchNode, std::vector<SearchNode>, std::greater<SearchNode>> open;
