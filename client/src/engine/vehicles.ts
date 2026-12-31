@@ -237,6 +237,8 @@ export function buildSculptedCar(
   wheelSpins: THREE.Object3D[];
   frontSteerPivots: THREE.Object3D[];
   brakeMat: THREE.MeshStandardMaterial;
+  underglowMesh: THREE.Mesh;
+  headlightCone: THREE.Group;
   lightBar?: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial];
 } {
   const root = new THREE.Group();
