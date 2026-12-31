@@ -964,7 +964,6 @@ export class LeonidaEngine {
       const next = catalog[(this.missionsDone + (contractWon ? 0 : 1)) % catalog.length];
       this.mission = { ...next, progress: 0, timer: 95 };
       this.world.missionRing.visible = next.kind === 'checkpoint';
-      this.mission.timer = 95;
       this.world.missionRing.position.set(this.mission.x, 0.8, this.mission.z);
     }
 
