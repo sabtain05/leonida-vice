@@ -46,6 +46,9 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 		LongestDriftSec  float64 `json:"longestDriftSec"`
 		NitroActivations int     `json:"nitroActivations"`
 	}
+	if err := json.Unmarshal(recRes.Body.Bytes(), &records); err != nil {
+		t.Fatalf("decode records: %v", err)
+	}
 
 	pursuitReq := httptest.NewRequest(http.MethodGet, "/api/pursuits", nil)
 	pursuitRec := httptest.NewRecorder()
