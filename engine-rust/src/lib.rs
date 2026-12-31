@@ -347,9 +347,8 @@ mod tests {
 
     #[test]
     fn hypercar_accelerates_shifts_gears_and_triggers_backfire() {
-        let spec = HypercarSpec {
-            max_speed: 108.0,
-            accel: 64.0,
+        let spec = chiron_spec();
+        let mut st = base_state(258.0);
             brake_force: 92.0,
             aero_drag: 0.42,
             steer_rate: 1.75,
