@@ -202,6 +202,8 @@ func buildMux(hub *Hub) *http.ServeMux {
 			"topDriver":        hub.topDriver,
 			"topVehicle":       hub.topVehicle,
 			"longestDriftSec":  hub.bestDriftSec,
+			"driftChampion":    hub.bestDriftUser,
+			"nitroActivations": hub.nitroActivations,
 		})
 	}))
 
