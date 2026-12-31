@@ -114,6 +114,8 @@ app.post('/api/score', (req, res) => {
     wanted,
     vehicle,
     district,
+    nitroUsed,
+    underglowOn,
     timestamp: new Date().toISOString()
   };
   const scores = readScores();
