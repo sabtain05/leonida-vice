@@ -759,6 +759,7 @@ export class LeonidaEngine {
       p.nitroActive = false;
       p.driftAccum = 0;
       p.nitro = Math.min(100, p.nitro + 8 * dt);
+      this.wasBoosting = false;
       this.audio.updateCar(false, 0, 'v10', 0, 0, 1, dt);
       p.angle += turn * 2.75 * dt;
       const sprint = this.keys['ShiftLeft'] || this.keys['ShiftRight'] ? 1.65 : 1.0;
