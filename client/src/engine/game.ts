@@ -681,7 +681,7 @@ export class LeonidaEngine {
         const brakePower = c.speed > 0 ? c.spec.accel * 1.45 : c.spec.accel * 0.65;
         c.speed = Math.max(-c.spec.maxSpeed * 0.32, c.speed - brakePower * dt);
       } else {
-        c.speed *= Math.pow(0.42, dt);
+        c.speed *= Math.pow(onSand ? 0.32 : 0.42, dt);
       }
 
       if (drift && Math.abs(c.speed) > 12) {
