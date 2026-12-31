@@ -85,6 +85,9 @@ int main(void) {
             if (!first) printf(",");
             first = 0;
             printf("{\"x\":%.1f,\"z\":%.1f,\"cycleSec\":6,\"phaseOffset\":%d}",
+                   sig_x[i] + 12.2, sig_z[j] - 12.2, (i * 3 + j) % 2);
+        }
+    }
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
