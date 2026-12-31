@@ -42,9 +42,9 @@ static std::string district_for(int col, int row) {
 
 static bool has_red_signal(int col, int row, int sim_sec) {
     int wx = world_x(col);
-    if (wx >= 252) return 1.25;  // Ocean Drive tourist strip
-    if (wx <= 0 && world_z(row) <= 0) return 1.15;  // Brickell downtown traffic
-    return 1.0;
+    int wz = world_z(row);
+    bool is_signalized = (wx == 0 || wx == 84 || wx == 168) && (wz == -84 || wz == 0 || wz == 84);
+    if (!is_signalized) return false;
 }
 
 static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal) {
