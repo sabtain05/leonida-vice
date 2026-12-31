@@ -56,7 +56,7 @@ int main(void) {
                 printf(",\"neonSign\":\"%s\",\"neonColor\":\"%s\"",
                        hotel_names[idx % 6], neon_colors[idx % 5]);
             } else if (is_downtown) {
-                printf(",\"hasSpire\":true");
+                printf(",\"hasSpire\":true,\"emissiveWindows\":true");
             }
             printf("}");
         }
