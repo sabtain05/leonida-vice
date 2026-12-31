@@ -378,4 +378,7 @@ export class RealisticSoundEngine {
     return this.radioOn;
   }
 
+  updateRadio(dt: number): void {
+    if (!this.radioOn || this.muted || !this.ctx || !this.master) return;
+    this.radioTimer -= dt;
 }
