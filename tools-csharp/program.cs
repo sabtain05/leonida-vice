@@ -137,6 +137,9 @@ async Task ShowRecordsAsync()
     {
         var rec = await http.GetFromJsonAsync<RecordsResponse>($"{telemetryBase}/api/records");
         Console.WriteLine("--- FLORIDA LIVE RECORDS ---");
+        if (rec == null) return;
+        Console.WriteLine($"  Top Speed:     {rec.TopSpeedKmh} KM/H ({rec.TopDriver} — {rec.TopVehicle})");
+        Console.WriteLine($"  Longest Drift: {rec.LongestDriftSec:F1}s ({rec.DriftChampion})");
     }
 }
 
