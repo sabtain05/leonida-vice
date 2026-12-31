@@ -354,4 +354,7 @@ export class RealisticSoundEngine {
     const now = this.ctx.currentTime;
     const level = active && !this.muted ? 0.14 + speedRatio * 0.08 : 0;
     this.nitroGain.gain.setTargetAtTime(level, now, 0.05);
+    this.nitroFilter.frequency.setTargetAtTime(740 + speedRatio * 1450, now, 0.06);
+  }
+
 }
