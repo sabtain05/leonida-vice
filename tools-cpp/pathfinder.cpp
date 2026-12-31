@@ -148,6 +148,8 @@ int main(int argc, char** argv) {
 
     auto route = find_vcpd_pursuit_route(start, goal, nitro_mode, sim_sec);
     double total_meters = route.empty() ? 0.0 : static_cast<double>(route.size() - 1) * BLOCK;
+    double cruise_mps = nitro_mode ? 115.0 : 88.0;
+    double eta_sec = total_meters / cruise_mps;
 
     if (json_mode) {
         std::cout << "{\"unit\":\"VCPD Vice Interceptor\",\"distanceMeters\":" << total_meters
