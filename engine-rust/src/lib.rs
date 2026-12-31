@@ -228,7 +228,8 @@ pub extern "C" fn step_hypercar_physics(
             eff_max,
         );
     } else {
-        state.speed *= 0.42_f32.powf(safe_dt);
+        let coast = if on_sand { 0.32_f32 } else { 0.42_f32 };
+        state.speed *= coast.powf(safe_dt);
     }
 
     if is_drifting && state.speed.abs() > 12.0 {
