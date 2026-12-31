@@ -92,6 +92,7 @@ export class LeonidaEngine {
   private underglowOn = true;
   private topSpeedKmh = 0;
   private lastDistrict = 'OCEAN DRIVE';
+  private wasBoosting = false;
 
   private player = {
     x: 248,
