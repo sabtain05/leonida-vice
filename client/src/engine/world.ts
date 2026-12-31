@@ -707,7 +707,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       arm.position.set(-1.1, 9.1, 0);
       const bulb = new THREE.Mesh(bulbGeo, lampHeadMat);
       bulb.position.set(-2.1, 8.95, 0);
-      lamp.add(pole, arm, bulb);
+      const pool = new THREE.Mesh(poolGeo, poolMat);
+      pool.rotation.x = -Math.PI / 2;
+      pool.position.set(-2.1, 0.04, 0);
       lamp.position.set(sx, 0, z);
       scene.add(lamp);
       lampGlows.push(bulb);
