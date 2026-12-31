@@ -94,6 +94,9 @@ int main(void) {
     for (int i = 0; i < 10; i++) {
         if (i > 0) printf(",");
         printf("{\"centerX\":%d,\"centerZ\":%d,\"radius\":%d,\"altitude\":%.1f,\"speed\":%.2f}",
+               beach_x + 26 + (i % 3) * 28, -160 + i * 38, 18 + (i % 4) * 9,
+               19.0 + (double)(i % 5) * 4.5, 0.34 + (double)(i % 3) * 0.08);
+    }
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
