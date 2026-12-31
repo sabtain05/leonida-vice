@@ -936,6 +936,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     neonSigns.forEach(m => {
       m.emissiveIntensity = neonBoost;
     });
+    const towerGlow = preset.isNight ? 0.62 : preset.elevation < 12 ? 0.18 : 0.03;
+    towerMats.forEach(m => {
+      m.emissiveIntensity = towerGlow;
     lampGlows.forEach(b => {
       b.visible = preset.isNight || preset.elevation < 12;
     });
