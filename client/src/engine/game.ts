@@ -989,6 +989,8 @@ export class LeonidaEngine {
       this.playerHeadlight.target.position.set(
         p.car.x + Math.sin(p.car.angle) * 28,
         0.1,
+        p.car.z + Math.cos(p.car.angle) * 28
+      );
     }
 
     // Keep real-time sun shadow frustum centered around player
