@@ -33,7 +33,7 @@ switch (command)
     default:
         await ShowLeaderboardAsync();
         Console.WriteLine();
-        await ShowHypercarsAsync();
+        await ShowContractsAsync();
         Console.WriteLine();
         await ShowFleetAsync();
         break;
