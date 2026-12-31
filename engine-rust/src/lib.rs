@@ -319,6 +319,9 @@ mod tests {
             gear: 1,
             rpm_ratio: 0.2,
             nitro_pct: 100.0,
+            nitro_active: 0,
+            drift_accum: 0.0,
+            on_sand: 0,
 
     #[test]
     fn pushes_circle_outside_building() {
