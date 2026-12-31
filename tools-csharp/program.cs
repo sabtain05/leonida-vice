@@ -18,6 +18,9 @@ switch (command)
     case "hypercars":
         await ShowHypercarsAsync();
         break;
+    case "contracts":
+        await ShowContractsAsync();
+        break;
     case "fleet":
         await ShowFleetAsync();
         break;
