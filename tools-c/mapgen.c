@@ -76,7 +76,9 @@ int main(void) {
     }
     printf("],");
 
-    printf("\"landmarks\":{\"lifeguardTowers\":[");
+    printf("\"trafficSignals\":[");
+    first = 1;
+    const int sig_x[3] = {168, 84, 0};
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
