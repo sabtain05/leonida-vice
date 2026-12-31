@@ -24,8 +24,9 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	fleetRec := httptest.NewRecorder()
 	mux.ServeHTTP(fleetRec, fleetReq)
 	var fleet struct {
-		ActiveCount int `json:"activeCount"`
-		TopSpeed    struct {
+		ActiveCount  int `json:"activeCount"`
+		NeonCars     int `json:"neonCars"`
+		ViceFmOnline int `json:"viceFmOnline"`
 			Kmh int `json:"kmh"`
 		} `json:"topSpeed"`
 	}
