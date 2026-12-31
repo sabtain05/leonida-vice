@@ -14,7 +14,7 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | Key | Action |
 |---|---|
 | `W A S D` / Arrows | Walk / Drive & Steer |
-| `Shift` | Sprint on foot |
+| `Shift` | Nitrous Boost (in car) / Sprint (on foot) |
 | `E` / `F` | Enter / Exit nearby supercar or hypercar |
 | `Space` | Handbrake Drift (in car) |
 | `V` | Summon a random Exotic Hypercar |
