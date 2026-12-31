@@ -199,6 +199,9 @@ func buildMux(hub *Hub) *http.ServeMux {
 		defer hub.mu.RUnlock()
 		_ = json.NewEncoder(w).Encode(map[string]any{
 			"topSpeedKmh":      hub.topSpeedKmh,
+			"topDriver":        hub.topDriver,
+			"topVehicle":       hub.topVehicle,
+			"longestDriftSec":  hub.bestDriftSec,
 		})
 	}))
 
