@@ -25,6 +25,9 @@ const FLORIDA_DISTRICTS = [
   { id: 'port-leonida', name: 'PORT LEONIDA', vibe: 'Coastal Industrial Causeways & Night Drift Circuits', spawn: { x: -84, z: 168 } }
 ];
 
+const FLORIDA_CONTRACTS = [
+  { id: 'ocean-run', kind: 'checkpoint', title: 'Ocean Drive Hyper Run', target: 'Brickell Beacon (-168, -168)', reward: 2500 },
+  { id: 'speed-trap', kind: 'speed', title: 'Vice Beach Speed Trap', target: '320 KM/H on Ocean Drive', reward: 3000 },
 ];
 
 app.use(cors());
