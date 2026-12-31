@@ -152,7 +152,8 @@ int main(int argc, char** argv) {
     double eta_sec = total_meters / cruise_mps;
 
     if (json_mode) {
-        std::cout << "{\"unit\":\"VCPD Vice Interceptor\",\"distanceMeters\":" << total_meters
+        std::cout << "{\"unit\":\"VCPD Vice Interceptor\",\"nitroMode\":" << (nitro_mode ? "true" : "false")
+                  << ",\"distanceMeters\":" << total_meters << ",\"etaSeconds\":" << eta_sec
                   << ",\"waypoints\":[";
         for (size_t i = 0; i < route.size(); ++i) {
             if (i > 0) std::cout << ",";
