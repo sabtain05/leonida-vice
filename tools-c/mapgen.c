@@ -79,6 +79,9 @@ int main(void) {
     printf("\"trafficSignals\":[");
     first = 1;
     const int sig_x[3] = {168, 84, 0};
+    const int sig_z[3] = {-84, 0, 84};
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
