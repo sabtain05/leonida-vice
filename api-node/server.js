@@ -28,6 +28,9 @@ const FLORIDA_DISTRICTS = [
 const FLORIDA_CONTRACTS = [
   { id: 'ocean-run', kind: 'checkpoint', title: 'Ocean Drive Hyper Run', target: 'Brickell Beacon (-168, -168)', reward: 2500 },
   { id: 'speed-trap', kind: 'speed', title: 'Vice Beach Speed Trap', target: '320 KM/H on Ocean Drive', reward: 3000 },
+  { id: 'drift-king', kind: 'drift', title: 'Sunset Drift King', target: '3.0s continuous handbrake drift', reward: 3200 },
+  { id: 'nitro-blitz', kind: 'nitro', title: 'Coastal Nitro Blitz', target: '360 KM/H while boosting Nitrous', reward: 4000 },
+  { id: 'port-express', kind: 'checkpoint', title: 'Port Leonida Express', target: 'Port Beacon (-84, 168)', reward: 3500 }
 ];
 
 app.use(cors());
