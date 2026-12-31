@@ -426,6 +426,7 @@ export class LeonidaEngine {
 
   public honkHorn(): void {
     this.audio.init();
+    this.audio.playHorn(Boolean(this.player.car?.spec.isPolice));
   }
 
   public summonHypercar(): void {
