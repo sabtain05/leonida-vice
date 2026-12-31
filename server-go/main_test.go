@@ -34,7 +34,7 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	if err := json.Unmarshal(fleetRec.Body.Bytes(), &fleet); err != nil {
 		t.Fatalf("decode fleet: %v", err)
 	}
-	if fleet.ActiveCount != 1 || fleet.TopSpeed.Kmh != 342 {
+	if fleet.ActiveCount != 1 || fleet.TopSpeed.Kmh != 418 || fleet.NeonCars != 1 || fleet.ViceFmOnline != 1 {
 		t.Fatalf("unexpected fleet response: %+v", fleet)
 	}
 
