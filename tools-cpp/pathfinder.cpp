@@ -56,6 +56,9 @@ static double road_segment_cost(int col, int row, bool nitro_mode, bool is_strai
     if (wx >= 252) cost = 1.25;
     else if (wx <= 0 && world_z(row) <= 0) cost = 1.15;
 
+    if (nitro_mode && is_straight) {
+        cost *= 0.78;
+    }
     auto heuristic = [&](int c, int r) {
         return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row));
     };
