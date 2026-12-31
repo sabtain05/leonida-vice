@@ -18,6 +18,8 @@ export class RealisticSoundEngine {
   private oceanGain: GainNode | null = null;
   private sirenOsc: OscillatorNode | null = null;
   private sirenGain: GainNode | null = null;
+  private nitroFilter: BiquadFilterNode | null = null;
+  private nitroGain: GainNode | null = null;
   private sirenPhase = 0;
   private crackleTimer = 0;
   private popTimer = 0;
