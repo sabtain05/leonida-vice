@@ -201,6 +201,9 @@ pub extern "C" fn step_hypercar_physics(
         state.nitro_pct = clamp_f32(state.nitro_pct - 28.0 * safe_dt, 0.0, 100.0);
     } else {
         let recharge = if is_drifting && state.speed.abs() > 16.0 { 22.0 } else { 9.5 };
+        state.nitro_pct = clamp_f32(state.nitro_pct + recharge * safe_dt, 0.0, 100.0);
+    }
+
     if throttle > 0.0 {
         let ratio = clamp_f32(state.speed.abs() / spec.max_speed.max(1.0), 0.0, 1.0);
         let drag_factor = 1.0 - ratio * clamp_f32(spec.aero_drag, 0.1, 0.85);
