@@ -62,6 +62,8 @@ pub struct HypercarState {
     pub exhaust_pop: u8,
 }
 
+pub const BEACH_SAND_X: f32 = 278.0;
+
 #[no_mangle]
 pub extern "C" fn clamp_f32(v: f32, lo: f32, hi: f32) -> f32 {
     if v < lo {
