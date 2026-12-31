@@ -779,6 +779,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       sg.add(post, mast, housing, rLens, gLens);
       sg.position.set(ix + 12.2, 0, iz - 12.2);
       scene.add(sg);
+    }
+  }
+
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
