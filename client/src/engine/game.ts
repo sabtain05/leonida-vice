@@ -977,6 +977,9 @@ export class LeonidaEngine {
     }
 
     // Dynamic real SpotLight headlight beam for driven hypercar at sunset/night
+    const tm = TIME_PRESETS[this.timeIdx];
+    const headlightOn = Boolean(p.car) && (tm.isNight || tm.elevation < 12);
+    this.playerHeadlight.intensity = headlightOn ? (tm.isNight ? 42 : 16) : 0;
     }
 
     // Keep real-time sun shadow frustum centered around player
