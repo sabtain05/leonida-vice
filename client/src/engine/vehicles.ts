@@ -474,6 +474,9 @@ export function buildSculptedCar(
     color: 0xfff6dc,
     transparent: true,
     opacity: 0.14,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false
+  });
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
