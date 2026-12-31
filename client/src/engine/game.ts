@@ -1120,6 +1120,7 @@ export class LeonidaEngine {
       nitroPct: Math.round(p.nitro),
       nitroActive: p.nitroActive,
       underglowOn: this.underglowOn,
+      radioOn: this.audio.radioOn,
       gear: p.car ? (p.car.speed < -1 ? 'R' : String(gearNum)) : 'FOOT',
       vehicleName: p.car ? p.car.spec.name : 'ON FOOT',
       vehicleCategory: p.car ? p.car.spec.category : 'OCEAN DRIVE',
