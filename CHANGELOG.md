@@ -10,6 +10,9 @@ All notable changes to Leonida Vice will be documented in this file.
 - **Hypercar Nitrous Boost, Beach Sand FX & Audio (`client/src/engine/game.ts`, `audio.ts`, `App.tsx`)**:
   - Rechargeable **NITRO** boost (`Shift` while driving, faster recharge while drifting) with `+28%` top speed, twin cyan/violet exhaust afterburner flames, FOV widen, camera vibration, and turbo audio
   - Golden sand tire-dust plumes & sand traction drag when driving on Vice Beach
+  - Procedural **Vice FM 98.4** synthwave radio (`R`) and dual-tone car horn / VCPD siren chirp (`H`)
+- **Living Florida Landmarks & 5 Rotating Contracts (`world.ts`, `game.ts`, `types.ts`)**:
+  - Illuminated **`WELCOME TO LEONIDA`** Ocean Drive landmark arch (`512px` neon marquee), 9 animated intersection traffic signal gantries, and 10 circling flapping coastal seagulls over Vice Beach
 
 ## [30-12-2026] — Realistic 3D Florida Open World & Polyglot v2.0
 
