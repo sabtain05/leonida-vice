@@ -410,6 +410,9 @@ export class LeonidaEngine {
     this.emitHud();
   }
 
+  public toggleUnderglow(): boolean {
+  }
+
   public summonHypercar(): void {
     const p = this.player;
     const idx = Math.floor(Math.random() * 6);
