@@ -925,6 +925,9 @@ export class LeonidaEngine {
     const liveKmh = p.car ? Math.round(Math.abs(p.car.speed) * 3.45) : 0;
     let contractWon = false;
     if (this.mission.kind === 'checkpoint') {
+      const dist = Math.hypot(p.x - this.mission.x, p.z - this.mission.z);
+      this.mission.progress = Math.max(0, Math.min(100, Math.round((1 - dist / 420) * 100)));
+      if (dist < 10.5) contractWon = true;
         p.cash += this.mission.reward;
         this.missionsDone += 1;
         this.audio.playMissionPass();
