@@ -396,4 +396,5 @@ export class RealisticSoundEngine {
       this.noiseBurst(this.whiteBuf, 'highpass', 1800, 900, 1.4, 0.08, 0.035);
     }
     this.radioStep++;
+  }
 }
