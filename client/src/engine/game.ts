@@ -115,6 +115,7 @@ export class LeonidaEngine {
   };
 
   private mission = {
+    kind: 'checkpoint' as 'checkpoint' | 'speed' | 'drift' | 'nitro',
     title: 'Ocean Drive Hyper Run',
     desc: 'Enter any supercar or hypercar (E) and blast to the golden beacon.',
     x: -168,
