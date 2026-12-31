@@ -49,6 +49,9 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	if err := json.Unmarshal(recRes.Body.Bytes(), &records); err != nil {
 		t.Fatalf("decode records: %v", err)
 	}
+	if records.TopSpeedKmh != 418 || records.LongestDriftSec < 3.5 || records.NitroActivations != 1 {
+		t.Fatalf("unexpected records response: %+v", records)
+	}
 
 	pursuitReq := httptest.NewRequest(http.MethodGet, "/api/pursuits", nil)
 	pursuitRec := httptest.NewRecorder()
