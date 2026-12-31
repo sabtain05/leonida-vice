@@ -5,9 +5,9 @@ Realistic 3D Florida / Vice Beach polyglot open-world action & hypercar sandbox.
 Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 
 ## Highlights
-- **Realistic 3D Florida World**: Physical atmospheric sky dome with PMREM reflections, 4 dynamic Time-of-Day presets (Miami Golden Hour, Tropical Noon, Neon Vice Night, Florida Dawn), animated Atlantic ocean shader with shoreline surf foam, Ocean Drive Art Deco neon hotels, Brickell Downtown reflective glass skyscrapers, swaying curved palm trees, lifeguard towers, marina pier, and bobbing yachts.
-- **Sculpted Supercars & Hypercars**: Clearcoat metallic paint, dark-tinted glass canopies, carbon-fiber aero kits, multi-spoke steering alloy wheels with brake calipers, drift smoke, and gear-shift exhaust flames (Chiron, Revuelto SVJ, Jesko Absolut, SF90 Stradale, P1 GTR, Comet GT3 RS, Vice Spyder, and VCPD Interceptor).
-- **Living Florida Crowd**: Smooth articulated 3D human pedestrians, boardwalk joggers, beachgoers, and VCPD patrols with natural walk/sprint/flee animations.
+- **Realistic 3D Florida World**: Physical atmospheric sky dome with PMREM reflections, 4 dynamic Time-of-Day presets (Miami Golden Hour, Tropical Noon, Neon Vice Night, Florida Dawn), animated Atlantic ocean shader with shoreline surf foam, Ocean Drive Art Deco neon hotels, illuminated `WELCOME TO LEONIDA` arch, animated intersection traffic signals, Brickell Downtown emissive glass skyscrapers, warm streetlight pools, swaying curved palm trees, circling Vice Beach seagulls, lifeguard towers, marina pier, and bobbing yachts.
+- **Sculpted Supercars, Hypercars & Nitrous**: Clearcoat metallic paint, dark-tinted glass canopies, carbon-fiber aero kits, multi-spoke steering alloy wheels with brake calipers, dynamic SpotLight headlights, toggleable Neon Underglow (`U`), rechargeable Nitrous boost (`Shift`) with twin afterburner flames, drift smoke, and golden beach sand tire-dust FX (Chiron, Revuelto SVJ, Jesko Absolut, SF90 Stradale, P1 GTR, Comet GT3 RS, Vice Spyder, and VCPD Interceptor).
+- **Living Florida Crowd & 5 Rotating Contracts**: Smooth articulated 3D human pedestrians, boardwalk joggers, beachgoers, and VCPD patrols alongside rotating Checkpoint, 320+ KM/H Speed Trap, 3.0s Sunset Drift, and 360+ KM/H Coastal Nitro Blitz contracts.
 - **Cinematic Third-Person Camera & Audio**: Smooth chase/wide/hood camera modes, right-drag orbit, dynamic high-speed FOV, and procedural Web Audio V10/V8/SUV/diesel engine & ocean synthesizer.
 
 ## Controls
