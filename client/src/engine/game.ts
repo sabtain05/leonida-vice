@@ -390,6 +390,9 @@ export class LeonidaEngine {
     const preset = TIME_PRESETS[this.timeIdx];
     const showBeams = preset.isNight || preset.elevation < 12;
     const showGlow = this.underglowOn && (preset.isNight || preset.elevation < 16);
+    for (const c of this.cars) {
+      c.underglowMesh.visible = showGlow;
+      (c.underglowMesh.material as THREE.MeshBasicMaterial).opacity = preset.isNight ? 0.72 : 0.36;
   }
 
   public cycleTime(): void {
