@@ -88,6 +88,9 @@ int main(void) {
                    sig_x[i] + 12.2, sig_z[j] - 12.2, (i * 3 + j) % 2);
         }
     }
+    printf("],");
+
+    printf("\"seagulls\":[");
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
