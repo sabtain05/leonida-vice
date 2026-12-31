@@ -660,6 +660,9 @@ export class LeonidaEngine {
       const wantsBoost = shiftHeld && fwd > 0 && p.nitro > 4;
       p.nitroActive = wantsBoost;
       if (wantsBoost && !this.wasBoosting) {
+        this.audio.playNitroIgnition();
+      }
+      this.wasBoosting = wantsBoost;
       if (fwd > 0) {
         const drag = 1 - (Math.abs(c.speed) / c.spec.maxSpeed) * 0.42;
         c.speed = Math.min(c.spec.maxSpeed, c.speed + c.spec.accel * drag * dt);
