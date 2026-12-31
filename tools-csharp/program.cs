@@ -92,6 +92,9 @@ async Task ShowContractsAsync()
     {
         var data = await http.GetFromJsonAsync<ContractsResponse>($"{apiBase}/api/contracts");
         Console.WriteLine($"--- ROTATING FLORIDA CONTRACTS ({data?.Count ?? 0}) ---");
+        if (data?.Contracts == null) return;
+        foreach (var ct in data.Contracts)
+        {
 async Task ShowFleetAsync()
 {
     try
