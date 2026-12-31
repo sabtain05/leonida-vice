@@ -16,6 +16,9 @@ All notable changes to Leonida Vice will be documented in this file.
   - 5 rotating Florida contracts (Ocean Drive Hyper Run, Vice Beach Speed Trap 320+ KM/H, Sunset Drift King 3.0s, Coastal Nitro Blitz 360+ KM/H, Port Leonida Express) with live HUD progress bar, district entry toasts, and personal Top Speed badge
 - **Polyglot Stack Sync (v3.0)**:
   - `engine-rust/` (v0.3.0): Added Nitrous boost, drift nitro recharge, Vice Beach sand traction drag, and 2 new unit tests (`6/6` passing)
+  - `server-go/` (v3.0): Extended telemetry with Nitrous, Neon Underglow, Vice FM, drift duration, and contract progress; added `/api/records` endpoint and updated unit tests
+  - `api-node/` (v3.0): Added `/api/contracts`, Nitrous top speed & neon colors on `/api/hypercars`, Vice FM metadata, and `nitroRuns` analytics on `/api/stats`
+  - `tools-c/`: Added `WELCOME TO LEONIDA` arch, 9 intersection traffic signals, emissive skyscraper metadata, and 10 circling seagulls to `mapgen.c`
 
 ## [30-12-2026] — Realistic 3D Florida Open World & Polyglot v2.0
 
