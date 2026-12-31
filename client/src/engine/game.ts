@@ -649,6 +649,7 @@ export class LeonidaEngine {
     const fwd = (this.keys['KeyW'] || this.keys['ArrowUp'] ? 1 : 0) - (this.keys['KeyS'] || this.keys['ArrowDown'] ? 1 : 0);
     const turn = (this.keys['KeyA'] || this.keys['ArrowLeft'] ? 1 : 0) - (this.keys['KeyD'] || this.keys['ArrowRight'] ? 1 : 0);
     const drift = Boolean(this.keys['Space']);
+    const shiftHeld = Boolean(this.keys['ShiftLeft'] || this.keys['ShiftRight']);
 
     if (p.car) {
       const c = p.car;
