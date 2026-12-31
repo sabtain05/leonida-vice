@@ -98,6 +98,9 @@ async Task ShowContractsAsync()
             Console.WriteLine($"  • {ct.Title,-24} [{ct.Kind.ToUpperInvariant(),-10}] ${ct.Reward,5:N0} — {ct.Target}");
         }
     }
+    catch (Exception ex)
+    {
+        Console.WriteLine($"Unable to fetch contracts from {apiBase}: {ex.Message}");
 async Task ShowFleetAsync()
 {
     try
