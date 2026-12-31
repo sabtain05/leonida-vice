@@ -928,6 +928,9 @@ export class LeonidaEngine {
       const dist = Math.hypot(p.x - this.mission.x, p.z - this.mission.z);
       this.mission.progress = Math.max(0, Math.min(100, Math.round((1 - dist / 420) * 100)));
       if (dist < 10.5) contractWon = true;
+    } else if (this.mission.kind === 'speed') {
+      this.mission.progress = Math.min(100, Math.round((liveKmh / this.mission.targetVal) * 100));
+      if (liveKmh >= this.mission.targetVal) contractWon = true;
         p.cash += this.mission.reward;
         this.missionsDone += 1;
         this.audio.playMissionPass();
