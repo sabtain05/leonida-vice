@@ -166,7 +166,8 @@ int main(int argc, char** argv) {
     }
 
     std::cout << "VCPD Interceptor Pursuit Route (" << route.size() << " intersections, "
-              << total_meters << "m):\n";
+              << total_meters << "m, ETA " << eta_sec << "s"
+              << (nitro_mode ? ", NITRO" : "") << "):\n";
     for (size_t i = 0; i < route.size(); ++i) {
         int wx = world_x(route[i].col);
         int wz = world_z(route[i].row);
