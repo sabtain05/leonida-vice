@@ -1037,6 +1037,9 @@ export class LeonidaEngine {
     const shake = p.nitroActive ? 0.065 : speedRatio > 0.92 ? 0.025 : 0;
     this.camera.position.set(
       this.camPos.x + (Math.random() - 0.5) * shake,
+      this.camPos.y + (Math.random() - 0.5) * shake,
+      this.camPos.z
+    );
     this.camera.lookAt(this.camLook);
   }
 
