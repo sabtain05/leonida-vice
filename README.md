@@ -30,9 +30,9 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 ## Polyglot Architecture (v3.0)
 - `client/` — Three.js + React + TypeScript realistic 3D Florida engine, PBR textures, custom ocean shader, Nitrous, Neon Underglow & Vice FM Web Audio synth
 - `engine-rust/` — Rust (`leonida_physics` v0.3.0) 3D building collision, 6-speed hypercar aerodynamic/Nitrous/sand-drag physics & ocean wave sampler
-- `server-go/` — Go real-time 3D telemetry hub, district fleet analytics (`/api/fleet`) & VCPD pursuit dispatch (`/api/pursuits`)
-- `api-node/` — Node.js + Express.js REST API (`/api/hypercars`, `/api/districts`, `/api/leaderboard`, `/api/stats`, `/api/score`)
-- `tools-c/` — C procedural 3D Florida city, palm tree, yacht & landmark JSON layout generator
+- `server-go/` — Go (v3.0) real-time 3D telemetry hub, Nitro/Neon/Vice FM fleet analytics (`/api/fleet`), live records (`/api/records`) & VCPD pursuit dispatch (`/api/pursuits`)
+- `api-node/` — Node.js + Express.js REST API (`/api/hypercars`, `/api/districts`, `/api/contracts`, `/api/leaderboard`, `/api/stats`, `/api/score`)
+- `tools-c/` — C procedural 3D Florida city, `WELCOME TO LEONIDA` arch, traffic signals, seagulls, palm trees & landmark JSON layout generator
 - `tools-cpp/` — C++17 weighted A* VCPD Interceptor avenue pursuit pathfinder (`--from`, `--to`, `--json`)
 - `tools-csharp/` — C# (.NET) Florida Operations CLI (`summary`, `leaderboard`, `hypercars`, `fleet`, `pursuits`)
 - `scripts/` — Automated polyglot setup, test & launch shell scripts
