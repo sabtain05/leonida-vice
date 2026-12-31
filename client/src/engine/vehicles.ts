@@ -468,6 +468,9 @@ export function buildSculptedCar(
   underglowMesh.rotation.x = -Math.PI / 2;
   underglowMesh.position.y = 0.055;
   root.add(underglowMesh);
+
+  const headlightCone = new THREE.Group();
+  const coneMat = new THREE.MeshBasicMaterial({
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
