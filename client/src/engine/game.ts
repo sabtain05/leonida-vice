@@ -653,6 +653,7 @@ export class LeonidaEngine {
 
     if (p.car) {
       const c = p.car;
+      const onSand = c.x >= BEACH_X + 2;
       const braking = (fwd < 0 && c.speed > 1.5) || drift;
       c.brakeMat.emissiveIntensity = braking ? 4.2 : 1.5;
 
