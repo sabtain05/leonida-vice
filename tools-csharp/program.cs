@@ -95,6 +95,9 @@ async Task ShowContractsAsync()
         if (data?.Contracts == null) return;
         foreach (var ct in data.Contracts)
         {
+            Console.WriteLine($"  • {ct.Title,-24} [{ct.Kind.ToUpperInvariant(),-10}] ${ct.Reward,5:N0} — {ct.Target}");
+        }
+    }
 async Task ShowFleetAsync()
 {
     try
