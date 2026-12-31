@@ -423,6 +423,9 @@ export class LeonidaEngine {
     this.emitHud();
     return on;
   }
+
+  public honkHorn(): void {
+    this.audio.init();
   }
 
   public summonHypercar(): void {
