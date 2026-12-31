@@ -980,6 +980,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
         sg.centerX + Math.cos(a) * sg.radius,
         sg.altitude + Math.sin(time * 1.4 + sg.phase) * 1.4,
         sg.centerZ + Math.sin(a) * sg.radius
+      );
+      sg.group.rotation.y = -a;
+      const flap = Math.sin(time * 6.5 + sg.phase * 2) * 0.42;
     const blink = Math.sin(time * 3.8) > 0.2;
     beaconLights.forEach(m => m.color.setHex(blink ? 0xff1e44 : 0x3a0a14));
     missionRing.children[0].rotation.z = time * 1.8;
