@@ -949,9 +949,9 @@ export class LeonidaEngine {
       const catalog: Array<{
         kind: 'checkpoint' | 'speed' | 'drift' | 'nitro';
         title: string;
-        [-84, 168],
-        [168, -168],
-        [244, -210]
+        desc: string;
+        x: number;
+        z: number;
       ];
       const next = targets[(this.missionsDone + 1) % targets.length];
       this.mission.x = next[0];
