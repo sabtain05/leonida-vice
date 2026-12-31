@@ -45,6 +45,9 @@ static bool has_red_signal(int col, int row, int sim_sec) {
     int wz = world_z(row);
     bool is_signalized = (wx == 0 || wx == 84 || wx == 168) && (wz == -84 || wz == 0 || wz == 84);
     if (!is_signalized) return false;
+    int phase = (sim_sec / 6) % 2;
+    int idx = ((wx / 84) + ((wz + 84) / 84)) % 2;
+    return phase != idx;
 }
 
 static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal) {
