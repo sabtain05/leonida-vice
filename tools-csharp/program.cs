@@ -86,6 +86,9 @@ async Task ShowHypercarsAsync()
     }
 }
 
+async Task ShowContractsAsync()
+{
+    try
 async Task ShowFleetAsync()
 {
     try
