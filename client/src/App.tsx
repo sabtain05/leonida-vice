@@ -44,6 +44,9 @@ export default function App() {
                 <div style={{ fontSize: 10, color: '#fbbf24', fontWeight: 800, letterSpacing: '0.08em' }}>{hud.missionTag}</div>
                 <div style={{ fontSize: 14, fontWeight: 800, color: '#f8fafc', marginTop: 2 }}>{hud.missionTitle}</div>
                 <div style={{ fontSize: 11, color: '#cbd5e1', marginTop: 3, lineHeight: 1.4 }}>{hud.missionDesc}</div>
+                <div style={{ height: 4, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden', marginTop: 8 }}>
+                  <div style={{ height: '100%', width: `${hud.missionProgress}%`, background: 'linear-gradient(90deg,#f59e0b,#4ade80)', transition: 'width 120ms linear' }} />
+                </div>
               </div>
             </div>
 
