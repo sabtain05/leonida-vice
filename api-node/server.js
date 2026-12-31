@@ -82,6 +82,7 @@ app.get('/api/stats', (_req, res) => {
   const topCash = scores.reduce((m, s) => Math.max(m, s.cash || 0), 0);
   const topSpeedKmh = scores.reduce((m, s) => Math.max(m, s.topSpeedKmh || 0), 0);
   const totalContracts = scores.reduce((sum, s) => sum + (s.missions || 0), 0);
+  const nitroRuns = scores.filter(s => Boolean(s.nitroUsed)).length;
   res.json({
     totalRuns: scores.length,
     topCash,
