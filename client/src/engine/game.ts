@@ -752,7 +752,8 @@ export class LeonidaEngine {
         this.camOrbitYaw *= Math.pow(0.08, dt);
       }
 
-      this.audio.updateCar(true, sr, c.spec.profile, fwd, drift && Math.abs(c.speed) > 18 ? 0.75 : 0, Math.min(4, gear), dt);
+      this.audio.updateCar(true, Math.min(1, sr), c.spec.profile, fwd, drift && Math.abs(c.speed) > 18 ? 0.75 : 0, Math.min(4, gear), dt);
+      this.audio.updateNitro(wantsBoost, Math.min(1, sr));
       if (this.mouseDown) this.fire();
     } else {
       this.audio.updateCar(false, 0, 'v10', 0, 0, 1, dt);
