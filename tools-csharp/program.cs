@@ -140,6 +140,9 @@ async Task ShowRecordsAsync()
         if (rec == null) return;
         Console.WriteLine($"  Top Speed:     {rec.TopSpeedKmh} KM/H ({rec.TopDriver} — {rec.TopVehicle})");
         Console.WriteLine($"  Longest Drift: {rec.LongestDriftSec:F1}s ({rec.DriftChampion})");
+        Console.WriteLine($"  Nitro Boosts:  {rec.NitroActivations}");
+    }
+    catch (Exception ex)
     }
 }
 
