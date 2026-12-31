@@ -718,6 +718,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     }
   }
 
+  // Ocean Drive illuminated "WELCOME TO LEONIDA" landmark arch
+  }
+
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
   for (let i = 0; i < 4; i++) {
     const z = -210 + i * 140;
