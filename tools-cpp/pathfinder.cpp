@@ -138,6 +138,7 @@ int main(int argc, char** argv) {
         } else if (std::strcmp(argv[i], "--nitro") == 0) {
             nitro_mode = true;
         } else if (std::strcmp(argv[i], "--time-sec") == 0 && i + 1 < argc) {
+            sim_sec = std::max(0, std::atoi(argv[++i]));
         } else if (std::strcmp(argv[i], "--from") == 0 && i + 1 < argc) {
             start = parse_pair(argv[++i], start);
         } else if (std::strcmp(argv[i], "--to") == 0 && i + 1 < argc) {
