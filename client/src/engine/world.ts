@@ -815,6 +815,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       centerX: BEACH_X + 26 + (i % 3) * 28,
       centerZ: -160 + i * 38,
       radius: 18 + (i % 4) * 9,
+      altitude: 19 + (i % 5) * 4.5,
+      speed: 0.34 + (i % 3) * 0.08,
+      phase: i * 1.15
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
