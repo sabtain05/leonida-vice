@@ -692,6 +692,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const poolGeo = new THREE.CircleGeometry(6.8, 16);
   const poolMat = new THREE.MeshBasicMaterial({
     color: 0xffd27d,
+    transparent: true,
+    opacity: 0.16,
+    depthWrite: false
   for (let z = -280; z <= 280; z += 56) {
     for (const sx of [BEACH_X - 7.5, 168, 84, 0, -84]) {
       const lamp = new THREE.Group();
