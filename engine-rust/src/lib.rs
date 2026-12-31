@@ -195,6 +195,9 @@ pub extern "C" fn step_hypercar_physics(
     state.on_sand = if on_sand { 1 } else { 0 };
     let braking = (throttle < 0.0 && state.speed > 1.5) || is_drifting;
 
+    let wants_boost = nitro_input != 0 && throttle > 0.0 && state.nitro_pct > 4.0;
+    state.nitro_active = if wants_boost { 1 } else { 0 };
+    if wants_boost {
     if throttle > 0.0 {
         let ratio = clamp_f32(state.speed.abs() / spec.max_speed.max(1.0), 0.0, 1.0);
         let drag_factor = 1.0 - ratio * clamp_f32(spec.aero_drag, 0.1, 0.85);
