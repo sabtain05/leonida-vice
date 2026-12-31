@@ -103,6 +103,9 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		h.topDriver = t.Player
 		h.topVehicle = t.Vehicle
 	}
+	if t.DriftSec > h.bestDriftSec {
+		h.bestDriftSec = t.DriftSec
+		h.bestDriftUser = t.Player
 	h.mu.Unlock()
 	return t
 }
