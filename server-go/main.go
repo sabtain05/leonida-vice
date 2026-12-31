@@ -29,6 +29,9 @@ type Telemetry struct {
 	District         string  `json:"district"`
 	TimeOfDay        string  `json:"timeOfDay"`
 	ContractTitle    string  `json:"contractTitle"`
+	ContractProgress int     `json:"contractProgress"`
+	Wanted           int     `json:"wanted"`
+	Cash             int     `json:"cash"`
 }
 
 type Hub struct {
