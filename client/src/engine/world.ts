@@ -84,7 +84,7 @@ export const TIME_PRESETS: TimePreset[] = [
   {
     label: 'Neon Vice Night',
     clock: '23:15',
-    elevation: -2.2,
+    elevation: -0.6,
     azimuth: 120,
     turbidity: 14,
     rayleigh: 0.65,
