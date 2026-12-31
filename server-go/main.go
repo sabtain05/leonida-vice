@@ -20,9 +20,9 @@ type Telemetry struct {
 	Gear             string  `json:"gear"`
 	RpmRatio         float64 `json:"rpmRatio"`
 	NitroPct         int     `json:"nitroPct"`
-	VehicleCategory string  `json:"vehicleCategory"`
-	District        string  `json:"district"`
-	TimeOfDay       string  `json:"timeOfDay"`
+	NitroActive      bool    `json:"nitroActive"`
+	UnderglowOn      bool    `json:"underglowOn"`
+	RadioOn          bool    `json:"radioOn"`
 	Wanted          int     `json:"wanted"`
 	Cash            int     `json:"cash"`
 	Hp              int     `json:"hp"`
