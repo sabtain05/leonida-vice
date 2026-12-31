@@ -368,6 +368,9 @@ mod tests {
         for _ in 0..60 {
             st = step_hypercar_physics(st, spec, 1.0, 0.0, 0, 1, 0.05);
         }
+        assert!(st.speed > spec.max_speed);
+        assert!(st.nitro_pct < 30.0);
+        let drained = st.nitro_pct;
     fn ocean_wave_stays_within_physical_bounds() {
         for i in 0..20 {
             let h = sample_ocean_wave(360.0 + i as f32 * 5.0, -40.0 + i as f32 * 7.0, i as f32 * 0.4);
