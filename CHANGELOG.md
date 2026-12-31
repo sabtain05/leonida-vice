@@ -4,6 +4,9 @@ All notable changes to Leonida Vice will be documented in this file.
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
+### Added
+- **Neon Vice Night Overhaul & Vehicle Lighting (`client/src/engine/world.ts`, `vehicles.ts`, `game.ts`)**:
+  - Luminous indigo twilight sky, emissive glowing Brickell skyscraper windows, warm streetlight ground illumination pools, dynamic `THREE.SpotLight` player headlight beam, dual road projection cones, and toggleable additive **Neon Underglow** (`U`)
 
 ## [30-12-2026] — Realistic 3D Florida Open World & Polyglot v2.0
 
