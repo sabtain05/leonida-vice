@@ -39,6 +39,9 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	}
 
 	recReq := httptest.NewRequest(http.MethodGet, "/api/records", nil)
+	recRes := httptest.NewRecorder()
+	mux.ServeHTTP(recRes, recReq)
+	var records struct {
 	}
 
 	pursuitReq := httptest.NewRequest(http.MethodGet, "/api/pursuits", nil)
