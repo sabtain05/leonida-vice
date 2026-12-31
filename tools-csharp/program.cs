@@ -143,6 +143,8 @@ async Task ShowRecordsAsync()
         Console.WriteLine($"  Nitro Boosts:  {rec.NitroActivations}");
     }
     catch (Exception ex)
+    {
+        Console.WriteLine($"Unable to fetch records from {telemetryBase}: {ex.Message}");
     }
 }
 
