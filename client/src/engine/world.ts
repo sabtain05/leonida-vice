@@ -989,6 +989,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     const greenPhase = Math.floor(time / 6) % 2 === 0;
     for (let i = 0; i < signalRedMats.length; i++) {
       const isGreen = (i % 2 === 0) ? greenPhase : !greenPhase;
+      signalRedMats[i].color.setHex(isGreen ? 0x3a0c14 : 0xff2244);
+      signalGreenMats[i].color.setHex(isGreen ? 0x22c55e : 0x0b2e1b);
+    }
     const blink = Math.sin(time * 3.8) > 0.2;
     beaconLights.forEach(m => m.color.setHex(blink ? 0xff1e44 : 0x3a0a14));
     missionRing.children[0].rotation.z = time * 1.8;
