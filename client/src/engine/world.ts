@@ -98,8 +98,8 @@ export const TIME_PRESETS: TimePreset[] = [
     hemiGround: 0x1f2238,
     hemiIntensity: 1.05,
     exposure: 1.18,
-    waterShallow: 0x093b52,
-    waterDeep: 0x041628,
+    waterShallow: 0x11587a,
+    waterDeep: 0x072242,
     isNight: true
   },
   {
