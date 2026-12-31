@@ -27,9 +27,9 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `1` – `4` + `Left-Click` | Switch & fire weapons |
 | `P` / `Esc` | Pause menu |
 
-## Polyglot Architecture
-- `client/` — Three.js + React + TypeScript realistic 3D Florida engine, PBR textures, custom shaders & Web Audio synthesizer
-- `engine-rust/` — Rust (`leonida_physics` v0.2.0) 3D building collision, 6-speed hypercar aerodynamic/drift physics & ocean wave sampler
+## Polyglot Architecture (v3.0)
+- `client/` — Three.js + React + TypeScript realistic 3D Florida engine, PBR textures, custom ocean shader, Nitrous, Neon Underglow & Vice FM Web Audio synth
+- `engine-rust/` — Rust (`leonida_physics` v0.3.0) 3D building collision, 6-speed hypercar aerodynamic/Nitrous/sand-drag physics & ocean wave sampler
 - `server-go/` — Go real-time 3D telemetry hub, district fleet analytics (`/api/fleet`) & VCPD pursuit dispatch (`/api/pursuits`)
 - `api-node/` — Node.js + Express.js REST API (`/api/hypercars`, `/api/districts`, `/api/leaderboard`, `/api/stats`, `/api/score`)
 - `tools-c/` — C procedural 3D Florida city, palm tree, yacht & landmark JSON layout generator
