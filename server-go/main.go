@@ -32,6 +32,9 @@ type Telemetry struct {
 	ContractProgress int     `json:"contractProgress"`
 	Wanted           int     `json:"wanted"`
 	Cash             int     `json:"cash"`
+	Hp               int     `json:"hp"`
+	Armor            int     `json:"armor"`
+	Updated          int64   `json:"updated"`
 }
 
 type Hub struct {
