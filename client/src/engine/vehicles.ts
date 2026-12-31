@@ -471,6 +471,9 @@ export function buildSculptedCar(
 
   const headlightCone = new THREE.Group();
   const coneMat = new THREE.MeshBasicMaterial({
+    color: 0xfff6dc,
+    transparent: true,
+    opacity: 0.14,
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
