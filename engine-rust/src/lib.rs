@@ -258,7 +258,9 @@ pub extern "C" fn step_hypercar_physics(
 
     let speed_norm = clamp_f32(state.speed.abs() / 48.0, 0.0, 1.0);
     let target_roll = -steer_input * speed_norm * if is_drifting { 0.085 } else { 0.048 };
-    let target_pitch = if throttle > 0.0 {
+    let target_pitch = if wants_boost {
+        -0.045
+    } else if throttle > 0.0 {
         -0.028
     } else if braking {
         0.042
