@@ -746,6 +746,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   neonSigns.push(welcomeMat);
   const welcomeFront = new THREE.Mesh(new THREE.PlaneGeometry(21.5, 2.1), welcomeMat);
   welcomeFront.position.set(0, 10.2, -0.74);
+  welcomeFront.rotation.y = Math.PI;
+  const welcomeBack = new THREE.Mesh(new THREE.PlaneGeometry(21.5, 2.1), welcomeMat);
+  welcomeBack.position.set(0, 10.2, 0.74);
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
