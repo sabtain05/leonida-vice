@@ -134,6 +134,9 @@ async Task ShowFleetAsync()
 async Task ShowRecordsAsync()
 {
     try
+    {
+        var rec = await http.GetFromJsonAsync<RecordsResponse>($"{telemetryBase}/api/records");
+        Console.WriteLine("--- FLORIDA LIVE RECORDS ---");
     }
 }
 
