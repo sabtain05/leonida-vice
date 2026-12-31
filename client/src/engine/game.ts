@@ -1075,7 +1075,9 @@ export class LeonidaEngine {
     if (this.mission.kind === 'checkpoint') {
       mc.fillStyle = '#fbbf24';
       mc.beginPath();
-    mc.fill();
+      mc.arc((this.mission.x - p.x) * sc, (this.mission.z - p.z) * sc, 4.5, 0, Math.PI * 2);
+      mc.fill();
+    }
 
     mc.rotate(-p.angle + Math.PI);
     mc.fillStyle = '#ff3b9a';
