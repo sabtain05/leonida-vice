@@ -458,6 +458,7 @@ export class LeonidaEngine {
       aiTimer: 0,
       laneDir: 1
     });
+    this.syncCarLights();
     this.banner = { title: spec.name, sub: `${spec.category} DELIVERED`, timer: 2.2 };
   }
 
