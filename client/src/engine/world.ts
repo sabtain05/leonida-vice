@@ -794,6 +794,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     speed: number;
     phase: number;
   }
+  const seagulls: SeagullEnt[] = [];
+  const gullMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.55 });
+  const gullBodyGeo = new THREE.ConeGeometry(0.14, 0.72, 6);
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
