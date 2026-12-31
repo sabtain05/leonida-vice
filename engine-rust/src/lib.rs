@@ -298,6 +298,9 @@ mod tests {
 
     fn chiron_spec() -> HypercarSpec {
         HypercarSpec {
+            max_speed: 108.0,
+            accel: 64.0,
+            brake_force: 92.0,
 
     #[test]
     fn pushes_circle_outside_building() {
