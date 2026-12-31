@@ -106,6 +106,9 @@ func (h *Hub) record(t Telemetry) Telemetry {
 	if t.DriftSec > h.bestDriftSec {
 		h.bestDriftSec = t.DriftSec
 		h.bestDriftUser = t.Player
+	}
+	if t.NitroActive {
+		h.nitroActivations++
 	h.mu.Unlock()
 	return t
 }
