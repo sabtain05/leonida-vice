@@ -672,6 +672,8 @@ export class LeonidaEngine {
 
       const boostMult = wantsBoost ? 1.28 : onSand ? 0.84 : 1.0;
       const effectiveMax = c.spec.maxSpeed * boostMult;
+      const effectiveAccel = c.spec.accel * (wantsBoost ? 1.65 : 1.0);
+
       if (fwd > 0) {
         const drag = 1 - (Math.abs(c.speed) / c.spec.maxSpeed) * 0.42;
         c.speed = Math.min(c.spec.maxSpeed, c.speed + c.spec.accel * drag * dt);
