@@ -53,6 +53,9 @@ static bool has_red_signal(int col, int row, int sim_sec) {
 static double road_segment_cost(int col, int row, bool nitro_mode, bool is_straight, int sim_sec) {
     int wx = world_x(col);
     double cost = 1.0;
+    if (wx >= 252) cost = 1.25;
+    else if (wx <= 0 && world_z(row) <= 0) cost = 1.15;
+
     auto heuristic = [&](int c, int r) {
         return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row));
     };
