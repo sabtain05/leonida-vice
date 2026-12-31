@@ -348,4 +348,7 @@ export class RealisticSoundEngine {
   playMissionPass(): void {
     [440, 554.37, 659.25, 880].forEach((f, i) => this.tone(f, f * 1.01, 0.26, 'triangle', 0.1, i * 0.095));
   }
+
+  updateNitro(active: boolean, speedRatio: number): void {
+    if (!this.ctx || !this.nitroGain || !this.nitroFilter) return;
 }
