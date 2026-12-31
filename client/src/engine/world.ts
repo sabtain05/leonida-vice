@@ -974,6 +974,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       y.group.rotation.z = Math.sin(time * 1.2 + y.phase) * 0.035;
       y.group.rotation.x = Math.cos(time * 0.95 + y.phase) * 0.022;
     }
+    for (const sg of seagulls) {
+      const a = time * sg.speed + sg.phase;
+      sg.group.position.set(
     const blink = Math.sin(time * 3.8) > 0.2;
     beaconLights.forEach(m => m.color.setHex(blink ? 0xff1e44 : 0x3a0a14));
     missionRing.children[0].rotation.z = time * 1.8;
