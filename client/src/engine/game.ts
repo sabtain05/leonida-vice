@@ -339,6 +339,7 @@ export class LeonidaEngine {
     this.camLook.set(this.player.x, 1.5, this.player.z + 6);
     this.gameOver = false;
     this.missionsDone = 0;
+    this.syncCarLights();
     this.emitHud();
   }
 
