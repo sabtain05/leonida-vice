@@ -657,6 +657,9 @@ export class LeonidaEngine {
       const braking = (fwd < 0 && c.speed > 1.5) || drift;
       c.brakeMat.emissiveIntensity = braking ? 4.2 : 1.5;
 
+      const wantsBoost = shiftHeld && fwd > 0 && p.nitro > 4;
+      p.nitroActive = wantsBoost;
+      if (wantsBoost && !this.wasBoosting) {
       if (fwd > 0) {
         const drag = 1 - (Math.abs(c.speed) / c.spec.maxSpeed) * 0.42;
         c.speed = Math.min(c.spec.maxSpeed, c.speed + c.spec.accel * drag * dt);
