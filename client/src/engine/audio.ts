@@ -384,4 +384,7 @@ export class RealisticSoundEngine {
     if (this.radioTimer > 0) return;
     this.radioTimer = 0.24;
     const bassNotes = [110, 110, 130.81, 146.83, 98, 98, 123.47, 130.81];
+    const arpNotes = [440, 523.25, 659.25, 523.25, 392, 493.88, 587.33, 493.88];
+    const idx = this.radioStep % bassNotes.length;
+    this.tone(bassNotes[idx], bassNotes[idx] * 0.99, 0.2, 'sawtooth', 0.042);
 }
