@@ -725,6 +725,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   const archPinkMat = new THREE.MeshStandardMaterial({ color: 0xff3b9a, emissive: new THREE.Color(0xff3b9a), emissiveIntensity: 1.8 });
   neonSigns.push(archCyanMat, archPinkMat);
   for (const px of [-13.2, 13.2]) {
+    const pillar = new THREE.Mesh(new THREE.BoxGeometry(1.5, 10.5, 1.5), archPillarMat);
+    pillar.position.set(px, 5.25, 0);
+    pillar.castShadow = true;
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
