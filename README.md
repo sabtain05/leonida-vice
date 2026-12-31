@@ -33,8 +33,8 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 - `server-go/` — Go (v3.0) real-time 3D telemetry hub, Nitro/Neon/Vice FM fleet analytics (`/api/fleet`), live records (`/api/records`) & VCPD pursuit dispatch (`/api/pursuits`)
 - `api-node/` — Node.js + Express.js REST API (`/api/hypercars`, `/api/districts`, `/api/contracts`, `/api/leaderboard`, `/api/stats`, `/api/score`)
 - `tools-c/` — C procedural 3D Florida city, `WELCOME TO LEONIDA` arch, traffic signals, seagulls, palm trees & landmark JSON layout generator
-- `tools-cpp/` — C++17 weighted A* VCPD Interceptor avenue pursuit pathfinder (`--from`, `--to`, `--json`)
-- `tools-csharp/` — C# (.NET) Florida Operations CLI (`summary`, `leaderboard`, `hypercars`, `fleet`, `pursuits`)
+- `tools-cpp/` — C++17 weighted A* VCPD Interceptor avenue pursuit pathfinder with traffic signal timing & Nitrous straightaway routing (`--from`, `--to`, `--nitro`, `--time-sec`, `--json`)
+- `tools-csharp/` — C# (.NET) Florida Operations CLI (`summary`, `leaderboard`, `hypercars`, `contracts`, `fleet`, `records`, `pursuits`)
 - `scripts/` — Automated polyglot setup, test & launch shell scripts
 
 ## Local Run
