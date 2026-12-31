@@ -172,6 +172,9 @@ export class RealisticSoundEngine {
     this.nitroGain.gain.value = 0;
     ns.connect(this.nitroFilter);
     this.nitroFilter.connect(this.nitroGain);
+    this.nitroGain.connect(this.master);
+    if (this.reverbSend) this.nitroGain.connect(this.reverbSend);
+    ns.start();
   }
 
   setMuted(m: boolean): void {
