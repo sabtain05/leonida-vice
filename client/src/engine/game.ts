@@ -952,6 +952,9 @@ export class LeonidaEngine {
         desc: string;
         x: number;
         z: number;
+        targetVal: number;
+        reward: number;
+      }> = [
       ];
       const next = targets[(this.missionsDone + 1) % targets.length];
       this.mission.x = next[0];
