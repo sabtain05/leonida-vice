@@ -737,6 +737,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
   archBeam.castShadow = true;
   const welcomeTex = createNeonSignTexture('WELCOME TO LEONIDA', '#ff3b9a');
   const welcomeMat = new THREE.MeshStandardMaterial({
+    map: welcomeTex,
+    emissiveMap: welcomeTex,
+    emissive: new THREE.Color(0xffffff),
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
