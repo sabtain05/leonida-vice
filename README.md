@@ -48,7 +48,7 @@ bash scripts/start.sh
 # Rust 3D physics + Nitrous & sand tests
 cd engine-rust && cargo test
 
-# Go 3D telemetry tests
+# Go 3D telemetry, fleet & records tests
 cd server-go && go test ./...
 
 # C 3D Florida map generator
