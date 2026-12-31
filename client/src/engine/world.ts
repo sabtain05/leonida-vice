@@ -732,6 +732,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     strip.position.set(px, 5.2, 0);
     archGroup.add(pillar, strip);
   }
+  const archBeam = new THREE.Mesh(new THREE.BoxGeometry(28.4, 2.5, 1.4), archPillarMat);
+  archBeam.position.set(0, 10.2, 0);
+  }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
   for (let i = 0; i < 4; i++) {
