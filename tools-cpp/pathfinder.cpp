@@ -59,6 +59,9 @@ static double road_segment_cost(int col, int row, bool nitro_mode, bool is_strai
     if (nitro_mode && is_straight) {
         cost *= 0.78;
     }
+    if (has_red_signal(col, row, sim_sec)) {
+        cost += nitro_mode ? 0.15 : 0.45;
+    }
     auto heuristic = [&](int c, int r) {
         return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row));
     };
