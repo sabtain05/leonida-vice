@@ -162,6 +162,8 @@ func buildMux(hub *Hub) *http.ServeMux {
 		w.Header().Set("Content-Type", "application/json")
 		active := hub.activePlayers()
 		byDistrict := make(map[string]int)
+		neonCount := 0
+		radioListeners := 0
 		for _, p := range active {
 			byDistrict[p.District]++
 		}
