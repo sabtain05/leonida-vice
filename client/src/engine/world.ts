@@ -714,6 +714,7 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
       lamp.position.set(sx, 0, z);
       scene.add(lamp);
       lampGlows.push(bulb);
+      lampPools.push(pool);
     }
   }
 
