@@ -349,9 +349,6 @@ mod tests {
     fn hypercar_accelerates_shifts_gears_and_triggers_backfire() {
         let spec = chiron_spec();
         let mut st = base_state(258.0);
-            drift_rate: 2.45,
-        };
-        let mut st = HypercarState {
             x: 258.0,
             z: 0.0,
             heading: 0.0,
