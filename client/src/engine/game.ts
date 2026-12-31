@@ -732,7 +732,9 @@ export class LeonidaEngine {
       const sr = Math.min(1.25, Math.abs(c.speed) / c.spec.maxSpeed);
       const gear = Math.min(6, Math.max(1, Math.ceil(Math.min(1, sr) * 6)));
       if ((gear > p.lastGear && c.speed > 26) || (wantsBoost && Math.random() < 0.72)) {
-        this.spawnParticle(exX, 0.38, exZ, -Math.sin(c.angle) * 2, 0.8, -Math.cos(c.angle) * 2, 0xff7b00, 0.22, 2.4, true);
+        const backX = c.x - Math.sin(c.angle) * 2.8;
+        const backZ = c.z - Math.cos(c.angle) * 2.8;
+        const sideX = Math.cos(c.angle) * 0.42;
       }
       p.lastGear = gear;
 
