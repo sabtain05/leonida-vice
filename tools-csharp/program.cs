@@ -24,6 +24,9 @@ switch (command)
     case "fleet":
         await ShowFleetAsync();
         break;
+    case "records":
+        await ShowRecordsAsync();
+        break;
     case "pursuits":
         await ShowPursuitsAsync();
         break;
