@@ -744,7 +744,8 @@ export class LeonidaEngine {
       if ((drift || onSand) && Math.abs(c.speed) > 16 && Math.random() < 0.68) {
         const rx = c.x - Math.sin(c.angle) * 1.5;
         const rz = c.z - Math.cos(c.angle) * 1.5;
-        this.spawnParticle(rx + (Math.random() - 0.5), 0.22, rz + (Math.random() - 0.5), (Math.random() - 0.5) * 1.5, 1.4, (Math.random() - 0.5) * 1.5, 0xd8dee9, 0.55, 2.8, false);
+        const dustCol = onSand ? 0xe6cda1 : 0xd8dee9;
+        this.spawnParticle(rx + (Math.random() - 0.5), 0.22, rz + (Math.random() - 0.5), (Math.random() - 0.5) * 1.5, 1.35, (Math.random() - 0.5) * 1.5, dustCol, 0.52, 2.8, false);
       }
 
       if (!this.orbiting && Math.abs(c.speed) > 4) {
