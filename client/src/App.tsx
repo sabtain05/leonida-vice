@@ -91,9 +91,9 @@ export default function App() {
                 </div>
               </div>
               <div style={{ background: 'rgba(10,14,24,0.72)', backdropFilter: 'blur(8px)', border: '1px solid rgba(255,255,255,0.12)', borderRadius: 10, padding: '7px 11px', fontSize: 11, color: '#cbd5e1', lineHeight: 1.55 }}>
-                <div><strong style={{ color: '#fff' }}>WASD</strong> Drive / Walk • <strong style={{ color: '#fff' }}>Shift</strong> Sprint</div>
-                <div><strong style={{ color: '#fff' }}>E</strong> Enter / Exit Car • <strong style={{ color: '#fff' }}>Space</strong> Drift</div>
-                <div><strong style={{ color: '#fff' }}>Right-Drag</strong> Orbit Cam • <strong style={{ color: '#fff' }}>V</strong> Hypercar</div>
+                <div><strong style={{ color: '#fff' }}>WASD</strong> Move • <strong style={{ color: '#fff' }}>Shift</strong> Nitro / Sprint</div>
+                <div><strong style={{ color: '#fff' }}>E</strong> Enter Car • <strong style={{ color: '#fff' }}>Space</strong> Drift • <strong style={{ color: '#fff' }}>H</strong> Horn</div>
+                <div><strong style={{ color: '#fff' }}>U</strong> Neon • <strong style={{ color: '#fff' }}>R</strong> Vice FM • <strong style={{ color: '#fff' }}>V</strong> Hypercar</div>
               </div>
             </div>
 
