@@ -377,6 +377,9 @@ mod tests {
         assert!(st.nitro_pct > drained + 10.0);
         assert!(st.drift_accum > 0.5);
     }
+
+    #[test]
+    fn beach_sand_detects_surface_and_applies_sand_drag() {
     fn ocean_wave_stays_within_physical_bounds() {
         for i in 0..20 {
             let h = sample_ocean_wave(360.0 + i as f32 * 5.0, -40.0 + i as f32 * 7.0, i as f32 * 0.4);
