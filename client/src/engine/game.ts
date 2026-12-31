@@ -922,8 +922,9 @@ export class LeonidaEngine {
 
     // Multi-type Florida Contract evaluation (checkpoint, speed trap, drift, nitro blitz)
     this.mission.timer -= dt;
-    if (this.mission.timer <= 0 || Math.hypot(p.x - this.mission.x, p.z - this.mission.z) < 9.5) {
-      if (this.mission.timer > 0) {
+    const liveKmh = p.car ? Math.round(Math.abs(p.car.speed) * 3.45) : 0;
+    let contractWon = false;
+    if (this.mission.kind === 'checkpoint') {
         p.cash += this.mission.reward;
         this.missionsDone += 1;
         this.audio.playMissionPass();
