@@ -393,4 +393,7 @@ export class RealisticSoundEngine {
     if (this.radioStep % 4 === 0) {
       this.tone(115, 38, 0.11, 'sine', 0.075);
     } else if (this.radioStep % 4 === 2) {
+      this.noiseBurst(this.whiteBuf, 'highpass', 1800, 900, 1.4, 0.08, 0.035);
+    }
+    this.radioStep++;
 }
