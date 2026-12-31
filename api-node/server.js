@@ -22,7 +22,9 @@ const FLORIDA_DISTRICTS = [
   { id: 'ocean-drive', name: 'OCEAN DRIVE', vibe: 'Art Deco Neon Hotels, WELCOME TO LEONIDA Arch & Exotic Showcase Strip', spawn: { x: 248, z: 4 } },
   { id: 'vice-beach', name: 'VICE BEACH SHORELINE', vibe: 'Golden Florida Sand, Circling Seagulls, Lifeguard Towers, Pier & Atlantic Yachts', spawn: { x: 292, z: 40 } },
   { id: 'brickell', name: 'BRICKELL DOWNTOWN', vibe: 'Emissive Glass Skyscrapers, Animated Signals & High-Speed Avenues', spawn: { x: -42, z: -84 } },
-  { id: 'port-leonida', name: 'PORT LEONIDA', vibe: 'Coastal Industrial Causeways & Night Street Circuits', spawn: { x: -84, z: 168 } }
+  { id: 'port-leonida', name: 'PORT LEONIDA', vibe: 'Coastal Industrial Causeways & Night Drift Circuits', spawn: { x: -84, z: 168 } }
+];
+
 ];
 
 app.use(cors());
