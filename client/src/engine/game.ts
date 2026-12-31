@@ -971,6 +971,9 @@ export class LeonidaEngine {
     const curDistrict = p.x >= BEACH_X - 2 ? 'VICE BEACH SHORELINE' : p.x >= 165 ? 'OCEAN DRIVE' : p.z > 80 ? 'PORT LEONIDA' : 'BRICKELL DOWNTOWN';
     if (curDistrict !== this.lastDistrict) {
       this.lastDistrict = curDistrict;
+      if (this.banner.timer <= 0) {
+        this.banner = { title: curDistrict, sub: 'STATE OF LEONIDA • FLORIDA', timer: 1.9 };
+      }
     }
 
     // Keep real-time sun shadow frustum centered around player
