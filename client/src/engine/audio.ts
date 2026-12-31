@@ -369,4 +369,7 @@ export class RealisticSoundEngine {
       return;
     }
     this.tone(415, 412, 0.28, 'sawtooth', 0.075);
+    this.tone(523, 520, 0.28, 'sawtooth', 0.065);
+  }
+
 }
