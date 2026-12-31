@@ -313,6 +313,9 @@ mod tests {
             z: 0.0,
             heading: 0.0,
             speed: 0.0,
+            steer_angle: 0.0,
+            body_roll: 0.0,
+            body_pitch: 0.0,
 
     #[test]
     fn pushes_circle_outside_building() {
