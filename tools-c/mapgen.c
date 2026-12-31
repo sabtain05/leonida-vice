@@ -82,6 +82,9 @@ int main(void) {
     const int sig_z[3] = {-84, 0, 84};
     for (int i = 0; i < 3; i++) {
         for (int j = 0; j < 3; j++) {
+            if (!first) printf(",");
+            first = 0;
+            printf("{\"x\":%.1f,\"z\":%.1f,\"cycleSec\":6,\"phaseOffset\":%d}",
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
