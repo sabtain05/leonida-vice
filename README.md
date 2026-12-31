@@ -54,8 +54,8 @@ cd server-go && go test ./...
 # C 3D Florida map, arch, traffic signals & seagulls generator
 ./tools-c/mapgen | head -c 300
 
-# C++17 VCPD pursuit pathfinder
-./tools-cpp/pathfinder --from 1,1 --to 7,4 --json
+# C++17 VCPD Nitrous pursuit pathfinder
+./tools-cpp/pathfinder --from 1,1 --to 7,4 --nitro --time-sec 12 --json
 
 # C# Florida Operations Admin CLI
 cd tools-csharp && dotnet run -- summary
