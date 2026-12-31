@@ -393,6 +393,8 @@ export class LeonidaEngine {
     for (const c of this.cars) {
       c.underglowMesh.visible = showGlow;
       (c.underglowMesh.material as THREE.MeshBasicMaterial).opacity = preset.isNight ? 0.72 : 0.36;
+      c.headlightCone.visible = showBeams;
+    }
   }
 
   public cycleTime(): void {
