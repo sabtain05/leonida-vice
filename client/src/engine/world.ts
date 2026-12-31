@@ -803,6 +803,9 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     const g = new THREE.Group();
     const body = new THREE.Mesh(gullBodyGeo, gullMat);
     const lw = new THREE.Mesh(gullWingGeo, gullMat);
+    lw.position.set(-0.42, 0, 0);
+    const rw = new THREE.Mesh(gullWingGeo, gullMat);
+    rw.position.set(0.42, 0, 0);
   }
 
   const towerColors = [0x0ea5e9, 0xf43f5e, 0xf59e0b, 0x10b981];
