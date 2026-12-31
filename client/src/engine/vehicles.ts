@@ -456,6 +456,9 @@ export function buildSculptedCar(
   contactShadow.position.y = 0.035;
   root.add(contactShadow);
 
+  const underglowMat = new THREE.MeshBasicMaterial({
+    color: spec.caliperColor,
+    alphaMap: mats.softShadowMap,
   const wheelSpins: THREE.Object3D[] = [];
   const frontSteerPivots: THREE.Object3D[] = [];
   const wheelPositions: [number, number, boolean][] = [
