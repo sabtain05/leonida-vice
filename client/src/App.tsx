@@ -109,6 +109,9 @@ export default function App() {
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
                 <span style={{ fontSize: 9, fontWeight: 900, color: hud.nitroActive ? '#38bdf8' : '#94a3b8', letterSpacing: '0.08em' }}>NITRO</span>
+                <div style={{ flex: 1, height: 4, background: 'rgba(255,255,255,0.1)', borderRadius: 99, overflow: 'hidden' }}>
+                  <div style={{ height: '100%', width: `${hud.nitroPct}%`, background: hud.nitroActive ? 'linear-gradient(90deg,#22d3ee,#a855f7)' : '#38bdf8', transition: 'width 60ms linear' }} />
+                </div>
               </div>
               <div style={{ fontSize: 12, color: '#f8fafc', fontWeight: 800 }}>{hud.vehicleName}</div>
               <div style={{ fontSize: 10, color: '#f472b6', fontWeight: 700, letterSpacing: '0.07em' }}>{hud.vehicleCategory}</div>
