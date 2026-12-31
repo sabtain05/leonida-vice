@@ -8,7 +8,7 @@ import (
 	"testing"
 )
 
-func TestTelemetryFleetAndPursuits(t *testing.T) {
+func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	hub := newHub()
 	mux := buildMux(hub)
 
