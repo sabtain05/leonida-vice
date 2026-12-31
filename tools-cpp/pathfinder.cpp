@@ -129,6 +129,8 @@ int main(int argc, char** argv) {
     GridPos start{1, 1};
     GridPos goal{7, 4};
     bool json_mode = false;
+    bool nitro_mode = false;
+    int sim_sec = 0;
 
     for (int i = 1; i < argc; ++i) {
         if (std::strcmp(argv[i], "--json") == 0) {
