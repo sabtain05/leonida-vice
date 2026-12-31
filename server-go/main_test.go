@@ -27,6 +27,7 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 		ActiveCount  int `json:"activeCount"`
 		NeonCars     int `json:"neonCars"`
 		ViceFmOnline int `json:"viceFmOnline"`
+		TopSpeed     struct {
 			Kmh int `json:"kmh"`
 		} `json:"topSpeed"`
 	}
