@@ -420,6 +420,9 @@ export class LeonidaEngine {
   public toggleRadio(): boolean {
     const on = this.audio.toggleRadio();
     this.banner = { title: 'VICE FM 98.4', sub: on ? 'MIAMI SYNTHWAVE LIVE' : 'RADIO OFF', timer: 1.6 };
+    this.emitHud();
+    return on;
+  }
   }
 
   public summonHypercar(): void {
