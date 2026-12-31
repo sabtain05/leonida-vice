@@ -91,6 +91,9 @@ int main(void) {
     printf("],");
 
     printf("\"seagulls\":[");
+    for (int i = 0; i < 10; i++) {
+        if (i > 0) printf(",");
+        printf("{\"centerX\":%d,\"centerZ\":%d,\"radius\":%d,\"altitude\":%.1f,\"speed\":%.2f}",
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
         printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
