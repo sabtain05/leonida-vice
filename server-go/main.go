@@ -193,6 +193,9 @@ func buildMux(hub *Hub) *http.ServeMux {
 		})
 	}))
 
+	mux.HandleFunc("/api/records", withCORS(func(w http.ResponseWriter, _ *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		hub.mu.RLock()
 		})
 	}))
 
