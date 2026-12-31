@@ -120,6 +120,8 @@ export class LeonidaEngine {
     desc: 'Enter any supercar or hypercar (E) and blast to the golden beacon.',
     x: -168,
     z: -168,
+    targetVal: 1,
+    progress: 0,
     reward: 2500,
     timer: 95
   };
