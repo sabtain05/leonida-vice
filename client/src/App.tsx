@@ -52,7 +52,9 @@ export default function App() {
 
             <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 8 }}>
               <div style={{ display: 'flex', gap: 6, pointerEvents: 'auto', flexWrap: 'wrap', justifyContent: 'flex-end' }}>
-                <button type="button" onClick={() => engineRef.current?.summonHypercar()} style={btnStyle}>Summon Hypercar (V)</button>
+                <button type="button" onClick={() => engineRef.current?.summonHypercar()} style={btnStyle}>Hypercar (V)</button>
+                <button type="button" onClick={() => engineRef.current?.toggleUnderglow()} style={btnStyle}>Neon: {hud.underglowOn ? 'On' : 'Off'} (U)</button>
+                <button type="button" onClick={() => engineRef.current?.toggleRadio()} style={btnStyle}>Vice FM: {hud.radioOn ? 'On' : 'Off'} (R)</button>
                 <button type="button" onClick={() => engineRef.current?.cycleCamera()} style={btnStyle}>{hud.cameraLabel} (C)</button>
                 <button type="button" onClick={() => engineRef.current?.cycleTime()} style={btnStyle}>{hud.timeLabel} (T)</button>
                 <button type="button" onClick={() => setMuted(Boolean(engineRef.current?.toggleMute()))} style={btnStyle}>Audio: {muted ? 'Off' : 'On'}</button>
