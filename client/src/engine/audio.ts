@@ -372,4 +372,7 @@ export class RealisticSoundEngine {
     this.tone(523, 520, 0.28, 'sawtooth', 0.065);
   }
 
+  toggleRadio(): boolean {
+    this.init();
+    this.radioOn = !this.radioOn;
 }
