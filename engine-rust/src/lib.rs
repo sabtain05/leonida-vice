@@ -117,6 +117,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
     az: f32,
     a_heading: f32,
     bx: f32,
+    bz: f32,
+    look_dist: f32,
     }
 }
 
