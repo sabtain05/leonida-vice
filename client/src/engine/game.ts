@@ -844,6 +844,8 @@ export class LeonidaEngine {
                 bestNx = dx / d;
                 bestNz = dz / d;
                 hitX = (ax + bx) * 0.5;
+                hitZ = (az + bz) * 0.5;
+              }
   }
 
   private fire(): void {
