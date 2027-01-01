@@ -577,6 +577,8 @@ export function buildSculptedCar(
       pod.rotation.x = Math.PI / 2;
       pod.position.set(tx, 0.84, -2.72);
       bodyGroup.add(pod);
+    }
+  } else {
 
   if (spec.hasWing) {
     const pylonGeo = new THREE.BoxGeometry(0.08, 0.42, 0.24);
