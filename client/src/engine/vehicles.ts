@@ -292,7 +292,7 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
   rimLip.position.x = 0.17;
   spin.add(rimLip);
 
-  const hubGeo = new THREE.CylinderGeometry(0.08, 0.08, 0.38, 10);
+  const hubGeo = new THREE.CylinderGeometry(0.085, 0.085, 0.39, 10);
   hubGeo.rotateZ(Math.PI / 2);
   spin.add(new THREE.Mesh(hubGeo, rimMat));
 
