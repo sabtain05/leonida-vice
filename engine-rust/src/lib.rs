@@ -73,6 +73,8 @@ pub struct CarCrashResult {
     pub damage: f32,
     pub push_x: f32,
     pub push_z: f32,
+}
+
 pub const BEACH_SAND_X: f32 = 278.0;
 
 #[no_mangle]
