@@ -48,8 +48,6 @@ bash scripts/start.sh
 ```bash
 cd engine-rust && cargo test
 cd server-go && go test ./...
-
-# C 3D Florida map, arch, traffic signals & seagulls generator
 ./tools-c/mapgen | head -c 300
 
 # C++17 VCPD Nitrous pursuit pathfinder
