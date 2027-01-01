@@ -654,7 +654,8 @@ export class LeonidaEngine {
       opacity: baseOpacity,
       depthWrite: false
     });
-    const m = new THREE.Mesh(isFlame ? this.flameGeo : this.smokeGeo, mat);
+    const geo = kind === 'flame' ? this.flameGeo : kind === 'debris' ? this.debrisGeo : this.smokeGeo;
+    const m = new THREE.Mesh(geo, mat);
     m.position.set(x, y, z);
     this.scene.add(m);
     this.particles.push({ mesh: m, vx, vy, vz, life, maxLife: life, grow });
