@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-static unsigned int lcg_state = 20261231u;
+static unsigned int lcg_state = 20270101u;
 
 static double next_rand(void) {
     lcg_state = (lcg_state * 16807u) % 2147483647u;
