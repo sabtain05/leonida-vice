@@ -944,7 +944,7 @@ export class LeonidaEngine {
     const drift = Boolean(this.keys['Space']);
     const shiftHeld = Boolean(this.keys['ShiftLeft'] || this.keys['ShiftRight']);
 
-    if (p.car) {
+    if (p.car && !p.car.wrecked) {
       const c = p.car;
       const onSand = c.x >= BEACH_X + 2;
       const braking = (fwd < 0 && c.speed > 1.5) || drift;
