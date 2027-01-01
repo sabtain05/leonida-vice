@@ -902,6 +902,7 @@ export class LeonidaEngine {
     this.audio.playShot(p.weaponIdx);
 
     const ox = p.car ? p.car.x : p.x;
+    const oy = (p.car ? p.car.y : p.y) + 1.38;
     const oz = p.car ? p.car.z : p.z;
     for (let i = 0; i < w.pellets; i++) {
       const a = p.angle + (Math.random() * 2 - 1) * w.spread;
