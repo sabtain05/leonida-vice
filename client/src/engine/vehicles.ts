@@ -133,6 +133,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     category: 'CLASSIC • FLAT-12',
     style: 'classic',
     color: 0xf4f6f9,
+    accentColor: 0xff3b9a,
+    caliperColor: 0xff3b9a,
   },
   {
     id: 'vcpd',
