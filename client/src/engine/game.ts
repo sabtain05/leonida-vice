@@ -852,6 +852,8 @@ export class LeonidaEngine {
 
         if (deepest > 0) {
           const aStatic = a.wrecked;
+          const bStatic = b.wrecked;
+          const shareA = aStatic ? 0 : bStatic ? 1 : 0.5;
   }
 
   private fire(): void {
