@@ -1193,7 +1193,6 @@ export class LeonidaEngine {
         }
       }
 
-      // Dodge oncoming player vehicle
       if (p.car && Math.abs(p.car.speed) > 12) {
         const dCar = Math.hypot(pd.x - p.car.x, pd.z - p.car.z);
         if (dCar < 9) {
