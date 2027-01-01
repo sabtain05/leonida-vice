@@ -858,6 +858,8 @@ export class LeonidaEngine {
 
           a.x += bestNx * deepest * shareA;
           a.z += bestNz * deepest * shareA;
+          b.x -= bestNx * deepest * shareB;
+          b.z -= bestNz * deepest * shareB;
   }
 
   private fire(): void {
