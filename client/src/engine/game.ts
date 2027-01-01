@@ -1023,6 +1023,7 @@ export class LeonidaEngine {
       });
 
       p.x = c.x;
+      p.y = c.y;
       p.z = c.z;
       p.angle = c.angle;
 
