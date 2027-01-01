@@ -29,6 +29,8 @@ export function getGroundSlope(x: number, z: number, angle: number): { pitch: nu
   const hBack = getGroundHeight(x - sinA * 1.8, z - cosA * 1.8);
   const hRight = getGroundHeight(x - cosA * 1.0, z + sinA * 1.0);
   const hLeft = getGroundHeight(x + cosA * 1.0, z - sinA * 1.0);
+  return {
+    pitch: -Math.atan2(hFront - hBack, 3.6),
 
 export interface BuildingBox {
   x: number;
