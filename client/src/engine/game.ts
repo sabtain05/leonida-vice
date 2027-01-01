@@ -643,6 +643,8 @@ export class LeonidaEngine {
     color: number,
     life: number,
     grow: number,
+    kind: 'smoke' | 'flame' | 'debris' = 'smoke',
+    gravity = 0
     const mat = new THREE.MeshBasicMaterial({
       color,
       transparent: true,
