@@ -203,8 +203,8 @@ func buildMux(hub *Hub) *http.ServeMux {
 		hub.mu.RUnlock()
 
 		_ = json.NewEncoder(w).Encode(map[string]any{
-			"activeCount":    len(active),
-			"neonCars":       neonCount,
+			"activeCount":  len(active),
+			"neonCars":     neonCount,
 			"viceFmOnline":   radioListeners,
 			"byDistrict":     byDistrict,
 			"topSpeed": map[string]any{
