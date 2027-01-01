@@ -47,8 +47,6 @@ bash scripts/start.sh
 ### Run Polyglot Tools Individually
 ```bash
 cd engine-rust && cargo test
-
-# Go 3D telemetry, fleet & records tests
 cd server-go && go test ./...
 
 # C 3D Florida map, arch, traffic signals & seagulls generator
