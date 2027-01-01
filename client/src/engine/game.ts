@@ -1106,6 +1106,8 @@ export class LeonidaEngine {
             this.spawnParticle(hx, c.y + 1.0, hz, (Math.random() - 0.5) * 0.6, 2.1, (Math.random() - 0.5) * 0.6, 0xff5a00, 0.28, 1.4, 'flame');
           }
         }
+      }
+
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
