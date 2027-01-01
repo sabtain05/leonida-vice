@@ -478,7 +478,7 @@ mod tests {
 
     #[test]
     fn hypercar_accelerates_shifts_gears_and_triggers_backfire() {
-        let spec = chiron_spec();
+        let spec = thrax_spec();
         let mut st = base_state(258.0);
         let mut saw_pop = false;
         for _ in 0..80 {
