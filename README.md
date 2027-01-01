@@ -17,6 +17,7 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `Shift` | Nitrous Boost (in car) / Sprint (on foot) |
 | `E` / `F` | Enter / Exit nearby vehicle |
 | `Space` | Handbrake Drift & Rapid Nitro Recharge |
+| `K` | Repair damaged vehicle (`$250`) |
 | `U` | Toggle Hypercar Neon Underglow |
 | `R` | Toggle Vice FM 98.4 Synthwave Radio |
 | `H` | Honk Horn / VCPD Siren Chirp |
