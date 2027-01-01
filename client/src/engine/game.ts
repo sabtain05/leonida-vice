@@ -730,6 +730,8 @@ export class LeonidaEngine {
     }
 
     if (car.hp <= 0 && !car.wrecked) {
+      this.detonateCar(car);
+    }
   }
 
   private fire(): void {
