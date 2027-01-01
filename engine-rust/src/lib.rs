@@ -525,6 +525,8 @@ mod tests {
     fn detects_head_on_traffic_and_resolves_solid_car_crash() {
         let blocked = has_forward_traffic_obstacle(252.0, 0.0, 0.0, 252.0, 10.0, 15.5);
         assert_eq!(blocked, 1);
+        let crash = resolve_car_to_car_collision(252.0, 0.0, 0.0, 50.0, 252.0, 4.2, std::f32::consts::PI, 40.0);
+        assert_eq!(crash.collided, 1);
     }
 
     #[test]
