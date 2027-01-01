@@ -762,6 +762,8 @@ export class LeonidaEngine {
       );
     }
 
+    if (this.player.car === car) {
+      this.crashShake = 0.72;
   }
 
   private fire(): void {
