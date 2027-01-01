@@ -754,6 +754,8 @@ export class LeonidaEngine {
         Math.cos(a) * spd,
         4 + Math.random() * 10,
         Math.sin(a) * spd,
+        i % 3 === 0 ? 0xffe066 : i % 3 === 1 ? 0xff5a00 : 0x1e1e24,
+        0.65 + Math.random() * 0.55,
   }
 
   private fire(): void {
