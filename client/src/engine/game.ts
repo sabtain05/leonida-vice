@@ -772,6 +772,8 @@ export class LeonidaEngine {
       this.player.hp = Math.max(0, this.player.hp - 45);
       this.banner = { title: 'VEHICLE WRECKED', sub: 'ENGINE EXPLODED', timer: 2.6 };
       if (this.player.hp <= 0) {
+        this.gameOver = true;
+        this.paused = true;
   }
 
   private fire(): void {
