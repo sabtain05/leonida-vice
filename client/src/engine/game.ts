@@ -720,6 +720,8 @@ export class LeonidaEngine {
         hitZ,
         Math.cos(a) * spd,
         3.5 + Math.random() * 7,
+        Math.sin(a) * spd,
+        i % 2 === 0 ? car.spec.color : 0x22262e,
   }
 
   private fire(): void {
