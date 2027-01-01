@@ -722,6 +722,8 @@ export class LeonidaEngine {
         3.5 + Math.random() * 7,
         Math.sin(a) * spd,
         i % 2 === 0 ? car.spec.color : 0x22262e,
+        0.75 + Math.random() * 0.4,
+        0.1,
   }
 
   private fire(): void {
