@@ -496,6 +496,8 @@ export class LeonidaEngine {
       steerAngle: 0,
       hp: 100,
       maxHp: 100,
+      wrecked: false,
+      smokeTimer: 0,
       driver: null,
       aiTimer: 0,
       laneDir: 1
