@@ -119,6 +119,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
     bx: f32,
     bz: f32,
     look_dist: f32,
+) -> u8 {
+    let fx = a_heading.sin();
     }
 }
 
