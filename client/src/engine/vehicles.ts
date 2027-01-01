@@ -416,6 +416,8 @@ export function buildSculptedCar(
   }
   bodyGroup.add(hoodPivot);
 
+  if (spec.hasStripes) {
+    for (const sx of [-0.24, 0.24]) {
   fenderGeo.rotateX(Math.PI / 2);
   for (const fx of [-0.94, 0.94]) {
     const frontFender = new THREE.Mesh(fenderGeo, paintMat);
