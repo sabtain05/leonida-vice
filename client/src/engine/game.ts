@@ -1037,8 +1037,8 @@ export class LeonidaEngine {
         const backZ = c.z - Math.cos(c.angle) * 2.8;
         const sideX = Math.cos(c.angle) * 0.42;
         const sideZ = -Math.sin(c.angle) * 0.42;
-        this.spawnParticle(backX - sideX, 0.36, backZ - sideZ, -Math.sin(c.angle) * 5, 0.4, -Math.cos(c.angle) * 5, 0x38bdf8, 0.14, 1.8, true);
-        this.spawnParticle(backX + sideX, 0.36, backZ + sideZ, -Math.sin(c.angle) * 5, 0.4, -Math.cos(c.angle) * 5, wantsBoost ? 0xa855f7 : 0xff7b00, 0.18, 2.2, true);
+        this.spawnParticle(backX - sideX, c.y + 0.36, backZ - sideZ, -Math.sin(c.angle) * 5, 0.4, -Math.cos(c.angle) * 5, 0x38bdf8, 0.14, 1.8, 'flame');
+        this.spawnParticle(backX + sideX, c.y + 0.36, backZ + sideZ, -Math.sin(c.angle) * 5, 0.4, -Math.cos(c.angle) * 5, wantsBoost ? 0xa855f7 : 0xff7b00, 0.18, 2.2, 'flame');
       }
       p.lastGear = gear;
 
