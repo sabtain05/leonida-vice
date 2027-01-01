@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { EngineProfile } from './audio';
 import { MaterialLibrary } from './textures';
 
-export type CarStyle = 'hypercar' | 'supercar' | 'track' | 'convertible' | 'police';
+export type CarStyle = 'hypercar' | 'supercar' | 'track' | 'convertible' | 'muscle' | 'classic' | 'police';
 
 export interface CarSpec {
   id: string;
