@@ -310,6 +310,8 @@ pub extern "C" fn step_hypercar_physics(
     nitro_input: u8,
     dt: f32,
 ) -> HypercarState {
+    if state.wrecked != 0 {
+        state.speed = 0.0;
     let safe_dt = clamp_f32(dt, 0.001, 0.05);
     let prev_gear = state.gear.max(1);
     let is_drifting = drifting != 0;
