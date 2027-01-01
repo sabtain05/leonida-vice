@@ -579,6 +579,8 @@ export function buildSculptedCar(
       bodyGroup.add(pod);
     }
   } else {
+    const tailBlade = new THREE.Mesh(new THREE.BoxGeometry(1.98, 0.11, 0.12), brakeMat);
+    tailBlade.position.set(0, 0.84, -2.71);
 
   if (spec.hasWing) {
     const pylonGeo = new THREE.BoxGeometry(0.08, 0.42, 0.24);
