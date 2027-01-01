@@ -101,6 +101,8 @@ pub extern "C" fn sample_ground_height(x: f32, z: f32) -> f32 {
     if x <= BEACH_X + 2.4 {
         return 0.32;
     }
+    if x >= WATER_X + 6.0 {
+        return -0.35;
     }
 }
 
