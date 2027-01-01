@@ -50,7 +50,6 @@ cd engine-rust && cargo test
 cd server-go && go test ./...
 ./tools-c/mapgen | head -c 300
 ./tools-cpp/pathfinder --from 1,1 --to 7,4 --nitro --avoid-wrecks --time-sec 12 --json
-# C# Florida Operations Admin CLI
 cd tools-csharp && dotnet run -- summary
 ```
 
