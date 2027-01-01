@@ -519,6 +519,8 @@ export function buildSculptedCar(
     for (const ex of [-0.26, 0.26]) {
       const plenum = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.1, 0.92), engineMat);
       plenum.position.set(ex, 1.06, -1.52);
+      bodyGroup.add(plenum);
+    }
   }
 
   const splitter = new THREE.Mesh(new THREE.BoxGeometry(2.24, 0.08, 0.72), carbonMat);
