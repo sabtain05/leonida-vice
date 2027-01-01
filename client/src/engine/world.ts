@@ -27,6 +27,8 @@ export function getGroundSlope(x: number, z: number, angle: number): { pitch: nu
   const cosA = Math.cos(angle);
   const hFront = getGroundHeight(x + sinA * 1.8, z + cosA * 1.8);
   const hBack = getGroundHeight(x - sinA * 1.8, z - cosA * 1.8);
+  const hRight = getGroundHeight(x - cosA * 1.0, z + sinA * 1.0);
+  const hLeft = getGroundHeight(x + cosA * 1.0, z - sinA * 1.0);
 
 export interface BuildingBox {
   x: number;
