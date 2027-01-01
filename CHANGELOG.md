@@ -7,6 +7,8 @@ All notable changes to Leonida Vice will be documented in this file.
 ### Added
 - **10 GTA V & VI-Inspired Sculpted Vehicles (`client/src/engine/vehicles.ts`)**:
   - Expanded fleet with multi-part sculpted bodywork, dark recessed wheel arches, articulated damageable hoods, cabin interiors (seats, roll hoops, steering wheel), twin-plenum rear engine bays, LED light signatures, and `"VICE 6"` license plates: **Truffade Thrax**, **Pegassi Zentorno**, **Grotti Turismo Omaggio**, **Overflod Entity MT**, **Progen Emerus**, **Pfister Comet S2 Cabrio**, **Invetero Coquette D10**, **Bravado Gauntlet Hellfire**, **Declasse Cheetah Classic**, and **VCPD Vice Interceptor**
+- **Exact Beach & Boardwalk Terrain Elevation (`client/src/engine/world.ts`, `game.ts`)**:
+  - Added shared `getGroundHeight(x, z)` and `getGroundSlope(x, z, angle)` terrain alignment so vehicles, pedestrians, lifeguard towers, and beach umbrellas sit flush on top of the boardwalk and contoured Vice Beach sand dunes without ever sinking
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
