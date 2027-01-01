@@ -510,8 +510,8 @@ mod tests {
     }
 
     #[test]
-    fn beach_sand_detects_surface_and_applies_sand_drag() {
-        let spec = chiron_spec();
+    fn beach_sand_elevates_vehicle_flush_and_applies_sand_drag() {
+        let spec = thrax_spec();
         let mut st = base_state(290.0);
         for _ in 0..40 {
             st = step_hypercar_physics(st, spec, 1.0, 0.0, 0, 0, 0.05);
