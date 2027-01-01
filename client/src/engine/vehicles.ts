@@ -410,6 +410,8 @@ export function buildSculptedCar(
     hoodPivot.add(scoop);
   } else {
     const hoodVent = new THREE.Mesh(new THREE.BoxGeometry(0.76, 0.05, 0.36), carbonMat);
+    hoodVent.position.set(0, -0.04, 0.86);
+    hoodVent.rotation.x = 0.16;
   fenderGeo.rotateX(Math.PI / 2);
   for (const fx of [-0.94, 0.94]) {
     const frontFender = new THREE.Mesh(fenderGeo, paintMat);
