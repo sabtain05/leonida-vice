@@ -33,6 +33,7 @@ export function getGroundSlope(x: number, z: number, angle: number): { pitch: nu
     pitch: -Math.atan2(hFront - hBack, 3.6),
     roll: Math.atan2(hRight - hLeft, 2.0)
   };
+}
 
 export interface BuildingBox {
   x: number;
