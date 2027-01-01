@@ -454,6 +454,8 @@ export function buildSculptedCar(
       cBlade.position.set(fx * 1.16, 0.76, -0.28);
       bodyGroup.add(cBlade);
     }
+
+    if (spec.hasStrakes) {
     bodyGroup.add(mirrorArm, mirrorCap);
   }
 
