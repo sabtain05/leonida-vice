@@ -65,6 +65,8 @@ pub struct HypercarState {
     pub exhaust_pop: u8,
 }
 
+#[repr(C)]
+#[derive(Clone, Copy, Debug)]
 pub const BEACH_SAND_X: f32 = 278.0;
 
 #[no_mangle]
