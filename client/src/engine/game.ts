@@ -241,6 +241,7 @@ export class LeonidaEngine {
         headlightCone: built.headlightCone,
         lightBar: built.lightBar,
         x,
+        y,
         z,
         angle,
         speed: driver ? 20 : 0,
