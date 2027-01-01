@@ -760,6 +760,8 @@ export class LeonidaEngine {
         i % 3 === 2 ? 'smoke' : 'flame',
         8
       );
+    }
+
   }
 
   private fire(): void {
