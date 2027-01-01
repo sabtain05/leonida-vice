@@ -748,6 +748,8 @@ export class LeonidaEngine {
       const a = Math.random() * Math.PI * 2;
       const spd = 3 + Math.random() * 16;
       this.spawnParticle(
+        car.x,
+        car.y + 0.9,
   }
 
   private fire(): void {
