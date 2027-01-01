@@ -115,8 +115,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     hasWing: true
   },
   {
-    id: 'portofino',
-    name: 'Enus Vice Spyder',
+    id: 'hellfire',
+    name: 'Bravado Gauntlet Hellfire',
     category: 'LUXURY • DROP-TOP',
     style: 'convertible',
     color: 0xec4899,
