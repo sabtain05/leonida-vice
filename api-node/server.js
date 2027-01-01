@@ -117,6 +117,7 @@ app.post('/api/score', (req, res) => {
     missions,
     topSpeedKmh,
     wanted,
+    crashes,
     vehicle,
     district,
     nitroUsed,
