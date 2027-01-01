@@ -167,6 +167,7 @@ int main(int argc, char** argv) {
 
     if (json_mode) {
         std::cout << "{\"unit\":\"VCPD Vice Interceptor\",\"nitroMode\":" << (nitro_mode ? "true" : "false")
+                  << ",\"avoidWrecks\":" << (avoid_wrecks ? "true" : "false")
                   << ",\"distanceMeters\":" << total_meters << ",\"etaSeconds\":" << eta_sec
                   << ",\"waypoints\":[";
         for (size_t i = 0; i < route.size(); ++i) {
