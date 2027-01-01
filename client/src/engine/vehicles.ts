@@ -135,6 +135,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     color: 0xf4f6f9,
     accentColor: 0xff3b9a,
     caliperColor: 0xff3b9a,
+    maxSpeed: 95,
+    accel: 55,
   },
   {
     id: 'vcpd',
