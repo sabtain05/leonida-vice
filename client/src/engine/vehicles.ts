@@ -556,6 +556,8 @@ export function buildSculptedCar(
     new THREE.PlaneGeometry(0.56, 0.26),
     new THREE.MeshBasicMaterial({ map: getLicensePlateTexture() })
   );
+  plate.rotation.y = Math.PI;
+  plate.position.set(0, 0.58, -2.77);
   bodyGroup.add(grille);
 
   for (const hx of [-0.74, 0.74]) {
