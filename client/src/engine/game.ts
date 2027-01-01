@@ -578,6 +578,7 @@ export class LeonidaEngine {
     let best: CarRig | null = null;
     let bestD = maxDist;
     for (const c of this.cars) {
+      if (c.wrecked) continue;
       const d = Math.hypot(c.x - p.x, c.z - p.z);
       if (d < bestD) {
         bestD = d;
