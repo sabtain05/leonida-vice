@@ -740,6 +740,8 @@ export class LeonidaEngine {
     car.driver = null;
     car.hoodPivot.rotation.x = -0.68;
     car.paintMat.color.setHex(0x16161a);
+    car.underglowMesh.visible = false;
+    car.headlightCone.visible = false;
   }
 
   private fire(): void {
