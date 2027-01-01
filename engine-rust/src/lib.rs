@@ -75,6 +75,8 @@ pub struct CarCrashResult {
     pub push_z: f32,
 }
 
+pub const BEACH_X: f32 = 276.0;
+pub const WATER_X: f32 = 338.0;
 pub const BEACH_SAND_X: f32 = 278.0;
 
 #[no_mangle]
