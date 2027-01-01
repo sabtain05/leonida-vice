@@ -23,6 +23,7 @@ static double sample_ground_height(double x, double z) {
     double base = (1.0 - t) * 0.34 + sin(t * 3.1415926535) * 0.14;
     double ripple = sin(z * 0.03) * 0.04 * (1.0 - t);
     double h = base + ripple;
+    return h > 0.0 ? h : 0.0;
 }
 
 int main(void) {
