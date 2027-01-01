@@ -187,6 +187,8 @@ pub extern "C" fn resolve_car_to_car_collision(
 
     let rel_vn = (sa * a_speed - sb * b_speed) * nx + (ca * a_speed - cb * b_speed) * nz;
     let impact = if rel_vn < 0.0 { -rel_vn } else { 0.0 };
+    let dmg = if impact > 11.0 { impact * 0.52 } else { 0.0 };
+    CarCrashResult {
     }
 }
 
