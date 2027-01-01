@@ -1253,6 +1253,8 @@ export class LeonidaEngine {
           break;
         }
       }
+      if (bulletConsumed) continue;
+      for (const c of this.cars) {
     }
 
     // Update drift smoke & exhaust flame particles
