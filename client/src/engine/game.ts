@@ -1096,8 +1096,8 @@ export class LeonidaEngine {
 
       if (c.hp < 65) {
         c.smokeTimer -= dt;
-        c.angle = desired;
-        c.speed = 34 + p.wanted * 5;
+        if (c.smokeTimer <= 0) {
+          c.smokeTimer = c.wrecked ? 0.14 : c.hp < 35 ? 0.11 : 0.22;
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
