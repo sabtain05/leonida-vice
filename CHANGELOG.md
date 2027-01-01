@@ -11,6 +11,8 @@ All notable changes to Leonida Vice will be documented in this file.
   - Added shared `getGroundHeight(x, z)` and `getGroundSlope(x, z, angle)` terrain alignment so vehicles, pedestrians, lifeguard towers, and beach umbrellas sit flush on top of the boardwalk and contoured Vice Beach sand dunes without ever sinking
 - **Traffic Head-On Avoidance, Solid Car-to-Car Collisions & Crash System (`client/src/engine/game.ts`, `types.ts`, `App.tsx`)**:
   - Added forward & head-on obstacle detection so oncoming NPC traffic brakes to a full stop instead of passing through other cars
+  - Added oriented dual-sphere solid vehicle-to-vehicle collision separation and momentum deflection
+  - Added full crash damage mechanics: impact sparks, flying paint/metal debris, camera shock, progressive hood bend, engine smoke (<65% HP), hood fire embers (<35% HP), fiery explosions & charred wrecks at 0% HP, HUD `BODY` integrity bar, crash counter, and quick `$250` repair (`K`)
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
