@@ -745,7 +745,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     }
   }
 
-  // Ocean Drive illuminated "WELCOME TO LEONIDA" landmark arch
   const archGroup = new THREE.Group();
   const archPillarMat = new THREE.MeshStandardMaterial({ color: 0xeae2d6, roughness: 0.45, metalness: 0.18 });
   const archCyanMat = new THREE.MeshStandardMaterial({ color: 0x22d3ee, emissive: new THREE.Color(0x22d3ee), emissiveIntensity: 1.8 });
