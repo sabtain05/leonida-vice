@@ -866,6 +866,8 @@ export class LeonidaEngine {
           const bvx = sinB * b.speed;
           const bvz = cosB * b.speed;
           const relVn = (avx - bvx) * bestNx + (avz - bvz) * bestNz;
+
+          if (relVn < 0) {
   }
 
   private fire(): void {
