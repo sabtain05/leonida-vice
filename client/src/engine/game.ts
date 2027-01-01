@@ -822,6 +822,8 @@ export class LeonidaEngine {
         const cosB = Math.cos(b.angle);
 
         let deepest = 0;
+        let bestNx = 0;
+        let bestNz = 0;
   }
 
   private fire(): void {
