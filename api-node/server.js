@@ -10,8 +10,8 @@ const DATA_FILE = path.resolve(process.cwd(), 'leaderboard.json');
 const HYPERCARS = [
   { id: 'thrax', name: 'Truffade Thrax', category: 'HYPERCAR • W16', topSpeedKmh: 373, nitroTopKmh: 477, accel: 64, style: 'hypercar', color: '#0b4fd6', neonColor: '#38bdf8' },
   { id: 'zentorno', name: 'Pegassi Zentorno', category: 'HYPERCAR • V12', topSpeedKmh: 366, nitroTopKmh: 468, accel: 63, style: 'track', color: '#1e222b', neonColor: '#ff5a00' },
-  { id: 'jesko', name: 'Overflod Jesko Absolut', category: 'MEGACAR • V8 TT', topSpeedKmh: 386, nitroTopKmh: 494, accel: 66, style: 'hypercar', color: '#d8e0eb', neonColor: '#f59e0b' },
-  { id: 'sf90', name: 'Grotti SF90 Stradale', category: 'SUPERCAR • HYBRID V8', topSpeedKmh: 338, nitroTopKmh: 432, accel: 58, style: 'supercar', color: '#dc1428', neonColor: '#facc15' },
+  { id: 'omaggio', name: 'Grotti Turismo Omaggio', category: 'SUPERCAR • V8 TT', topSpeedKmh: 348, nitroTopKmh: 446, accel: 60, style: 'supercar', color: '#dc1428', neonColor: '#facc15' },
+  { id: 'entitymt', name: 'Overflod Entity MT', category: 'MEGACAR • V8 TT', topSpeedKmh: 386, nitroTopKmh: 494, accel: 66, style: 'hypercar', color: '#dbe3ee', neonColor: '#f59e0b' },
   { id: 'p1gtr', name: 'Progen P1 GTR', category: 'HYPERCAR • TRACK', topSpeedKmh: 352, nitroTopKmh: 450, accel: 60, style: 'track', color: '#10b981', neonColor: '#f97316' },
   { id: 'gt3rs', name: 'Pfister Comet GT3 RS', category: 'SUPERCAR • FLAT-6', topSpeedKmh: 324, nitroTopKmh: 415, accel: 56, style: 'track', color: '#facc15', neonColor: '#ef4444' },
   { id: 'portofino', name: 'Enus Vice Spyder', category: 'LUXURY • DROP-TOP', topSpeedKmh: 304, nitroTopKmh: 389, accel: 50, style: 'convertible', color: '#ec4899', neonColor: '#ef4444' },
