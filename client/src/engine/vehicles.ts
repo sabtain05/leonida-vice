@@ -96,6 +96,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     style: 'convertible',
     color: 0x2dd4bf,
     accentColor: 0xe7d3b8,
+    caliperColor: 0xef4444,
+    maxSpeed: 94,
     color: 0xfacc15,
     accentColor: 0x111827,
     caliperColor: 0xef4444,
