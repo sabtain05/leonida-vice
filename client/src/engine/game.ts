@@ -870,6 +870,8 @@ export class LeonidaEngine {
           if (relVn < 0) {
             const impactSpeed = -relVn;
             const hitY = getGroundHeight(hitX, hitZ);
+
+            if (impactSpeed > 11) {
   }
 
   private fire(): void {
