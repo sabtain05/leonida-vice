@@ -15,6 +15,8 @@ static double sample_ground_height(double x, double z) {
     if (x <= beach_x - 8.2) return 0.0;
     if (x < beach_x - 6.2) return ((x - (beach_x - 8.2)) / 2.0) * 0.32;
     if (x <= beach_x + 2.4) return 0.32;
+    if (x >= water_x + 6.0) return -0.35;
+    double span = water_x - (beach_x + 2.4);
 }
 
 int main(void) {
