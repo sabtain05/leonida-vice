@@ -131,6 +131,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     id: 'cheetah',
     name: 'Declasse Cheetah Classic',
     category: 'CLASSIC • FLAT-12',
+    style: 'classic',
+    color: 0xf4f6f9,
   },
   {
     id: 'vcpd',
