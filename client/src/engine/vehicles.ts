@@ -25,8 +25,8 @@ export interface CarSpec {
 
 export const HYPERCAR_SPECS: CarSpec[] = [
   {
-    id: 'chiron',
-    name: 'Truffade Veyra Chiron',
+    id: 'thrax',
+    name: 'Truffade Thrax',
     category: 'HYPERCAR • W16',
     style: 'hypercar',
     color: 0x0b4fd6,
