@@ -126,7 +126,8 @@ int main(void) {
     printf("\"landmarks\":{\"welcomeArch\":{\"text\":\"WELCOME TO LEONIDA\",\"x\":252,\"z\":56,\"height\":11.55,\"neonTrim\":\"#ff3b9a\"},\"lifeguardTowers\":[");
     for (int i = 0; i < 4; i++) {
         if (i > 0) printf(",");
-        printf("{\"x\":%d,\"z\":%d}", beach_x + 34, -210 + i * 140);
+        int tz = -210 + i * 140;
+        printf("{\"x\":%d,\"y\":%.3f,\"z\":%d}", beach_x + 34, sample_ground_height(beach_x + 34.0, (double)tz), tz);
     }
     printf("],\"pier\":{\"x\":%d,\"z\":65,\"length\":68},\"yachts\":[", water_x + 26);
     const int yacht_coords[4][2] = {{412, -40}, {434, 42}, {406, 128}, {453, -155}};
