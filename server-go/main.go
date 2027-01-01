@@ -116,6 +116,8 @@ func (h *Hub) record(t Telemetry) Telemetry {
 	if t.NitroActive {
 		h.nitroActivations++
 	}
+	if existed {
+	}
 	h.mu.Unlock()
 	return t
 }
