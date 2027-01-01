@@ -471,7 +471,7 @@ export class LeonidaEngine {
     const idx = Math.floor(Math.random() * 9);
     const spec = HYPERCAR_SPECS[idx];
     const built = buildSculptedCar(this.scene, spec, this.mats);
-    const sx = Math.min(BEACH_X - 8, p.x + Math.sin(p.angle) * 5.2 + Math.cos(p.angle) * 2.2);
+    const sx = Math.min(WATER_X - 8, p.x + Math.sin(p.angle) * 5.2 + Math.cos(p.angle) * 2.2);
     const sz = p.z + Math.cos(p.angle) * 5.2 - Math.sin(p.angle) * 2.2;
     built.mesh.position.set(sx, 0, sz);
     built.mesh.rotation.y = p.angle;
