@@ -125,6 +125,8 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		}
 	} else {
 		h.totalCrashes += t.Crashes
+		if t.VehicleWrecked {
+			h.totalWrecks++
 	}
 	h.mu.Unlock()
 	return t
