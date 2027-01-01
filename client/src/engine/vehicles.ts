@@ -251,8 +251,8 @@ function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
   if (style === 'muscle') {
     s.moveTo(-1.72, 0.96);
-  s.lineTo(1.22, 0.9);
-  s.quadraticCurveTo(0.54, roofY + 0.03, -0.28, roofY);
+    s.lineTo(0.82, 0.96);
+    s.lineTo(0.28, 1.46);
   s.quadraticCurveTo(-1.18, roofY - 0.1, -1.82, 0.9);
   s.closePath();
   return s;
