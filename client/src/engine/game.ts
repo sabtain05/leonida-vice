@@ -489,6 +489,7 @@ export class LeonidaEngine {
       headlightCone: built.headlightCone,
       lightBar: built.lightBar,
       x: sx,
+      y: sy,
       z: sz,
       angle: p.angle,
       speed: 0,
