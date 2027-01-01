@@ -418,6 +418,8 @@ export function buildSculptedCar(
 
   if (spec.hasStripes) {
     for (const sx of [-0.24, 0.24]) {
+      const stripe = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.03, 4.9), accentMat);
+      stripe.position.set(sx, 1.04, 0);
   fenderGeo.rotateX(Math.PI / 2);
   for (const fx of [-0.94, 0.94]) {
     const frontFender = new THREE.Mesh(fenderGeo, paintMat);
