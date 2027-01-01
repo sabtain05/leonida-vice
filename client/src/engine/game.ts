@@ -1165,6 +1165,8 @@ export class LeonidaEngine {
       c.y = getGroundHeight(c.x, c.z);
       c.mesh.position.set(c.x, c.y, c.z);
       c.mesh.rotation.y = c.angle;
+      if (c === p.car) {
+        p.x = c.x;
     for (const pd of this.peds) {
       if (pd.fleeTimer > 0) {
         pd.fleeTimer -= dt;
