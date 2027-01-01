@@ -1242,6 +1242,7 @@ export class LeonidaEngine {
           pd.hp -= b.dmg;
           this.scene.remove(b.mesh);
           this.bullets.splice(i, 1);
+          bulletConsumed = true;
           if (pd.hp <= 0) {
             this.scene.remove(pd.rig.root);
             this.peds.splice(j, 1);
