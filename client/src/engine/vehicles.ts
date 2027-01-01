@@ -485,7 +485,8 @@ export function buildSculptedCar(
       const seat = new THREE.Mesh(new THREE.BoxGeometry(0.52, 0.68, 0.48), leatherMat);
       seat.position.set(sx, 1.06, -0.45);
       seat.rotation.x = -0.18;
-      bodyGroup.add(seat);
+      const rollHoop = new THREE.Mesh(new THREE.TorusGeometry(0.18, 0.03, 6, 12, Math.PI), chromeMat);
+      rollHoop.position.set(sx, 1.32, -0.78);
     }
     const dash = new THREE.Mesh(new THREE.BoxGeometry(1.64, 0.22, 0.44), carbonMat);
     dash.position.set(0, 0.98, 0.52);
