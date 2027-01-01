@@ -1120,6 +1120,8 @@ export class LeonidaEngine {
         c.speed *= Math.pow(0.08, dt);
         c.x = Math.max(-335, Math.min(WATER_X - 4, c.x + Math.sin(c.angle) * c.speed * dt));
         c.z = Math.max(-335, Math.min(335, c.z + Math.cos(c.angle) * c.speed * dt));
+        this.resolveBuildings(c, 2.4);
+        c.y = getGroundHeight(c.x, c.z);
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
