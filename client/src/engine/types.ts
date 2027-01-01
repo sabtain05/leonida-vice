@@ -17,6 +17,8 @@ export interface HudSnapshot {
   gear: string;
   vehicleName: string;
   vehicleCategory: string;
+  vehicleHpPct: number;
+  vehicleWrecked: boolean;
   nearbyVehicle: string | null;
   cameraLabel: string;
   timeLabel: string;
