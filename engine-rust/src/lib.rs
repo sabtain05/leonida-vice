@@ -129,6 +129,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
         let lateral = (dx * fz - dz * fx).abs();
         if lateral < 3.1 {
             return 1;
+        }
+    }
     }
 }
 
