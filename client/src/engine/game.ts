@@ -660,6 +660,8 @@ export class LeonidaEngine {
     this.scene.add(m);
     this.particles.push({ mesh: m, vx, vy, vz, gravity, life, maxLife: life, grow, baseOpacity });
   }
+
+  private applyCarCrash(car: CarRig, impactSpeed: number, hitX: number, hitY: number, hitZ: number): void {
   }
 
   private fire(): void {
