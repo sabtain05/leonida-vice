@@ -244,7 +244,7 @@ export class LeonidaEngine {
         y,
         z,
         angle,
-        speed: driver ? 20 : 0,
+        speed: driver ? 18 : 0,
         steerAngle: 0,
         hp: 180,
         driver,
