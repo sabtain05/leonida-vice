@@ -790,6 +790,8 @@ export class LeonidaEngine {
         const lateral = Math.abs(dx * fz - dz * fx);
         if (lateral < 3.1) {
           return true;
+        }
+      }
   }
 
   private fire(): void {
