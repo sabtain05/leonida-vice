@@ -141,6 +141,7 @@ async Task ShowRecordsAsync()
         Console.WriteLine($"  Top Speed:     {rec.TopSpeedKmh} KM/H ({rec.TopDriver} — {rec.TopVehicle})");
         Console.WriteLine($"  Longest Drift: {rec.LongestDriftSec:F1}s ({rec.DriftChampion})");
         Console.WriteLine($"  Nitro Boosts:  {rec.NitroActivations}");
+        Console.WriteLine($"  Total Crashes: {rec.TotalCrashes} (Wrecks: {rec.TotalWrecks})");
     }
     catch (Exception ex)
     {
