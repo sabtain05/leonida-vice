@@ -804,6 +804,8 @@ export class LeonidaEngine {
     return false;
   }
 
+  private resolveCarToCarCollisions(): void {
+    const n = this.cars.length;
   }
 
   private fire(): void {
