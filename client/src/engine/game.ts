@@ -1167,6 +1167,8 @@ export class LeonidaEngine {
       c.mesh.rotation.y = c.angle;
       if (c === p.car) {
         p.x = c.x;
+        p.y = c.y;
+        p.z = c.z;
     for (const pd of this.peds) {
       if (pd.fleeTimer > 0) {
         pd.fleeTimer -= dt;
