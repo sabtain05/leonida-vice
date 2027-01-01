@@ -184,6 +184,8 @@ pub extern "C" fn resolve_car_to_car_collision(
             push_z: 0.0,
         };
     }
+
+    }
 }
 
 #[no_mangle]
