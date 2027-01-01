@@ -225,7 +225,8 @@ export class LeonidaEngine {
     ) => {
       const spec = HYPERCAR_SPECS[specIdx % HYPERCAR_SPECS.length];
       const built = buildSculptedCar(this.scene, spec, this.mats);
-      built.mesh.position.set(x, 0, z);
+      const y = getGroundHeight(x, z);
+      built.mesh.position.set(x, y, z);
       built.mesh.rotation.y = angle;
       this.cars.push({
         spec,
