@@ -694,6 +694,8 @@ export class LeonidaEngine {
     const sparkCount = Math.min(14, Math.max(4, Math.floor(impactSpeed / 7)));
     for (let i = 0; i < sparkCount; i++) {
       const a = Math.random() * Math.PI * 2;
+      const spd = 4 + Math.random() * 14 * intensity;
+      this.spawnParticle(
   }
 
   private fire(): void {
