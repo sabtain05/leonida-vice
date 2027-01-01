@@ -79,8 +79,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'emerus',
     name: 'Progen Emerus',
-    id: 'p1gtr',
-    name: 'Progen P1 GTR',
     category: 'HYPERCAR • TRACK',
     style: 'track',
     color: 0x10b981,
