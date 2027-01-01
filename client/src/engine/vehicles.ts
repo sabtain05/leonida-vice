@@ -404,6 +404,8 @@ export function buildSculptedCar(
   hoodPanel.position.set(0, -0.05, 0.68);
   hoodPanel.rotation.x = spec.style === 'muscle' ? 0.06 : 0.16;
   hoodPivot.add(hoodPanel);
+  if (spec.style === 'muscle') {
+    const scoop = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.16, 0.85), carbonMat);
   fenderGeo.rotateX(Math.PI / 2);
   for (const fx of [-0.94, 0.94]) {
     const frontFender = new THREE.Mesh(fenderGeo, paintMat);
