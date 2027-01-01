@@ -708,6 +708,8 @@ export class LeonidaEngine {
         'flame',
         16
       );
+    }
+
   }
 
   private fire(): void {
