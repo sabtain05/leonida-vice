@@ -700,6 +700,8 @@ export class LeonidaEngine {
         hitY + 0.65,
         hitZ,
         Math.cos(a) * spd,
+        2.5 + Math.random() * 6,
+        Math.sin(a) * spd,
   }
 
   private fire(): void {
