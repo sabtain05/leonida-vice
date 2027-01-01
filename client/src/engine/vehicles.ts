@@ -56,6 +56,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     name: 'Grotti Turismo Omaggio',
     category: 'SUPERCAR • V8 TT',
     style: 'supercar',
+    color: 0xdc1428,
+    accentColor: 0x111318,
     category: 'MEGACAR • V8 TT',
     style: 'hypercar',
     color: 0xd8e0eb,
