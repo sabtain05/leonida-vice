@@ -79,8 +79,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'emerus',
     name: 'Progen Emerus',
-    category: 'SUPERCAR • HYBRID V8',
-    style: 'supercar',
     color: 0xdc1428,
     accentColor: 0x111318,
     caliperColor: 0xfacc15,
