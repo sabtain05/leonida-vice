@@ -780,6 +780,8 @@ export class LeonidaEngine {
 
   private hasObstacleAhead(car: CarRig, lookDist: number): boolean {
     const fx = Math.sin(car.angle);
+    const fz = Math.cos(car.angle);
+    for (const other of this.cars) {
   }
 
   private fire(): void {
