@@ -742,6 +742,8 @@ export class LeonidaEngine {
     car.paintMat.color.setHex(0x16161a);
     car.underglowMesh.visible = false;
     car.headlightCone.visible = false;
+    this.audio.playExplosion();
+
   }
 
   private fire(): void {
