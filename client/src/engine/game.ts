@@ -860,6 +860,8 @@ export class LeonidaEngine {
           a.z += bestNz * deepest * shareA;
           b.x -= bestNx * deepest * shareB;
           b.z -= bestNz * deepest * shareB;
+
+          const avx = sinA * a.speed;
   }
 
   private fire(): void {
