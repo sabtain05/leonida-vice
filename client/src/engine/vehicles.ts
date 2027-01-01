@@ -212,6 +212,8 @@ function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
   if (style === 'muscle') {
     s.moveTo(-2.62, 0.34);
+    s.lineTo(2.58, 0.34);
+    s.lineTo(2.68, 0.72);
 
   s.moveTo(-2.58, 0.3);
   s.lineTo(2.48, 0.3);
