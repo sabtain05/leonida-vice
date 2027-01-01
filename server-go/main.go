@@ -102,6 +102,7 @@ func (h *Hub) record(t Telemetry) Telemetry {
 	t.Updated = time.Now().UnixMilli()
 
 	h.mu.Lock()
+	prev, existed := h.players[t.Player]
 	h.players[t.Player] = t
 	if t.SpeedKmh > h.topSpeedKmh {
 		h.topSpeedKmh = t.SpeedKmh
