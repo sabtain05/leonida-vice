@@ -678,6 +678,8 @@ export class LeonidaEngine {
         const riderDmg = Math.round((impactSpeed - 40) * 0.25);
         if (this.player.armor > 0) {
           this.player.armor = Math.max(0, this.player.armor - riderDmg);
+        } else {
+          this.player.hp = Math.max(1, this.player.hp - riderDmg);
   }
 
   private fire(): void {
