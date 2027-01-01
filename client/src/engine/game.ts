@@ -1122,6 +1122,8 @@ export class LeonidaEngine {
         c.z = Math.max(-335, Math.min(335, c.z + Math.cos(c.angle) * c.speed * dt));
         this.resolveBuildings(c, 2.4);
         c.y = getGroundHeight(c.x, c.z);
+        const slope = getGroundSlope(c.x, c.z, c.angle);
+        c.bodyGroup.rotation.x = slope.pitch;
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
