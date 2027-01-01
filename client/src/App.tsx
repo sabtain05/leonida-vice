@@ -122,6 +122,8 @@ export default function App() {
                   <div style={{ height: '100%', width: `${hud.nitroPct}%`, background: hud.nitroActive ? 'linear-gradient(90deg,#22d3ee,#a855f7)' : '#38bdf8', transition: 'width 60ms linear' }} />
                 </div>
               </div>
+              {driving && (
+                <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
               <div style={{ fontSize: 12, color: '#f8fafc', fontWeight: 800 }}>{hud.vehicleName}</div>
               <div style={{ fontSize: 10, color: '#f472b6', fontWeight: 700, letterSpacing: '0.07em' }}>{hud.vehicleCategory}</div>
             </div>
