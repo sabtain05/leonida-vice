@@ -645,6 +645,8 @@ export class LeonidaEngine {
     grow: number,
     kind: 'smoke' | 'flame' | 'debris' = 'smoke',
     gravity = 0
+  ): void {
+    if (this.particles.length > 140) return;
     const mat = new THREE.MeshBasicMaterial({
       color,
       transparent: true,
