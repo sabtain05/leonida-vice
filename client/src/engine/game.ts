@@ -804,6 +804,8 @@ export class LeonidaEngine {
     return false;
   }
 
+  }
+
   private fire(): void {
     const p = this.player;
     if (p.fireCd > 0) return;
