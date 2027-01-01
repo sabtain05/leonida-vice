@@ -832,6 +832,8 @@ export class LeonidaEngine {
           const az = a.z + cosA * oa;
           for (const ob of offsets) {
             const bx = b.x + sinB * ob;
+            const bz = b.z + cosB * ob;
+            const dx = ax - bx;
   }
 
   private fire(): void {
