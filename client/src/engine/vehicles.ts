@@ -448,8 +448,8 @@ export function buildSculptedCar(
     intake.position.set(fx * 1.11, 0.64, -0.26);
     bodyGroup.add(intake);
 
-    const mirrorArm = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.045, 0.06), carbonMat);
-    mirrorArm.position.set(fx * 1.06, 0.98, 0.65);
+    if (spec.hasCLine) {
+      const cBlade = new THREE.Mesh(new THREE.TorusGeometry(0.46, 0.045, 6, 14, Math.PI * 1.15), accentMat);
     const mirrorCap = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.1, 0.15), paintMat);
     mirrorCap.position.set(fx * 1.18, 1.02, 0.62);
     bodyGroup.add(mirrorArm, mirrorCap);
