@@ -282,7 +282,6 @@ export class LeonidaEngine {
       }
     }
 
-    // Living Florida pedestrians: boardwalk joggers, beachgoers, downtown locals & VCPD
     for (let i = 0; i < 42; i++) {
       const isCop = i % 10 === 0;
       const isBeach = !isCop && i % 3 === 0;
