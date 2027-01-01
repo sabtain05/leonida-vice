@@ -856,6 +856,8 @@ export class LeonidaEngine {
           const shareA = aStatic ? 0 : bStatic ? 1 : 0.5;
           const shareB = bStatic ? 0 : aStatic ? 1 : 0.5;
 
+          a.x += bestNx * deepest * shareA;
+          a.z += bestNz * deepest * shareA;
   }
 
   private fire(): void {
