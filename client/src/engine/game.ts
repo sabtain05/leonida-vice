@@ -455,6 +455,8 @@ export class LeonidaEngine {
       this.banner = { title: 'INSUFFICIENT CASH', sub: 'REPAIR COSTS $250', timer: 1.6 };
       return;
     }
+    p.cash -= 250;
+    p.car.hp = p.car.maxHp;
   public summonHypercar(): void {
     const p = this.player;
     const idx = Math.floor(Math.random() * 6);
