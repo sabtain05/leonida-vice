@@ -9,6 +9,8 @@ static double next_rand(void) {
     return (double)(lcg_state - 1u) / 2147483646.0;
 }
 
+static double sample_ground_height(double x, double z) {
+    const double beach_x = 276.0;
 }
 
 int main(void) {
