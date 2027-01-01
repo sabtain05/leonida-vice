@@ -179,6 +179,8 @@ pub extern "C" fn resolve_car_to_car_collision(
         return CarCrashResult {
             collided: 0,
             impact_speed: 0.0,
+            damage: 0.0,
+            push_x: 0.0,
     }
 }
 
