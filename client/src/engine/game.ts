@@ -818,6 +818,8 @@ export class LeonidaEngine {
       for (let j = i + 1; j < n; j++) {
         const b = this.cars[j];
         if (Math.abs(a.x - b.x) > 6.2 || Math.abs(a.z - b.z) > 6.2) continue;
+        const sinB = Math.sin(b.angle);
+        const cosB = Math.cos(b.angle);
   }
 
   private fire(): void {
