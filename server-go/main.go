@@ -228,6 +228,8 @@ func buildMux(hub *Hub) *http.ServeMux {
 			"longestDriftSec":  hub.bestDriftSec,
 			"driftChampion":    hub.bestDriftUser,
 			"nitroActivations": hub.nitroActivations,
+			"totalCrashes":     hub.totalCrashes,
+			"totalWrecks":      hub.totalWrecks,
 		})
 	}))
 
