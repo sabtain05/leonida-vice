@@ -1161,6 +1161,8 @@ export class LeonidaEngine {
 
     this.resolveCarToCarCollisions();
 
+    for (const c of this.cars) {
+      c.y = getGroundHeight(c.x, c.z);
     for (const pd of this.peds) {
       if (pd.fleeTimer > 0) {
         pd.fleeTimer -= dt;
