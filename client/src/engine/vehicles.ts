@@ -125,6 +125,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     maxSpeed: 96,
     accel: 61,
     profile: 'v8',
+    hasStripes: true
+  },
   },
   {
     id: 'vcpd',
