@@ -79,8 +79,6 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'emerus',
     name: 'Progen Emerus',
-    accel: 58,
-    profile: 'v10'
   },
   {
     id: 'p1gtr',
