@@ -523,6 +523,8 @@ mod tests {
 
     #[test]
     fn detects_head_on_traffic_and_resolves_solid_car_crash() {
+        let blocked = has_forward_traffic_obstacle(252.0, 0.0, 0.0, 252.0, 10.0, 15.5);
+        assert_eq!(blocked, 1);
     }
 
     #[test]
