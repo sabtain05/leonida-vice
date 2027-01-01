@@ -210,8 +210,8 @@ function getLicensePlateTexture(): THREE.CanvasTexture {
 
 function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
-  const noseLow = style === 'hypercar' || style === 'track' ? 0.54 : 0.64;
-  const deckY = style === 'convertible' ? 0.94 : 0.96;
+  if (style === 'muscle') {
+    s.moveTo(-2.62, 0.34);
 
   s.moveTo(-2.58, 0.3);
   s.lineTo(2.48, 0.3);
