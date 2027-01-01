@@ -398,7 +398,8 @@ export function buildSculptedCar(
   mainBody.receiveShadow = true;
   bodyGroup.add(mainBody);
 
-  const fenderGeo = new THREE.CapsuleGeometry(0.35, 0.72, 6, 10);
+  const hoodPivot = new THREE.Group();
+  hoodPivot.position.set(0, 0.92, 0.98);
   fenderGeo.rotateX(Math.PI / 2);
   for (const fx of [-0.94, 0.94]) {
     const frontFender = new THREE.Mesh(fenderGeo, paintMat);
