@@ -167,6 +167,8 @@ pub extern "C" fn resolve_car_to_car_collision(
                 let d = if d2 > 0.0001 { d2.sqrt() } else { 0.001 };
                 let overlap = min_dist - d;
                 if overlap > deepest {
+                    deepest = overlap;
+                    nx = dx / d;
     }
 }
 
