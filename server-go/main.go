@@ -192,6 +192,8 @@ func buildMux(hub *Hub) *http.ServeMux {
 			if p.RadioOn {
 				radioListeners++
 			}
+			if p.VehicleWrecked {
+			}
 		}
 		hub.mu.RLock()
 		recSpeed := hub.topSpeedKmh
