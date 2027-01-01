@@ -95,6 +95,8 @@ export class LeonidaEngine {
   private hudEmitAccum = 0;
   private underglowOn = true;
   private topSpeedKmh = 0;
+  private crashCount = 0;
+  private crashShake = 0;
   private lastDistrict = 'OCEAN DRIVE';
   private wasBoosting = false;
 
