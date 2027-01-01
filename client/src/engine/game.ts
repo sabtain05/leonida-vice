@@ -267,7 +267,6 @@ export class LeonidaEngine {
     spawnCar(8, 246, -28, Math.PI, null);
     spawnCar(9, 168, 6, Math.PI * 0.5, 'cop');
 
-    // Active Florida traffic cruising along avenues
     for (let i = 0; i < 16; i++) {
       const roadIdx = (i % 7) - 3;
       const isVertical = i % 2 === 0;
