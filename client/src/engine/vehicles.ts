@@ -170,6 +170,7 @@ export interface CarRig {
   headlightCone: THREE.Group;
   lightBar?: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial];
   x: number;
+  y: number;
   z: number;
   angle: number;
   speed: number;
