@@ -517,7 +517,8 @@ export function buildSculptedCar(
 
     const engineMat = new THREE.MeshStandardMaterial({ color: 0xb91c1c, metalness: 0.72, roughness: 0.24 });
     for (const ex of [-0.26, 0.26]) {
-    bodyGroup.add(engineBay);
+      const plenum = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.1, 0.92), engineMat);
+      plenum.position.set(ex, 1.06, -1.52);
   }
 
   const splitter = new THREE.Mesh(new THREE.BoxGeometry(2.24, 0.08, 0.72), carbonMat);
