@@ -176,6 +176,8 @@ export interface CarRig {
   speed: number;
   steerAngle: number;
   hp: number;
+  maxHp: number;
+  wrecked: boolean;
   driver: 'player' | 'npc' | 'cop' | null;
   aiTimer: number;
   laneDir: number;
