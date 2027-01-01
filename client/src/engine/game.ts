@@ -1140,7 +1140,6 @@ export class LeonidaEngine {
       } else {
         c.speed += (18 - c.speed) * Math.min(1, 2.8 * dt);
         c.brakeMat.emissiveIntensity = 1.4;
-        c.brakeMat.emissiveIntensity = c.speed === 0 ? 3.8 : 1.4;
       }
 
       c.x += Math.sin(c.angle) * c.speed * dt;
