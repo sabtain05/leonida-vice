@@ -39,8 +39,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     hasCLine: true
   },
   {
-    id: 'revuelto',
-    name: 'Pegassi Revuelto SVJ',
+    id: 'zentorno',
+    name: 'Pegassi Zentorno',
     category: 'HYPERCAR • V12',
     style: 'track',
     color: 0xff5a00,
