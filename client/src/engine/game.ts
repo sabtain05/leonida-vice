@@ -824,6 +824,8 @@ export class LeonidaEngine {
         let deepest = 0;
         let bestNx = 0;
         let bestNz = 0;
+        let hitX = 0;
+        let hitZ = 0;
   }
 
   private fire(): void {
