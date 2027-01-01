@@ -505,7 +505,7 @@ export function buildSculptedCar(
       bevelSize: 0.09,
       bevelThickness: 0.09
     });
-    canopyGeo.translate(0, 0, -0.72);
+    canopyGeo.translate(0, 0, -0.73);
     canopyGeo.rotateY(-Math.PI / 2);
     const canopy = new THREE.Mesh(canopyGeo, glassMat);
     bodyGroup.add(canopy);
