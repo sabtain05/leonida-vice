@@ -7,7 +7,7 @@ var command = args.Length > 0 ? args[0].ToLowerInvariant() : "summary";
 using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(5) };
 
 Console.WriteLine("================================================");
-Console.WriteLine("   LEONIDA VICE — FLORIDA 3D OPERATIONS CLI v3");
+Console.WriteLine("   LEONIDA VICE — FLORIDA 3D OPERATIONS CLI v4");
 Console.WriteLine("================================================");
 
 switch (command)
