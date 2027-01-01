@@ -73,7 +73,7 @@ async Task ShowHypercarsAsync()
     try
     {
         var data = await http.GetFromJsonAsync<HypercarCatalogResponse>($"{apiBase}/api/hypercars");
-        Console.WriteLine($"--- FLORIDA EXOTIC HYPERCAR CATALOG ({data?.Count ?? 0}) ---");
+        Console.WriteLine($"--- FLORIDA GTA V & VI EXOTIC CATALOG ({data?.Count ?? 0}) ---");
         if (data?.Hypercars == null) return;
         foreach (var c in data.Hypercars)
         {
