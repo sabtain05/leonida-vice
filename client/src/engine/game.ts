@@ -836,6 +836,8 @@ export class LeonidaEngine {
             const dx = ax - bx;
             const dz = az - bz;
             const d2 = dx * dx + dz * dz;
+            if (d2 < minDist * minDist) {
+              const d = d2 > 0.0001 ? Math.sqrt(d2) : 0.001;
   }
 
   private fire(): void {
