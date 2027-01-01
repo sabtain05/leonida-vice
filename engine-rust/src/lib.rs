@@ -382,6 +382,7 @@ pub extern "C" fn step_hypercar_physics(
 
     state.x = clamp_f32(state.x + state.heading.sin() * state.speed * safe_dt, -335.0, 334.0);
     state.z = clamp_f32(state.z + state.heading.cos() * state.speed * safe_dt, -335.0, 335.0);
+    state.y = sample_ground_height(state.x, state.z);
 
     let speed_norm = clamp_f32(state.speed.abs() / 48.0, 0.0, 1.0);
     let target_roll = -steer_input * speed_norm * if is_drifting { 0.085 } else { 0.048 };
