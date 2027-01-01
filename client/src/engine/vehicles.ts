@@ -588,7 +588,7 @@ export function buildSculptedCar(
     const pylonGeo = new THREE.BoxGeometry(0.08, 0.44, 0.24);
     for (const px of [-0.6, 0.6]) {
       const pylon = new THREE.Mesh(pylonGeo, carbonMat);
-      pylon.position.set(px, 1.12, -2.35);
+      pylon.position.set(px, 1.13, -2.37);
       pylon.rotation.x = 0.22;
       bodyGroup.add(pylon);
     }
