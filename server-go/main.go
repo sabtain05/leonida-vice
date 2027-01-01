@@ -205,8 +205,8 @@ func buildMux(hub *Hub) *http.ServeMux {
 		_ = json.NewEncoder(w).Encode(map[string]any{
 			"activeCount":  len(active),
 			"neonCars":     neonCount,
-			"viceFmOnline":   radioListeners,
-			"byDistrict":     byDistrict,
+			"viceFmOnline": radioListeners,
+			"wreckedCars":  wreckedCount,
 			"topSpeed": map[string]any{
 				"kmh":     recSpeed,
 				"driver":  recDriver,
