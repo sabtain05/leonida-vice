@@ -22,6 +22,8 @@ export function getGroundHeight(x: number, z: number): number {
   return Math.max(0, base + ripple);
 }
 
+export function getGroundSlope(x: number, z: number, angle: number): { pitch: number; roll: number } {
+
 export interface BuildingBox {
   x: number;
   z: number;
