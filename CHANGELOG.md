@@ -4,6 +4,8 @@ All notable changes to Leonida Vice will be documented in this file.
 
 ## [01-01-2027] — GTA V & VI Exotic Fleet, Exact Beach Elevation, Traffic Braking & Crash System (v4.0)
 
+### Added
+
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
 ### Added
