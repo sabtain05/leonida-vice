@@ -139,6 +139,8 @@ pub extern "C" fn resolve_car_to_car_collision(
     ax: f32,
     az: f32,
     a_heading: f32,
+    a_speed: f32,
+    bx: f32,
     }
 }
 
