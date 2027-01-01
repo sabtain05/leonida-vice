@@ -610,6 +610,8 @@ export function buildSculptedCar(
       const upright = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.56, 0.12), barMat);
       upright.position.set(bx, 0.58, 2.82);
       bodyGroup.add(upright);
+    }
+    const crossTop = new THREE.Mesh(new THREE.BoxGeometry(1.04, 0.08, 0.1), barMat);
   let lightBar: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial] | undefined;
   if (spec.isPolice) {
     const doorPanel = new THREE.Mesh(new THREE.BoxGeometry(2.22, 0.52, 1.85), accentMat);
