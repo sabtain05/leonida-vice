@@ -98,6 +98,8 @@ pub extern "C" fn sample_ground_height(x: f32, z: f32) -> f32 {
     if x < BEACH_X - 6.2 {
         return ((x - (BEACH_X - 8.2)) / 2.0) * 0.32;
     }
+    if x <= BEACH_X + 2.4 {
+    }
 }
 
 #[no_mangle]
