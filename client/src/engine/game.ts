@@ -686,6 +686,8 @@ export class LeonidaEngine {
           sub: `${car.spec.name} • ${Math.round(car.hp)}% INTEGRITY`,
           timer: 1.5
         };
+      }
+    } else if (Math.hypot(car.x - this.player.x, car.z - this.player.z) < 60) {
   }
 
   private fire(): void {
