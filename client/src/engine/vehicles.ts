@@ -364,8 +364,8 @@ export function buildSculptedCar(
   const accentMat = new THREE.MeshPhysicalMaterial({
     color: spec.accentColor,
     metalness: 0.65,
-    roughness: 0.24,
-    clearcoat: 0.85
+    roughness: 0.22,
+    clearcoat: 0.88
   });
   const chromeMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.95, roughness: 0.12 });
   const drlMat = new THREE.MeshStandardMaterial({
