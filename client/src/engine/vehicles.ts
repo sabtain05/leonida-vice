@@ -196,6 +196,8 @@ function getLicensePlateTexture(): THREE.CanvasTexture {
   g.fillRect(0, 0, 128, 64);
   g.fillStyle = '#0ea5e9';
   g.fillRect(0, 0, 128, 14);
+  g.fillStyle = '#f97316';
+  g.fillRect(0, 52, 128, 12);
 function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
   const noseLow = style === 'hypercar' || style === 'track' ? 0.54 : 0.64;
