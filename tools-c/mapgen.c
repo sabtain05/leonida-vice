@@ -13,6 +13,8 @@ static double sample_ground_height(double x, double z) {
     const double beach_x = 276.0;
     const double water_x = 338.0;
     if (x <= beach_x - 8.2) return 0.0;
+    if (x < beach_x - 6.2) return ((x - (beach_x - 8.2)) / 2.0) * 0.32;
+    if (x <= beach_x + 2.4) return 0.32;
 }
 
 int main(void) {
