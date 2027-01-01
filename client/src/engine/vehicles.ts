@@ -341,8 +341,8 @@ export function buildSculptedCar(
 
   const paintMat = new THREE.MeshPhysicalMaterial({
     color: spec.color,
-    metalness: spec.style === 'police' ? 0.52 : 0.78,
-    roughness: 0.2,
+    metalness: spec.style === 'police' ? 0.5 : 0.8,
+    roughness: 0.19,
     clearcoat: 1.0,
     clearcoatRoughness: 0.07,
     envMapIntensity: 1.25
