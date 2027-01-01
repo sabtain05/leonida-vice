@@ -71,6 +71,8 @@ pub struct CarCrashResult {
     pub collided: u8,
     pub impact_speed: f32,
     pub damage: f32,
+    pub push_x: f32,
+    pub push_z: f32,
 pub const BEACH_SAND_X: f32 = 278.0;
 
 #[no_mangle]
