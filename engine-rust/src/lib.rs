@@ -517,6 +517,7 @@ mod tests {
             st = step_hypercar_physics(st, spec, 1.0, 0.0, 0, 0, 0.05);
         }
         assert_eq!(st.on_sand, 1);
+        assert!(st.y > 0.2);
         assert!(st.speed <= spec.max_speed * 0.85);
     }
 
