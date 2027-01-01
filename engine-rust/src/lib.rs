@@ -125,6 +125,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
     let dx = bx - ax;
     let dz = bz - az;
     let forward = dx * fx + dz * fz;
+    if forward > 0.5 && forward < look_dist {
+        let lateral = (dx * fz - dz * fx).abs();
     }
 }
 
