@@ -527,6 +527,8 @@ mod tests {
         assert_eq!(blocked, 1);
         let crash = resolve_car_to_car_collision(252.0, 0.0, 0.0, 50.0, 252.0, 4.2, std::f32::consts::PI, 40.0);
         assert_eq!(crash.collided, 1);
+        assert!(crash.impact_speed >= 85.0);
+        assert!(crash.damage > 40.0);
     }
 
     #[test]
