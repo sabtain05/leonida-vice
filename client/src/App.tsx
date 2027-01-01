@@ -61,6 +61,7 @@ export default function App() {
                 <button type="button" onClick={() => engineRef.current?.summonHypercar()} style={btnStyle}>Hypercar (V)</button>
                 {driving && hud.vehicleHpPct < 100 && (
                   <button type="button" onClick={() => engineRef.current?.repairVehicle()} style={{ ...btnStyle, borderColor: 'rgba(74,222,128,0.65)', color: '#86efac' }}>Repair $250 (K)</button>
+                )}
                 <button type="button" onClick={() => engineRef.current?.toggleUnderglow()} style={btnStyle}>Neon: {hud.underglowOn ? 'On' : 'Off'} (U)</button>
                 <button type="button" onClick={() => engineRef.current?.toggleRadio()} style={btnStyle}>Vice FM: {hud.radioOn ? 'On' : 'Off'} (R)</button>
                 <button type="button" onClick={() => engineRef.current?.cycleCamera()} style={btnStyle}>{hud.cameraLabel} (C)</button>
