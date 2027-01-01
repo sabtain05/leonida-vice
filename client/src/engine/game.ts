@@ -668,6 +668,8 @@ export class LeonidaEngine {
     car.hp = Math.max(0, car.hp - dmg);
 
     const dmgRatio = 1 - car.hp / car.maxHp;
+    car.hoodPivot.rotation.x = -dmgRatio * 0.42;
+
   }
 
   private fire(): void {
