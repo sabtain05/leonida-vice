@@ -19,6 +19,8 @@ All notable changes to Leonida Vice will be documented in this file.
   - `server-go/` (v4.0): Added vehicle integrity, wreck status, and crash totals to telemetry, `/api/fleet`, `/api/records`, and tests
   - `api-node/` (v4.0): Synced 10-car GTA V & VI exotic catalog and crash tracking stats
   - `tools-c/`: Added `sandElevationProfile` and exact ground-height coordinates on palms & lifeguard towers
+  - `tools-cpp/`: Added `--avoid-wrecks` routing option for VCPD pursuit pathfinding
+  - `tools-csharp/`: Added vehicle body HP, wreck count, and total crashes reporting in CLI v4
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
