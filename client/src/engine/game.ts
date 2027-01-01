@@ -768,6 +768,8 @@ export class LeonidaEngine {
       this.player.x = car.x - Math.cos(car.angle) * 3.8;
       this.player.z = car.z + Math.sin(car.angle) * 3.8;
       this.player.y = getGroundHeight(this.player.x, this.player.z);
+      this.playerRig.root.visible = true;
+      this.player.hp = Math.max(0, this.player.hp - 45);
   }
 
   private fire(): void {
