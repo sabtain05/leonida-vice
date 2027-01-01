@@ -145,6 +145,8 @@ pub extern "C" fn resolve_car_to_car_collision(
     b_heading: f32,
     b_speed: f32,
 ) -> CarCrashResult {
+    let min_dist = 2.76_f32;
+    let offsets = [1.4_f32, -1.4_f32];
     }
 }
 
