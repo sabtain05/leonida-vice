@@ -463,6 +463,8 @@ export class LeonidaEngine {
     this.syncCarLights();
     this.audio.playPickup();
     this.banner = { title: 'VEHICLE REPAIRED', sub: `${p.car.spec.name} • -$250`, timer: 1.8 };
+    this.emitHud();
+  }
   public summonHypercar(): void {
     const p = this.player;
     const idx = Math.floor(Math.random() * 6);
