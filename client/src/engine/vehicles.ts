@@ -434,8 +434,8 @@ export function buildSculptedCar(
     frontFender.position.set(fx, 0.65, 1.5);
     frontFender.scale.set(0.64, 0.84, 1.28);
     const rearFender = new THREE.Mesh(fenderGeo, paintMat);
-    rearFender.position.set(fx, 0.72, -1.42);
-    rearFender.scale.set(0.75, 0.92, 1.42);
+    rearFender.position.set(fx, 0.74, -1.44);
+    rearFender.scale.set(0.78, 0.95, 1.46);
     bodyGroup.add(frontFender, rearFender);
 
     const intake = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.3, 1.15), carbonMat);
