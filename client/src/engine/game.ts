@@ -888,6 +888,8 @@ export class LeonidaEngine {
             }
           }
         }
+      }
+    }
   }
 
   private fire(): void {
