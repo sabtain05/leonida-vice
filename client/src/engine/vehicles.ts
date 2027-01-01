@@ -444,6 +444,8 @@ export function buildSculptedCar(
     rWell.position.set(fx * 1.06, 0.45, -1.46);
     bodyGroup.add(fWell, rWell);
 
+    const intake = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.34, 1.2), carbonMat);
+    intake.position.set(fx * 1.11, 0.64, -0.26);
     bodyGroup.add(intake);
 
     const mirrorArm = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.045, 0.06), carbonMat);
