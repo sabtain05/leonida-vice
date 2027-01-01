@@ -30,8 +30,8 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 
 ## Polyglot Architecture (v4.0)
 - `client/` — Three.js + React + TypeScript 3D Florida engine, 10 GTA V/VI vehicles, exact beach terrain alignment, solid car collisions, crash explosions & Web Audio synth
-- `engine-rust/` — Rust (`leonida_physics` v0.3.0) 3D building collision, 6-speed hypercar aerodynamic/Nitrous/sand-drag physics & ocean wave sampler
-- `server-go/` — Go (v3.0) real-time 3D telemetry hub, Nitro/Neon/Vice FM fleet analytics (`/api/fleet`), live records (`/api/records`) & VCPD pursuit dispatch (`/api/pursuits`)
+- `engine-rust/` — Rust (`leonida_physics` v0.4.0) ground-height sampler, forward traffic obstacle detection, solid car-to-car collision & crash damage, Nitrous/sand physics & ocean wave math
+- `server-go/` — Go (v4.0) real-time 3D telemetry hub, fleet health/wreck/Nitro/Neon analytics (`/api/fleet`), live crash & speed records (`/api/records`) & VCPD pursuit dispatch (`/api/pursuits`)
 - `api-node/` — Node.js + Express.js REST API (`/api/hypercars`, `/api/districts`, `/api/contracts`, `/api/leaderboard`, `/api/stats`, `/api/score`)
 - `tools-c/` — C procedural 3D Florida city, `WELCOME TO LEONIDA` arch, traffic signals, seagulls, palm trees & landmark JSON layout generator
 - `tools-cpp/` — C++17 weighted A* VCPD Interceptor avenue pursuit pathfinder with traffic signal timing & Nitrous straightaway routing (`--from`, `--to`, `--nitro`, `--time-sec`, `--json`)
