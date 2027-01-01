@@ -305,7 +305,7 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
     spin.add(spoke);
   }
 
-  const discGeo = new THREE.CylinderGeometry(0.25, 0.25, 0.06, 16);
+  const discGeo = new THREE.CylinderGeometry(0.26, 0.26, 0.06, 16);
   discGeo.rotateZ(Math.PI / 2);
   const disc = new THREE.Mesh(discGeo, discMat);
   disc.position.x = 0.04;
