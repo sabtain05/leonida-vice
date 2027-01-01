@@ -788,6 +788,8 @@ export class LeonidaEngine {
       const forward = dx * fx + dz * fz;
       if (forward > 0.5 && forward < lookDist) {
         const lateral = Math.abs(dx * fz - dz * fx);
+        if (lateral < 3.1) {
+          return true;
   }
 
   private fire(): void {
