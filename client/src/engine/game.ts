@@ -1365,7 +1365,6 @@ export class LeonidaEngine {
     this.audio.updateAmbient(dt, 0, Math.max(0, Math.min(1, (p.x - 180) / 105)), p.wanted > 0 ? 0.55 : 0, this.worldTime);
     this.audio.updateRadio(dt);
 
-    // Smooth GTA-style camera with dynamic Nitrous FOV & subtle speed vibration
     const speedRatio = p.car ? Math.min(1.25, Math.abs(p.car.speed) / p.car.spec.maxSpeed) : 0;
     const targetFov = p.car ? 58 + speedRatio * 15 + (p.nitroActive ? 7 : 0) : 54;
     this.camera.fov += (targetFov - this.camera.fov) * Math.min(1, 5 * dt);
