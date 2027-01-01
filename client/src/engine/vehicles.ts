@@ -452,6 +452,8 @@ export function buildSculptedCar(
       const cBlade = new THREE.Mesh(new THREE.TorusGeometry(0.46, 0.045, 6, 14, Math.PI * 1.15), accentMat);
       cBlade.rotation.y = fx > 0 ? Math.PI * 0.5 : -Math.PI * 0.5;
       cBlade.position.set(fx * 1.16, 0.76, -0.28);
+      bodyGroup.add(cBlade);
+    }
     bodyGroup.add(mirrorArm, mirrorCap);
   }
 
