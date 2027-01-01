@@ -438,8 +438,8 @@ export function buildSculptedCar(
     rearFender.scale.set(0.78, 0.95, 1.46);
     bodyGroup.add(frontFender, rearFender);
 
-    const intake = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.3, 1.15), carbonMat);
-    intake.position.set(fx * 1.1, 0.64, -0.25);
+    const fWell = new THREE.Mesh(wellGeo, wellMat);
+    fWell.position.set(fx * 1.04, 0.45, 1.52);
     bodyGroup.add(intake);
 
     const mirrorArm = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.045, 0.06), carbonMat);
