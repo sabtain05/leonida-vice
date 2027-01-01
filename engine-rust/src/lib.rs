@@ -163,6 +163,8 @@ pub extern "C" fn resolve_car_to_car_collision(
             let dx = cax - cbx;
             let dz = caz - cbz;
             let d2 = dx * dx + dz * dz;
+            if d2 < min_dist * min_dist {
+                let d = if d2 > 0.0001 { d2.sqrt() } else { 0.001 };
     }
 }
 
