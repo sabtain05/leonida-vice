@@ -834,6 +834,8 @@ export class LeonidaEngine {
             const bx = b.x + sinB * ob;
             const bz = b.z + cosB * ob;
             const dx = ax - bx;
+            const dz = az - bz;
+            const d2 = dx * dx + dz * dz;
   }
 
   private fire(): void {
