@@ -515,8 +515,8 @@ export function buildSculptedCar(
     roofSpine.position.set(0, roofY, -0.22);
     bodyGroup.add(roofSpine);
 
-    const engineBay = new THREE.Mesh(new THREE.BoxGeometry(0.96, 0.09, 0.95), new THREE.MeshStandardMaterial({ color: 0xb91c1c, metalness: 0.7, roughness: 0.25 }));
-    engineBay.position.set(0, 1.06, -1.52);
+    const engineMat = new THREE.MeshStandardMaterial({ color: 0xb91c1c, metalness: 0.72, roughness: 0.24 });
+    for (const ex of [-0.26, 0.26]) {
     bodyGroup.add(engineBay);
   }
 
