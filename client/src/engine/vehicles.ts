@@ -52,8 +52,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     hasWing: true
   },
   {
-    id: 'jesko',
-    name: 'Overflod Jesko Absolut',
+    id: 'omaggio',
+    name: 'Grotti Turismo Omaggio',
     category: 'MEGACAR • V8 TT',
     style: 'hypercar',
     color: 0xd8e0eb,
