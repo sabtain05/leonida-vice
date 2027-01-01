@@ -840,6 +840,8 @@ export class LeonidaEngine {
               const d = d2 > 0.0001 ? Math.sqrt(d2) : 0.001;
               const overlap = minDist - d;
               if (overlap > deepest) {
+                deepest = overlap;
+                bestNx = dx / d;
   }
 
   private fire(): void {
