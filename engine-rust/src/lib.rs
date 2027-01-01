@@ -149,6 +149,8 @@ pub extern "C" fn resolve_car_to_car_collision(
     let offsets = [1.4_f32, -1.4_f32];
     let (sa, ca) = (a_heading.sin(), a_heading.cos());
     let (sb, cb) = (b_heading.sin(), b_heading.cos());
+
+    let mut deepest = 0.0_f32;
     }
 }
 
