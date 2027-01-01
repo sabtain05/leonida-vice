@@ -641,6 +641,8 @@ export class LeonidaEngine {
     vy: number,
     vz: number,
     color: number,
+    life: number,
+    grow: number,
     const mat = new THREE.MeshBasicMaterial({
       color,
       transparent: true,
