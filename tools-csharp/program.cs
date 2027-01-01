@@ -180,5 +180,5 @@ record ContractsResponse(int Count, List<ContractSpec> Contracts);
 record TopSpeedRecord(int Kmh, string Driver, string Vehicle);
 record LiveDriver(string Player, int SpeedKmh, int NitroPct, bool NitroActive, bool UnderglowOn, bool RadioOn, int VehicleHpPct, bool VehicleWrecked, int Crashes, string Vehicle, string District, int Wanted);
 record FleetResponse(int ActiveCount, int NeonCars, int ViceFmOnline, int WreckedCars, TopSpeedRecord? TopSpeed, List<LiveDriver> Drivers);
-record RecordsResponse(int TopSpeedKmh, string TopDriver, string TopVehicle, double LongestDriftSec, string DriftChampion, int NitroActivations);
+record RecordsResponse(int TopSpeedKmh, string TopDriver, string TopVehicle, double LongestDriftSec, string DriftChampion, int NitroActivations, int TotalCrashes, int TotalWrecks);
 record PursuitsResponse(string Dispatch, List<LiveDriver> Pursuits);
