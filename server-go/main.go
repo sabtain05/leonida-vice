@@ -47,7 +47,7 @@ type Hub struct {
 	topDriver        string
 	topVehicle       string
 	bestDriftSec     float64
-	bestDriftUser string
+	bestDriftUser    string
 	nitroActivations int
 }
 
