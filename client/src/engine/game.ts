@@ -676,6 +676,8 @@ export class LeonidaEngine {
       this.audio.playCrash(intensity);
       if (impactSpeed > 42 && !car.wrecked) {
         const riderDmg = Math.round((impactSpeed - 40) * 0.25);
+        if (this.player.armor > 0) {
+          this.player.armor = Math.max(0, this.player.armor - riderDmg);
   }
 
   private fire(): void {
