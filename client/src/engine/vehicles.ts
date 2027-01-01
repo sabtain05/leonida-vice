@@ -62,6 +62,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     maxSpeed: 101,
     accel: 60,
     profile: 'v10'
+  },
+  {
     category: 'MEGACAR • V8 TT',
     style: 'hypercar',
     color: 0xd8e0eb,
