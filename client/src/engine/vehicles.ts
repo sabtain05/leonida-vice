@@ -224,6 +224,8 @@ function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   }
   if (style === 'classic') {
     s.moveTo(-2.58, 0.3);
+    s.lineTo(2.54, 0.3);
+    s.lineTo(2.72, 0.56);
 
   s.moveTo(-2.58, 0.3);
   s.lineTo(2.48, 0.3);
