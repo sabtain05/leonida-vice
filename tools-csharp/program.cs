@@ -58,7 +58,7 @@ async Task ShowLeaderboardAsync()
             var car = string.IsNullOrWhiteSpace(e.Vehicle) ? "ON FOOT" : e.Vehicle;
             var dist = string.IsNullOrWhiteSpace(e.District) ? "OCEAN DRIVE" : e.District;
             var nitroTag = e.NitroUsed ? " [NITRO]" : "";
-            Console.WriteLine($"{rank,2}. {e.Player,-16} ${e.Cash,9:N0} | {e.TopSpeedKmh,3} KM/H{nitroTag} | {car,-22} | {dist}");
+            Console.WriteLine($"{rank,2}. {e.Player,-16} ${e.Cash,9:N0} | {e.TopSpeedKmh,3} KM/H{nitroTag} | Crashes: {e.Crashes,2} | {car,-24} | {dist}");
             rank++;
         }
     }
