@@ -828,6 +828,8 @@ export class LeonidaEngine {
         let hitZ = 0;
 
         for (const oa of offsets) {
+          const ax = a.x + sinA * oa;
+          const az = a.z + cosA * oa;
   }
 
   private fire(): void {
