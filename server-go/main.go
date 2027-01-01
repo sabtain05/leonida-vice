@@ -123,6 +123,8 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		if t.VehicleWrecked && !prev.VehicleWrecked {
 			h.totalWrecks++
 		}
+	} else {
+		h.totalCrashes += t.Crashes
 	}
 	h.mu.Unlock()
 	return t
