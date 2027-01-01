@@ -35,7 +35,7 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 - `api-node/` — Node.js + Express.js REST API (`/api/hypercars`, `/api/districts`, `/api/contracts`, `/api/leaderboard`, `/api/stats`, `/api/score`)
 - `tools-c/` — C procedural 3D Florida city, beach elevation profile, `WELCOME TO LEONIDA` arch, traffic signals, seagulls, palm trees & landmark JSON layout generator
 - `tools-cpp/` — C++17 weighted A* VCPD Interceptor avenue pursuit pathfinder with traffic signal timing, Nitrous straightaways & wreck avoidance (`--from`, `--to`, `--nitro`, `--avoid-wrecks`, `--time-sec`, `--json`)
-- `tools-csharp/` — C# (.NET) Florida Operations CLI (`summary`, `leaderboard`, `hypercars`, `contracts`, `fleet`, `records`, `pursuits`)
+- `tools-csharp/` — C# (.NET) Florida Operations CLI v4 (`summary`, `leaderboard`, `hypercars`, `contracts`, `fleet`, `records`, `pursuits`)
 - `scripts/` — Automated polyglot setup, test & launch shell scripts
 
 ## Local Run
