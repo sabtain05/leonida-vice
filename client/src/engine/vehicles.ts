@@ -458,6 +458,8 @@ export function buildSculptedCar(
     if (spec.hasStrakes) {
       for (let st = 0; st < 3; st++) {
         const strake = new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.04, 1.26), accentMat);
+        strake.position.set(fx * 1.13, 0.54 + st * 0.11, -0.28);
+        bodyGroup.add(strake);
     bodyGroup.add(mirrorArm, mirrorCap);
   }
 
