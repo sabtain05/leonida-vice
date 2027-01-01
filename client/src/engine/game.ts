@@ -1259,6 +1259,8 @@ export class LeonidaEngine {
         if (Math.hypot(b.x - c.x, b.z - c.z) < 2.2) {
           this.applyCarCrash(c, 22, b.x, c.y + 0.5, b.z);
           this.scene.remove(b.mesh);
+          this.bullets.splice(i, 1);
+          break;
     }
 
     // Update drift smoke & exhaust flame particles
