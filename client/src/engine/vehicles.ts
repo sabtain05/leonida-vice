@@ -698,4 +698,6 @@ export function buildSculptedCar(
   scene.add(root);
   return {
     mesh: root,
+    bodyGroup,
+    hoodPivot,
 }
