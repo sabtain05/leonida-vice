@@ -792,6 +792,8 @@ export class LeonidaEngine {
           return true;
         }
       }
+    }
+    if (!this.player.car) {
   }
 
   private fire(): void {
