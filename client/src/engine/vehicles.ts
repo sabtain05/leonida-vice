@@ -521,6 +521,8 @@ export function buildSculptedCar(
       plenum.position.set(ex, 1.06, -1.52);
       bodyGroup.add(plenum);
     }
+    const louverMat = new THREE.MeshStandardMaterial({ color: 0x11151d, roughness: 0.4, metalness: 0.6 });
+    for (let lv = 0; lv < 3; lv++) {
   }
 
   const splitter = new THREE.Mesh(new THREE.BoxGeometry(2.24, 0.08, 0.72), carbonMat);
