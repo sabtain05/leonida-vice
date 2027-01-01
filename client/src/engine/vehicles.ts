@@ -280,7 +280,7 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
   tireGeo.rotateZ(Math.PI / 2);
   spin.add(new THREE.Mesh(tireGeo, tireMat));
 
-  const sidewallGeo = new THREE.TorusGeometry(0.32, 0.11, 8, 20);
+  const sidewallGeo = new THREE.TorusGeometry(0.32, 0.11, 8, 22);
   sidewallGeo.rotateY(Math.PI / 2);
   const swOuter = new THREE.Mesh(sidewallGeo, tireMat);
   swOuter.position.x = 0.08;
