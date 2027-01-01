@@ -169,7 +169,6 @@ export interface CarRig {
   underglowMesh: THREE.Mesh;
   headlightCone: THREE.Group;
   lightBar?: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial];
-  headlightBeam?: THREE.SpotLight;
   x: number;
   z: number;
   angle: number;
