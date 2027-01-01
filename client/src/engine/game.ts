@@ -738,6 +738,8 @@ export class LeonidaEngine {
     car.wrecked = true;
     car.speed = 0;
     car.driver = null;
+    car.hoodPivot.rotation.x = -0.68;
+    car.paintMat.color.setHex(0x16161a);
   }
 
   private fire(): void {
