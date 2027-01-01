@@ -104,6 +104,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'coquette',
     name: 'Invetero Coquette D10',
+    category: 'SUPERCAR • V8',
+    style: 'supercar',
     color: 0xfacc15,
     accentColor: 0x111827,
     caliperColor: 0xef4444,
