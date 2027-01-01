@@ -328,6 +328,7 @@ export class LeonidaEngine {
 
     this.player = {
       x: 248,
+      y: getGroundHeight(248, 4),
       z: 4,
       angle: 0,
       speed: 0,
