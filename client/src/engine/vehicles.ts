@@ -353,6 +353,7 @@ export function buildSculptedCar(
     roughness: 0.34,
     metalness: 0.58
   });
+  const wellMat = new THREE.MeshStandardMaterial({ color: 0x090b10, roughness: 0.92 });
   const glassMat = new THREE.MeshPhysicalMaterial({
     color: 0x091322,
     metalness: 0.85,
