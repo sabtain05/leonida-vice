@@ -764,6 +764,8 @@ export class LeonidaEngine {
 
     if (this.player.car === car) {
       this.crashShake = 0.72;
+      this.player.car = null;
+      this.player.x = car.x - Math.cos(car.angle) * 3.8;
   }
 
   private fire(): void {
