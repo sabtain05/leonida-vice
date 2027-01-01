@@ -17,6 +17,8 @@ All notable changes to Leonida Vice will be documented in this file.
   - Removed all source comments across every language folder
   - `engine-rust/` (v0.4.0): Added `sample_ground_height`, `has_forward_traffic_obstacle`, `resolve_car_to_car_collision`, and 7/7 passing unit tests
   - `server-go/` (v4.0): Added vehicle integrity, wreck status, and crash totals to telemetry, `/api/fleet`, `/api/records`, and tests
+  - `api-node/` (v4.0): Synced 10-car GTA V & VI exotic catalog and crash tracking stats
+  - `tools-c/`: Added `sandElevationProfile` and exact ground-height coordinates on palms & lifeguard towers
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
