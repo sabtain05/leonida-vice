@@ -377,8 +377,8 @@ export function buildSculptedCar(
   const brakeMat = new THREE.MeshStandardMaterial({
     color: 0xff1e38,
     emissive: new THREE.Color(0xff1428),
-    emissiveIntensity: 1.8,
-    roughness: 0.15
+    emissiveIntensity: 1.85,
+    roughness: 0.14
   });
 
   const lowerShape = buildLowerBodyShape(spec.style);
