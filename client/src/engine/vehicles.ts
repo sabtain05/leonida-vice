@@ -127,6 +127,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     profile: 'v8',
     hasStripes: true
   },
+  {
+    id: 'cheetah',
   },
   {
     id: 'vcpd',
