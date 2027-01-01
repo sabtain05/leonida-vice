@@ -21,7 +21,7 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `U` | Toggle Hypercar Neon Underglow |
 | `R` | Toggle Vice FM 98.4 Synthwave Radio |
 | `H` | Honk Horn / VCPD Siren Chirp |
-| `V` | Summon a random Exotic Hypercar |
+| `V` | Summon a random GTA V/VI Exotic |
 | `C` | Cycle Camera (Chase / Wide / Hood) |
 | `T` | Cycle Time of Day (Golden Hour / Noon / Night / Dawn) |
 | `Right-Drag` | Orbit camera around character or hypercar |
