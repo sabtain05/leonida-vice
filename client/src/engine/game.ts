@@ -447,6 +447,8 @@ export class LeonidaEngine {
     this.audio.playHorn(Boolean(this.player.car?.spec.isPolice));
   }
 
+  public repairVehicle(): void {
+    const p = this.player;
   public summonHypercar(): void {
     const p = this.player;
     const idx = Math.floor(Math.random() * 6);
