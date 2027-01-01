@@ -67,6 +67,8 @@ pub struct HypercarState {
 
 #[repr(C)]
 #[derive(Clone, Copy, Debug)]
+pub struct CarCrashResult {
+    pub collided: u8,
 pub const BEACH_SAND_X: f32 = 278.0;
 
 #[no_mangle]
