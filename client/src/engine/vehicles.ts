@@ -390,7 +390,7 @@ export function buildSculptedCar(
     bevelSize: 0.12,
     bevelThickness: 0.12
   });
-  bodyGeo.translate(0, 0, -0.97);
+  bodyGeo.translate(0, 0, -0.98);
   bodyGeo.rotateY(-Math.PI / 2);
 
   const mainBody = new THREE.Mesh(bodyGeo, paintMat);
