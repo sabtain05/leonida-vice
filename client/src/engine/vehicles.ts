@@ -606,6 +606,8 @@ export function buildSculptedCar(
 
   if (spec.hasPushBar) {
     const barMat = new THREE.MeshStandardMaterial({ color: 0x1e2430, metalness: 0.8, roughness: 0.3 });
+    for (const bx of [-0.46, 0.46]) {
+      const upright = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.56, 0.12), barMat);
   let lightBar: [THREE.MeshStandardMaterial, THREE.MeshStandardMaterial] | undefined;
   if (spec.isPolice) {
     const doorPanel = new THREE.Mesh(new THREE.BoxGeometry(2.22, 0.52, 1.85), accentMat);
