@@ -672,6 +672,8 @@ export class LeonidaEngine {
 
     if (car === this.player.car) {
       this.crashCount += 1;
+      this.crashShake = Math.max(this.crashShake, 0.16 + intensity * 0.48);
+      this.audio.playCrash(intensity);
   }
 
   private fire(): void {
