@@ -525,6 +525,8 @@ export function buildSculptedCar(
     for (let lv = 0; lv < 3; lv++) {
       const slat = new THREE.Mesh(new THREE.BoxGeometry(1.02, 0.03, 0.08), louverMat);
       slat.position.set(0, 1.12, -1.24 - lv * 0.28);
+      bodyGroup.add(slat);
+    }
   }
 
   const splitter = new THREE.Mesh(new THREE.BoxGeometry(2.24, 0.08, 0.72), carbonMat);
