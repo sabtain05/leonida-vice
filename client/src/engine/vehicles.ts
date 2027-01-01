@@ -383,7 +383,7 @@ export function buildSculptedCar(
 
   const lowerShape = buildLowerBodyShape(spec.style);
   const bodyGeo = new THREE.ExtrudeGeometry(lowerShape, {
-    depth: 1.94,
+    depth: 1.96,
     bevelEnabled: true,
     bevelSegments: 3,
     steps: 1,
