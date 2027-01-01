@@ -457,6 +457,8 @@ export class LeonidaEngine {
     }
     p.cash -= 250;
     p.car.hp = p.car.maxHp;
+    p.car.wrecked = false;
+    p.car.hoodPivot.rotation.x = 0;
   public summonHypercar(): void {
     const p = this.player;
     const idx = Math.floor(Math.random() * 6);
