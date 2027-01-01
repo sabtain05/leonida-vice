@@ -1110,6 +1110,8 @@ export class LeonidaEngine {
 
       if (c === p.car) continue;
       if (c.wrecked) {
+        c.speed = 0;
+        c.y = getGroundHeight(c.x, c.z);
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
