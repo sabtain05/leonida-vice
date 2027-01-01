@@ -532,6 +532,7 @@ export class LeonidaEngine {
     if (e.code === 'KeyU') this.toggleUnderglow();
     if (e.code === 'KeyR') this.toggleRadio();
     if (e.code === 'KeyH') this.honkHorn();
+    if (e.code === 'KeyK') this.repairVehicle();
     if (e.code === 'Digit1') this.player.weaponIdx = 0;
     if (e.code === 'Digit2') this.player.weaponIdx = 1;
     if (e.code === 'Digit3') this.player.weaponIdx = 2;
