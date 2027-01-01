@@ -1009,8 +1009,8 @@ export class LeonidaEngine {
         c.speed *= -0.28;
       }
 
-      const rollTarget = -turn * Math.min(1, Math.abs(c.speed) / 48) * (drift ? 0.085 : 0.048);
-      const pitchTarget = (wantsBoost ? -0.045 : fwd > 0 ? -0.028 : braking ? 0.042 : 0) * Math.min(1, Math.abs(c.speed) / 30);
+      c.y = getGroundHeight(c.x, c.z);
+      const slope = getGroundSlope(c.x, c.z, c.angle);
       c.bodyGroup.rotation.z += (rollTarget - c.bodyGroup.rotation.z) * Math.min(1, 9 * dt);
       c.bodyGroup.rotation.x += (pitchTarget - c.bodyGroup.rotation.x) * Math.min(1, 9 * dt);
 
