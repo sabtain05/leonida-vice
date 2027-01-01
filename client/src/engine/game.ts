@@ -1255,6 +1255,8 @@ export class LeonidaEngine {
       }
       if (bulletConsumed) continue;
       for (const c of this.cars) {
+        if (c === p.car || c.wrecked) continue;
+        if (Math.hypot(b.x - c.x, b.z - c.z) < 2.2) {
     }
 
     // Update drift smoke & exhaust flame particles
