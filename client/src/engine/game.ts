@@ -750,6 +750,8 @@ export class LeonidaEngine {
       this.spawnParticle(
         car.x,
         car.y + 0.9,
+        car.z,
+        Math.cos(a) * spd,
   }
 
   private fire(): void {
