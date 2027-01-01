@@ -153,6 +153,8 @@ pub extern "C" fn resolve_car_to_car_collision(
     let mut deepest = 0.0_f32;
     let mut nx = 0.0_f32;
     let mut nz = 0.0_f32;
+
+    for oa in offsets {
     }
 }
 
