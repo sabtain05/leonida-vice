@@ -594,6 +594,7 @@ export class LeonidaEngine {
       p.car.driver = null;
       p.x = p.car.x - Math.cos(p.car.angle) * 2.8;
       p.z = p.car.z + Math.sin(p.car.angle) * 2.8;
+      p.y = getGroundHeight(p.x, p.z);
       p.car = null;
       this.playerRig.root.visible = true;
       this.audio.playDoorSlam(false);
