@@ -239,7 +239,8 @@ function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   s.moveTo(-2.6, 0.3);
   s.lineTo(2.5, 0.3);
   s.quadraticCurveTo(2.78, 0.37, 2.66, noseLow);
-  s.lineTo(-2.62, 0.44);
+  s.quadraticCurveTo(2.12, 0.84, 1.16, deckY);
+  s.lineTo(-1.88, deckY + 0.05);
   s.closePath();
   return s;
 }
