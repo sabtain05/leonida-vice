@@ -177,6 +177,8 @@ pub extern "C" fn resolve_car_to_car_collision(
 
     if deepest <= 0.0 {
         return CarCrashResult {
+            collided: 0,
+            impact_speed: 0.0,
     }
 }
 
