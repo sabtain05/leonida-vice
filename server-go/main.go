@@ -193,6 +193,7 @@ func buildMux(hub *Hub) *http.ServeMux {
 				radioListeners++
 			}
 			if p.VehicleWrecked {
+				wreckedCount++
 			}
 		}
 		hub.mu.RLock()
