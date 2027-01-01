@@ -706,6 +706,8 @@ export class LeonidaEngine {
         0.35 + Math.random() * 0.25,
         0.4,
         'flame',
+        16
+      );
   }
 
   private fire(): void {
