@@ -45,6 +45,7 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 		TopSpeedKmh      int     `json:"topSpeedKmh"`
 		LongestDriftSec  float64 `json:"longestDriftSec"`
 		NitroActivations int     `json:"nitroActivations"`
+		TotalCrashes     int     `json:"totalCrashes"`
 	}
 	if err := json.Unmarshal(recRes.Body.Bytes(), &records); err != nil {
 		t.Fatalf("decode records: %v", err)
