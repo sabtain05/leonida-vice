@@ -117,8 +117,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'hellfire',
     name: 'Bravado Gauntlet Hellfire',
-    category: 'LUXURY • DROP-TOP',
-    style: 'convertible',
+    category: 'MUSCLE • SUPERCHARGED',
+    style: 'muscle',
     color: 0xec4899,
     accentColor: 0xfef3c7,
     caliperColor: 0xef4444,
