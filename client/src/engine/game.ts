@@ -1134,6 +1134,8 @@ export class LeonidaEngine {
       if (c.driver === 'cop' && p.wanted > 0 && !blocked) {
         c.angle = Math.atan2(p.x - c.x, p.z - c.z);
         c.speed += (34 + p.wanted * 5 - c.speed) * Math.min(1, 3.5 * dt);
+      } else if (blocked) {
+        c.speed = Math.max(0, c.speed - 48 * dt);
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
