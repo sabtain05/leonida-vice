@@ -912,7 +912,7 @@ export class LeonidaEngine {
       this.bullets.push({
         mesh: m,
         x: m.position.x,
-        y: 1.38,
+        y: oy,
         z: m.position.z,
         vx: Math.sin(a) * w.speed,
         vy: 0,
