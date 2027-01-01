@@ -47,6 +47,7 @@ pub struct HypercarSpec {
 #[derive(Clone, Copy, Debug)]
 pub struct HypercarState {
     pub x: f32,
+    pub y: f32,
     pub z: f32,
     pub heading: f32,
     pub speed: f32,
