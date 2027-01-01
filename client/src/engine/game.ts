@@ -1334,7 +1334,6 @@ export class LeonidaEngine {
       this.world.missionRing.position.set(this.mission.x, 0.8, this.mission.z);
     }
 
-    // District entry welcome toast
     const curDistrict = p.x >= BEACH_X - 2 ? 'VICE BEACH SHORELINE' : p.x >= 165 ? 'OCEAN DRIVE' : p.z > 80 ? 'PORT LEONIDA' : 'BRICKELL DOWNTOWN';
     if (curDistrict !== this.lastDistrict) {
       this.lastDistrict = curDistrict;
