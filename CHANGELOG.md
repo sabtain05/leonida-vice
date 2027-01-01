@@ -15,6 +15,8 @@ All notable changes to Leonida Vice will be documented in this file.
   - Added full crash damage mechanics: impact sparks, flying paint/metal debris, camera shock, progressive hood bend, engine smoke (<65% HP), hood fire embers (<35% HP), fiery explosions & charred wrecks at 0% HP, HUD `BODY` integrity bar, crash counter, and quick `$250` repair (`K`)
 - **100% Comment-Free Codebase & Polyglot v4.0 Sync**:
   - Removed all source comments across every language folder
+  - `engine-rust/` (v0.4.0): Added `sample_ground_height`, `has_forward_traffic_obstacle`, `resolve_car_to_car_collision`, and 7/7 passing unit tests
+  - `server-go/` (v4.0): Added vehicle integrity, wreck status, and crash totals to telemetry, `/api/fleet`, `/api/records`, and tests
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
