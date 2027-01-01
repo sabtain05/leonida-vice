@@ -1278,6 +1278,8 @@ export class LeonidaEngine {
       pt.mesh.position.x += pt.vx * dt;
       pt.mesh.position.y = Math.max(0.08, pt.mesh.position.y + pt.vy * dt);
       pt.mesh.position.z += pt.vz * dt;
+      if (pt.gravity > 0) {
+        pt.mesh.rotation.x += dt * 7;
       const ratio = pt.life / pt.maxLife;
       const s = 1 + (1 - ratio) * pt.grow;
       pt.mesh.scale.setScalar(s);
