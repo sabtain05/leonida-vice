@@ -680,6 +680,8 @@ export class LeonidaEngine {
           this.player.armor = Math.max(0, this.player.armor - riderDmg);
         } else {
           this.player.hp = Math.max(1, this.player.hp - riderDmg);
+        }
+        this.banner = {
   }
 
   private fire(): void {
