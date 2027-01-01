@@ -116,7 +116,7 @@ export default function App() {
               <div style={{ height: 5, background: 'rgba(255,255,255,0.12)', borderRadius: 99, overflow: 'hidden', margin: '6px 0 4px' }}>
                 <div style={{ height: '100%', width: `${Math.round(hud.rpmRatio * 100)}%`, background: 'linear-gradient(90deg,#38bdf8,#f59e0b,#ef4444)', transition: 'width 60ms linear' }} />
               </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: driving ? 4 : 6 }}>
                 <span style={{ fontSize: 9, fontWeight: 900, color: hud.nitroActive ? '#38bdf8' : '#94a3b8', letterSpacing: '0.08em' }}>NITRO</span>
                 <div style={{ flex: 1, height: 4, background: 'rgba(255,255,255,0.1)', borderRadius: 99, overflow: 'hidden' }}>
                   <div style={{ height: '100%', width: `${hud.nitroPct}%`, background: hud.nitroActive ? 'linear-gradient(90deg,#22d3ee,#a855f7)' : '#38bdf8', transition: 'width 60ms linear' }} />
