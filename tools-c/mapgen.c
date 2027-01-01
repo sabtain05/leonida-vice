@@ -9,6 +9,8 @@ static double next_rand(void) {
     return (double)(lcg_state - 1u) / 2147483646.0;
 }
 
+}
+
 int main(void) {
     const int world_size = 760;
     const int block_size = 84;
