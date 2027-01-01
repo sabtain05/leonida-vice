@@ -573,7 +573,8 @@ export function buildSculptedCar(
 
   if (spec.style === 'supercar' || spec.style === 'classic') {
     for (const tx of [-0.72, -0.46, 0.46, 0.72]) {
-  bodyGroup.add(tailBlade);
+      const pod = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.1, 12), brakeMat);
+      pod.rotation.x = Math.PI / 2;
 
   if (spec.hasWing) {
     const pylonGeo = new THREE.BoxGeometry(0.08, 0.42, 0.24);
