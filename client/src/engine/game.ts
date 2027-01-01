@@ -842,6 +842,8 @@ export class LeonidaEngine {
               if (overlap > deepest) {
                 deepest = overlap;
                 bestNx = dx / d;
+                bestNz = dz / d;
+                hitX = (ax + bx) * 0.5;
   }
 
   private fire(): void {
