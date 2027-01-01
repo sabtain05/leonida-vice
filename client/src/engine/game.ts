@@ -728,6 +728,8 @@ export class LeonidaEngine {
         20
       );
     }
+
+    if (car.hp <= 0 && !car.wrecked) {
   }
 
   private fire(): void {
