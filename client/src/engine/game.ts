@@ -15,6 +15,8 @@ import {
   BLOCK,
   buildFloridaWorld,
   FloridaWorld,
+  getGroundHeight,
+  getGroundSlope,
   TIME_PRESETS,
   WATER_X
 } from './world';
