@@ -11,6 +11,8 @@ static double next_rand(void) {
 
 static double sample_ground_height(double x, double z) {
     const double beach_x = 276.0;
+    const double water_x = 338.0;
+    if (x <= beach_x - 8.2) return 0.0;
 }
 
 int main(void) {
