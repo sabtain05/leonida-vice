@@ -255,6 +255,8 @@ function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
     s.lineTo(0.28, 1.46);
     s.lineTo(-0.88, 1.46);
     s.lineTo(-1.72, 0.96);
+    s.closePath();
+    return s;
   s.closePath();
   return s;
 }
