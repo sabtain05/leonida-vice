@@ -510,8 +510,8 @@ export function buildSculptedCar(
     const canopy = new THREE.Mesh(canopyGeo, glassMat);
     bodyGroup.add(canopy);
 
-    const roofSpine = new THREE.Mesh(new THREE.BoxGeometry(0.92, 0.06, 1.05), paintMat);
-    roofSpine.position.set(0, spec.style === 'hypercar' ? 1.38 : 1.42, -0.22);
+    const roofY = spec.style === 'hypercar' ? 1.38 : spec.style === 'muscle' ? 1.52 : 1.42;
+    const roofSpine = new THREE.Mesh(new THREE.BoxGeometry(1.18, 0.06, 1.12), paintMat);
     bodyGroup.add(roofSpine);
 
     const engineBay = new THREE.Mesh(new THREE.BoxGeometry(0.96, 0.09, 0.95), new THREE.MeshStandardMaterial({ color: 0xb91c1c, metalness: 0.7, roughness: 0.25 }));
