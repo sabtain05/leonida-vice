@@ -1261,6 +1261,8 @@ export class LeonidaEngine {
           this.scene.remove(b.mesh);
           this.bullets.splice(i, 1);
           break;
+        }
+      }
     }
 
     // Update drift smoke & exhaust flame particles
