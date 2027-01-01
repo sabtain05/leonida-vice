@@ -265,6 +265,7 @@ export class LeonidaEngine {
     spawnCar(6, 246, -14, Math.PI, null);
     spawnCar(7, 246, 32, Math.PI, null);
     spawnCar(8, 246, -28, Math.PI, null);
+    spawnCar(9, 168, 6, Math.PI * 0.5, 'cop');
 
     // Active Florida traffic cruising along avenues
     for (let i = 0; i < 16; i++) {
