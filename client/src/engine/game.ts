@@ -1130,6 +1130,8 @@ export class LeonidaEngine {
         continue;
       }
 
+      const blocked = this.hasObstacleAhead(c, 15.5);
+      if (c.driver === 'cop' && p.wanted > 0 && !blocked) {
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
