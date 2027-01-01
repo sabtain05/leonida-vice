@@ -766,6 +766,8 @@ export class LeonidaEngine {
       this.crashShake = 0.72;
       this.player.car = null;
       this.player.x = car.x - Math.cos(car.angle) * 3.8;
+      this.player.z = car.z + Math.sin(car.angle) * 3.8;
+      this.player.y = getGroundHeight(this.player.x, this.player.z);
   }
 
   private fire(): void {
