@@ -1082,7 +1082,7 @@ export class LeonidaEngine {
         this.playerRig.gunMesh.visible = p.weaponIdx > 0;
       }
 
-      this.playerRig.root.position.set(p.x, 0, p.z);
+      this.playerRig.root.position.set(p.x, p.y, p.z);
       this.playerRig.root.rotation.y = p.angle;
       if (this.mouseDown) this.fire();
     }
