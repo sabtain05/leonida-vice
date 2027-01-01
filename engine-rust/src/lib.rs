@@ -133,6 +133,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
     }
     0
 }
+
+#[no_mangle]
     }
 }
 
