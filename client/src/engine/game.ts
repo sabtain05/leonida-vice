@@ -688,6 +688,8 @@ export class LeonidaEngine {
         };
       }
     } else if (Math.hypot(car.x - this.player.x, car.z - this.player.z) < 60) {
+      this.audio.playCrash(intensity * 0.65);
+    }
   }
 
   private fire(): void {
