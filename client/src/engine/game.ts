@@ -1358,7 +1358,6 @@ export class LeonidaEngine {
       );
     }
 
-    // Keep real-time sun shadow frustum centered around player
     const sunDir = this.world.oceanUniforms.uSunDir.value;
     this.sunLight.position.set(p.x + sunDir.x * 160, Math.max(38, sunDir.y * 160), p.z + sunDir.z * 160);
     this.sunLight.target.position.set(p.x, 0, p.z);
