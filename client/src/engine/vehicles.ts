@@ -326,6 +326,8 @@ export function buildSculptedCar(
 ): {
   mesh: THREE.Group;
   bodyGroup: THREE.Group;
+  hoodPivot: THREE.Group;
+  paintMat: THREE.MeshPhysicalMaterial;
   wheelSpins: THREE.Object3D[];
   frontSteerPivots: THREE.Object3D[];
   brakeMat: THREE.MeshStandardMaterial;
