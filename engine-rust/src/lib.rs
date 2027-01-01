@@ -193,6 +193,7 @@ pub extern "C" fn resolve_car_to_car_collision(
         impact_speed: impact,
         damage: dmg,
         push_x: nx * deepest * 0.5,
+        push_z: nz * deepest * 0.5,
     }
 }
 
