@@ -18,6 +18,8 @@ export interface CarSpec {
   hasWing?: boolean;
   hasStripes?: boolean;
   hasStrakes?: boolean;
+  hasCLine?: boolean;
+  hasPushBar?: boolean;
   isPolice?: boolean;
 }
 
