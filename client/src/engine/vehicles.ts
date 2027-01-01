@@ -47,7 +47,7 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     accentColor: 0xff5a00,
     caliperColor: 0xff5a00,
     maxSpeed: 106,
-    accel: 62,
+    accel: 63,
     profile: 'v10',
     hasWing: true
   },
