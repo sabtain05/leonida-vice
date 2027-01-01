@@ -55,7 +55,7 @@ app.get('/api/health', (_req, res) => {
   res.json({
     status: 'ok',
     service: 'leonida-vice-api',
-    version: '3.0.0',
+    version: '4.0.0',
     world: 'Florida 3D Open World',
     radio: 'Vice FM 98.4',
     uptime: Math.round(process.uptime())
