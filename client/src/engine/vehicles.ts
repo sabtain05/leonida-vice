@@ -480,7 +480,7 @@ export function buildSculptedCar(
     tub.position.set(0, 0.84, -0.28);
     bodyGroup.add(tub);
 
-    const leatherMat = new THREE.MeshStandardMaterial({ color: spec.accentColor, roughness: 0.65 });
+    const leatherMat = new THREE.MeshStandardMaterial({ color: spec.accentColor, roughness: 0.62 });
     for (const sx of [-0.42, 0.42]) {
       const seat = new THREE.Mesh(new THREE.BoxGeometry(0.52, 0.66, 0.48), leatherMat);
       seat.position.set(sx, 1.06, -0.45);
