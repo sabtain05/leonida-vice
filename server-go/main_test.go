@@ -50,7 +50,7 @@ func TestTelemetryFleetRecordsAndPursuits(t *testing.T) {
 	if err := json.Unmarshal(recRes.Body.Bytes(), &records); err != nil {
 		t.Fatalf("decode records: %v", err)
 	}
-	if records.TopSpeedKmh != 418 || records.LongestDriftSec < 3.5 || records.NitroActivations != 1 {
+	if records.TopSpeedKmh != 418 || records.LongestDriftSec < 3.5 || records.NitroActivations != 1 || records.TotalCrashes != 2 {
 		t.Fatalf("unexpected records response: %+v", records)
 	}
 
