@@ -690,6 +690,8 @@ export class LeonidaEngine {
     } else if (Math.hypot(car.x - this.player.x, car.z - this.player.z) < 60) {
       this.audio.playCrash(intensity * 0.65);
     }
+
+    const sparkCount = Math.min(14, Math.max(4, Math.floor(impactSpeed / 7)));
   }
 
   private fire(): void {
