@@ -16,6 +16,8 @@ export interface CarSpec {
   accel: number;
   profile: EngineProfile;
   hasWing?: boolean;
+  hasStripes?: boolean;
+  hasStrakes?: boolean;
   isPolice?: boolean;
 }
 
