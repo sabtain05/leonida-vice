@@ -1372,8 +1372,8 @@ export class LeonidaEngine {
 
     const yaw = p.angle + this.camOrbitYaw;
     if (this.camModeIdx === 2 && p.car) {
-      const hoodPos = new THREE.Vector3(p.x + Math.sin(p.angle) * 0.65, 1.38, p.z + Math.cos(p.angle) * 0.65);
-      const hoodLook = new THREE.Vector3(p.x + Math.sin(p.angle) * 28, 1.15, p.z + Math.cos(p.angle) * 28);
+      const hoodPos = new THREE.Vector3(p.x + Math.sin(p.angle) * 0.65, p.y + 1.38, p.z + Math.cos(p.angle) * 0.65);
+      const hoodLook = new THREE.Vector3(p.x + Math.sin(p.angle) * 28, p.y + 1.15, p.z + Math.cos(p.angle) * 28);
       this.camPos.lerp(hoodPos, Math.min(1, 22 * dt));
       this.camLook.lerp(hoodLook, Math.min(1, 22 * dt));
     } else {
