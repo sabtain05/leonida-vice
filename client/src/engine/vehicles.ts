@@ -190,6 +190,8 @@ function getLicensePlateTexture(): THREE.CanvasTexture {
   if (cachedPlateTexture) return cachedPlateTexture;
   const c = document.createElement('canvas');
   c.width = 128;
+  c.height = 64;
+  const g = c.getContext('2d')!;
 function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
   const noseLow = style === 'hypercar' || style === 'track' ? 0.54 : 0.64;
