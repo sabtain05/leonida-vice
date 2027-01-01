@@ -1148,7 +1148,8 @@ export class LeonidaEngine {
       if (c.x < -315 || c.x > BEACH_X - 18 || Math.abs(c.z) > 315 || this.resolveBuildings(c, 2.5)) {
         c.angle += Math.PI * 0.5;
       }
-      c.mesh.position.set(c.x, 0, c.z);
+      c.y = getGroundHeight(c.x, c.z);
+      const slope = getGroundSlope(c.x, c.z, c.angle);
       c.mesh.rotation.y = c.angle;
       c.wheelSpins.forEach(w => {
         w.rotation.x += c.speed * dt * 1.1;
