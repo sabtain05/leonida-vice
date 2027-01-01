@@ -438,6 +438,7 @@ mod tests {
     fn base_state(x: f32) -> HypercarState {
         HypercarState {
             x,
+            y: sample_ground_height(x, 0.0),
             z: 0.0,
             heading: 0.0,
             speed: 0.0,
