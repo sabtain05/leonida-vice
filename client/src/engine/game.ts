@@ -51,6 +51,7 @@ interface ParticleEnt {
   life: number;
   maxLife: number;
   grow: number;
+  baseOpacity: number;
 }
 
 export class LeonidaEngine {
