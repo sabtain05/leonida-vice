@@ -878,6 +878,8 @@ export class LeonidaEngine {
 
             const aAlign = sinA * bestNx + cosA * bestNz;
             const bAlign = -(sinB * bestNx + cosB * bestNz);
+            if (!a.wrecked) {
+              a.speed = a.speed * 0.42 + aAlign * impactSpeed * 0.35;
   }
 
   private fire(): void {
