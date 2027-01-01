@@ -746,6 +746,8 @@ export class LeonidaEngine {
 
     for (let i = 0; i < 24; i++) {
       const a = Math.random() * Math.PI * 2;
+      const spd = 3 + Math.random() * 16;
+      this.spawnParticle(
   }
 
   private fire(): void {
