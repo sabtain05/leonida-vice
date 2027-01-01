@@ -1102,6 +1102,8 @@ export class LeonidaEngine {
           const hz = c.z + Math.cos(c.angle) * 1.6;
           const smokeCol = c.wrecked || c.hp < 35 ? 0x1e222b : 0xb8c0cc;
           this.spawnParticle(hx + (Math.random() - 0.5) * 0.4, c.y + 1.05, hz + (Math.random() - 0.5) * 0.4, (Math.random() - 0.5) * 0.8, 2.4, (Math.random() - 0.5) * 0.8, smokeCol, 0.75, 2.5, 'smoke');
+          if (c.hp < 35 || c.wrecked) {
+            this.spawnParticle(hx, c.y + 1.0, hz, (Math.random() - 0.5) * 0.6, 2.1, (Math.random() - 0.5) * 0.6, 0xff5a00, 0.28, 1.4, 'flame');
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
