@@ -135,6 +135,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
 }
 
 #[no_mangle]
+pub extern "C" fn resolve_car_to_car_collision(
+    ax: f32,
     }
 }
 
