@@ -258,7 +258,7 @@ func main() {
 		port = "8080"
 	}
 
-	fmt.Printf("leonida-telemetry-go v3.0 listening on http://localhost:%s\n", port)
+	fmt.Printf("leonida-telemetry-go v4.0 listening on http://localhost:%s\n", port)
 	if err := http.ListenAndServe(":"+port, buildMux(hub)); err != nil {
 		fmt.Fprintf(os.Stderr, "server error: %v\n", err)
 		os.Exit(1)
