@@ -937,6 +937,7 @@ export class LeonidaEngine {
 
     if (p.fireCd > 0) p.fireCd -= dt;
     if (this.banner.timer > 0) this.banner.timer -= dt;
+    if (this.crashShake > 0) this.crashShake = Math.max(0, this.crashShake - dt * 1.8);
 
     const fwd = (this.keys['KeyW'] || this.keys['ArrowUp'] ? 1 : 0) - (this.keys['KeyS'] || this.keys['ArrowDown'] ? 1 : 0);
     const turn = (this.keys['KeyA'] || this.keys['ArrowLeft'] ? 1 : 0) - (this.keys['KeyD'] || this.keys['ArrowRight'] ? 1 : 0);
