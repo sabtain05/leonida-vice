@@ -77,8 +77,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     hasWing: true
   },
   {
-    id: 'sf90',
-    name: 'Grotti SF90 Stradale',
+    id: 'emerus',
+    name: 'Progen Emerus',
     category: 'SUPERCAR • HYBRID V8',
     style: 'supercar',
     color: 0xdc1428,
