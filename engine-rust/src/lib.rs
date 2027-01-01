@@ -91,6 +91,8 @@ pub extern "C" fn clamp_f32(v: f32, lo: f32, hi: f32) -> f32 {
 }
 
 #[no_mangle]
+pub extern "C" fn sample_ground_height(x: f32, z: f32) -> f32 {
+    if x <= BEACH_X - 8.2 {
     }
 }
 
