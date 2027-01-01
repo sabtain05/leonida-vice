@@ -143,6 +143,8 @@ pub extern "C" fn resolve_car_to_car_collision(
     bx: f32,
     bz: f32,
     b_heading: f32,
+    b_speed: f32,
+) -> CarCrashResult {
     }
 }
 
