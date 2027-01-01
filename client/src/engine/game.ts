@@ -884,6 +884,8 @@ export class LeonidaEngine {
             }
             if (!b.wrecked) {
               b.speed = b.speed * 0.42 + bAlign * impactSpeed * 0.35;
+              b.angle -= (sinB * bestNz - cosB * bestNx) * Math.min(0.28, impactSpeed * 0.004);
+            }
   }
 
   private fire(): void {
