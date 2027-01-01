@@ -1093,7 +1093,6 @@ export class LeonidaEngine {
         c.lightBar[0].emissiveIntensity = fl ? 4.5 : 0.2;
         c.lightBar[1].emissiveIntensity = fl ? 0.2 : 4.5;
       }
-      if (!c.driver) continue;
 
       if (c.driver === 'cop' && p.wanted > 0) {
         const desired = Math.atan2(p.x - c.x, p.z - c.z);
