@@ -109,6 +109,8 @@ pub extern "C" fn sample_ground_height(x: f32, z: f32) -> f32 {
     let base = (1.0 - t) * 0.34 + (t * std::f32::consts::PI).sin() * 0.14;
     let ripple = (z * 0.03).sin() * 0.04 * (1.0 - t);
     (base + ripple).max(0.0)
+}
+
     }
 }
 
