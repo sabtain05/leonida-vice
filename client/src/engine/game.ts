@@ -635,6 +635,8 @@ export class LeonidaEngine {
 
   private spawnParticle(
     x: number,
+    y: number,
+    z: number,
     const mat = new THREE.MeshBasicMaterial({
       color,
       transparent: true,
