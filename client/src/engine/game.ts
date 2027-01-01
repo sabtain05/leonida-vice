@@ -1348,7 +1348,7 @@ export class LeonidaEngine {
     if (headlightOn && p.car) {
       this.playerHeadlight.position.set(
         p.car.x + Math.sin(p.car.angle) * 2.5,
-        1.15,
+        p.car.y + 1.15,
         p.car.z + Math.cos(p.car.angle) * 2.5
       );
       this.playerHeadlight.target.position.set(
