@@ -706,4 +706,6 @@ export function buildSculptedCar(
     brakeMat,
     underglowMesh,
     headlightCone,
+    lightBar
+  };
 }
