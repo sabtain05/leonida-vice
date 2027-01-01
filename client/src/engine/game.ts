@@ -1128,6 +1128,8 @@ export class LeonidaEngine {
         c.mesh.position.set(c.x, c.y, c.z);
         c.mesh.rotation.y = c.angle;
         continue;
+      }
+
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
