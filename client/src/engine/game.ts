@@ -826,6 +826,8 @@ export class LeonidaEngine {
         let bestNz = 0;
         let hitX = 0;
         let hitZ = 0;
+
+        for (const oa of offsets) {
   }
 
   private fire(): void {
