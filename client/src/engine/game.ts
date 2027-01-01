@@ -736,6 +736,8 @@ export class LeonidaEngine {
 
   private detonateCar(car: CarRig): void {
     car.wrecked = true;
+    car.speed = 0;
+    car.driver = null;
   }
 
   private fire(): void {
