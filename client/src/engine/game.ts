@@ -800,6 +800,8 @@ export class LeonidaEngine {
       if (forward > 0.5 && forward < 9.0 && Math.abs(dx * fz - dz * fx) < 2.2) {
         return true;
       }
+    }
+    return false;
   }
 
   private fire(): void {
