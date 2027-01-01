@@ -296,7 +296,7 @@ function buildWheelAssembly(caliperColor: number): { pivot: THREE.Group; spin: T
   hubGeo.rotateZ(Math.PI / 2);
   spin.add(new THREE.Mesh(hubGeo, rimMat));
 
-  const spokeGeo = new THREE.BoxGeometry(0.05, 0.52, 0.055);
+  const spokeGeo = new THREE.BoxGeometry(0.05, 0.54, 0.052);
   for (let i = 0; i < 5; i++) {
     const a = (i / 5) * Math.PI * 2;
     const spoke = new THREE.Mesh(spokeGeo, rimMat);
