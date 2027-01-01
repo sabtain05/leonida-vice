@@ -521,6 +521,8 @@ mod tests {
         assert!(st.speed <= spec.max_speed * 0.85);
     }
 
+    }
+
     #[test]
     fn ocean_wave_stays_within_physical_bounds() {
         for i in 0..20 {
