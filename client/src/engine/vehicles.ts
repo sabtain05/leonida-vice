@@ -558,6 +558,8 @@ export function buildSculptedCar(
   );
   plate.rotation.y = Math.PI;
   plate.position.set(0, 0.58, -2.77);
+  bodyGroup.add(plate);
+
   bodyGroup.add(grille);
 
   for (const hx of [-0.74, 0.74]) {
