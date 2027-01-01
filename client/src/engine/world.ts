@@ -23,6 +23,8 @@ export function getGroundHeight(x: number, z: number): number {
 }
 
 export function getGroundSlope(x: number, z: number, angle: number): { pitch: number; roll: number } {
+  const sinA = Math.sin(angle);
+  const cosA = Math.cos(angle);
 
 export interface BuildingBox {
   x: number;
