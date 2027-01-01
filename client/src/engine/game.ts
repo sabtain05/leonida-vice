@@ -770,6 +770,8 @@ export class LeonidaEngine {
       this.player.y = getGroundHeight(this.player.x, this.player.z);
       this.playerRig.root.visible = true;
       this.player.hp = Math.max(0, this.player.hp - 45);
+      this.banner = { title: 'VEHICLE WRECKED', sub: 'ENGINE EXPLODED', timer: 2.6 };
+      if (this.player.hp <= 0) {
   }
 
   private fire(): void {
