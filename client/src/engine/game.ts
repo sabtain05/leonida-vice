@@ -716,6 +716,8 @@ export class LeonidaEngine {
       const spd = 3 + Math.random() * 11 * intensity;
       this.spawnParticle(
         hitX,
+        hitY + 0.85,
+        hitZ,
   }
 
   private fire(): void {
