@@ -786,6 +786,8 @@ export class LeonidaEngine {
       const dx = other.x - car.x;
       const dz = other.z - car.z;
       const forward = dx * fx + dz * fz;
+      if (forward > 0.5 && forward < lookDist) {
+        const lateral = Math.abs(dx * fz - dz * fx);
   }
 
   private fire(): void {
