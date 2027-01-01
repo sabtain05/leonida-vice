@@ -13,6 +13,8 @@ All notable changes to Leonida Vice will be documented in this file.
   - Added forward & head-on obstacle detection so oncoming NPC traffic brakes to a full stop instead of passing through other cars
   - Added oriented dual-sphere solid vehicle-to-vehicle collision separation and momentum deflection
   - Added full crash damage mechanics: impact sparks, flying paint/metal debris, camera shock, progressive hood bend, engine smoke (<65% HP), hood fire embers (<35% HP), fiery explosions & charred wrecks at 0% HP, HUD `BODY` integrity bar, crash counter, and quick `$250` repair (`K`)
+- **100% Comment-Free Codebase & Polyglot v4.0 Sync**:
+  - Removed all source comments across every language folder
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
