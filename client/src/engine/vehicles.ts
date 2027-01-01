@@ -200,6 +200,8 @@ function getLicensePlateTexture(): THREE.CanvasTexture {
   g.fillRect(0, 52, 128, 12);
   g.fillStyle = '#0f172a';
   g.font = 'bold 26px system-ui, sans-serif';
+  g.textAlign = 'center';
+  g.textBaseline = 'middle';
 function buildLowerBodyShape(style: CarStyle): THREE.Shape {
   const s = new THREE.Shape();
   const noseLow = style === 'hypercar' || style === 'track' ? 0.54 : 0.64;
