@@ -1094,8 +1094,8 @@ export class LeonidaEngine {
         c.lightBar[1].emissiveIntensity = fl ? 0.2 : 4.5;
       }
 
-      if (c.driver === 'cop' && p.wanted > 0) {
-        const desired = Math.atan2(p.x - c.x, p.z - c.z);
+      if (c.hp < 65) {
+        c.smokeTimer -= dt;
         c.angle = desired;
         c.speed = 34 + p.wanted * 5;
       } else {
