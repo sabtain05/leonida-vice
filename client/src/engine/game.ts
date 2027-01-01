@@ -291,7 +291,7 @@ export class LeonidaEngine {
       let px: number;
       let pz: number;
       if (isBeach) {
-        px = BEACH_X + 3 + (i % 5) * 6.5;
+        px = BEACH_X + 5 + (i % 5) * 7.5;
         pz = -240 + ((i * 39) % 480);
       } else if (i < 16) {
         px = BEACH_X - 4.2 + (i % 2 === 0 ? -1.4 : 1.4);
