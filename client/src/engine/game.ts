@@ -684,6 +684,8 @@ export class LeonidaEngine {
         this.banner = {
           title: 'HEAVY IMPACT',
           sub: `${car.spec.name} • ${Math.round(car.hp)}% INTEGRITY`,
+          timer: 1.5
+        };
   }
 
   private fire(): void {
