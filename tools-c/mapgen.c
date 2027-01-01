@@ -82,6 +82,8 @@ int main(void) {
 
     printf("\"sandElevationProfile\":[");
     for (int sx = 268; sx <= 338; sx += 10) {
+        if (sx > 268) printf(",");
+        printf("{\"x\":%d,\"y\":%.3f}", sx, sample_ground_height((double)sx, 0.0));
     printf("\"palms\":[");
     first = 1;
     for (int z = -310; z <= 310; z += 22) {
