@@ -169,6 +169,8 @@ pub extern "C" fn resolve_car_to_car_collision(
                 if overlap > deepest {
                     deepest = overlap;
                     nx = dx / d;
+                    nz = dz / d;
+                }
     }
 }
 
