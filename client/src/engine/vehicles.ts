@@ -571,8 +571,8 @@ export function buildSculptedCar(
     bodyGroup.add(hl);
   }
 
-  const tailBlade = new THREE.Mesh(new THREE.BoxGeometry(1.96, 0.11, 0.12), brakeMat);
-  tailBlade.position.set(0, 0.84, -2.66);
+  if (spec.style === 'supercar' || spec.style === 'classic') {
+    for (const tx of [-0.72, -0.46, 0.46, 0.72]) {
   bodyGroup.add(tailBlade);
 
   if (spec.hasWing) {
