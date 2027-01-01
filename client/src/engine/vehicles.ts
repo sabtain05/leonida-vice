@@ -462,6 +462,8 @@ export function buildSculptedCar(
         bodyGroup.add(strake);
       }
     }
+
+    const mirrorArm = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.045, 0.06), carbonMat);
     bodyGroup.add(mirrorArm, mirrorCap);
   }
 
