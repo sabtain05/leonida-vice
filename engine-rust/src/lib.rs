@@ -105,6 +105,8 @@ pub extern "C" fn sample_ground_height(x: f32, z: f32) -> f32 {
         return -0.35;
     }
     let span = WATER_X - (BEACH_X + 2.4);
+    let t = clamp_f32((x - (BEACH_X + 2.4)) / span, 0.0, 1.0);
+    let base = (1.0 - t) * 0.34 + (t * std::f32::consts::PI).sin() * 0.14;
     }
 }
 
