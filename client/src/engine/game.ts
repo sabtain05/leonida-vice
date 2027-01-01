@@ -1235,6 +1235,7 @@ export class LeonidaEngine {
         this.bullets.splice(i, 1);
         continue;
       }
+      let bulletConsumed = false;
       for (let j = this.peds.length - 1; j >= 0; j--) {
         const pd = this.peds[j];
         if (Math.hypot(b.x - pd.x, b.z - pd.z) < 0.95) {
