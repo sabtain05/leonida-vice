@@ -25,6 +25,8 @@ export default function App() {
     }
   }, [hud?.paused]);
 
+  const driving = Boolean(hud && hud.vehicleName !== 'ON FOOT');
+  const carHpColor = hud && hud.vehicleHpPct < 35 ? '#ef4444' : hud && hud.vehicleHpPct < 65 ? '#f59e0b' : '#4ade80';
   return (
     <div style={{ position: 'relative', width: '100vw', height: '100vh', overflow: 'hidden', fontFamily: "'Inter', system-ui, -apple-system, sans-serif", userSelect: 'none' }}>
       <canvas ref={canvasRef} style={{ width: '100%', height: '100%', display: 'block' }} />
