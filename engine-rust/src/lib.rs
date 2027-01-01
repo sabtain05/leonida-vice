@@ -157,6 +157,8 @@ pub extern "C" fn resolve_car_to_car_collision(
     for oa in offsets {
         let cax = ax + sa * oa;
         let caz = az + ca * oa;
+        for ob in offsets {
+            let cbx = bx + sb * ob;
     }
 }
 
