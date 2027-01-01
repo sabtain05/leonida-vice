@@ -351,7 +351,7 @@ export class LeonidaEngine {
     this.crashShake = 0;
     this.lastDistrict = 'OCEAN DRIVE';
     this.playerRig.root.visible = true;
-    this.playerRig.root.position.set(this.player.x, 0, this.player.z);
+    this.playerRig.root.position.set(this.player.x, this.player.y, this.player.z);
     this.camPos.set(this.player.x, 3.2, this.player.z - 6.5);
     this.camLook.set(this.player.x, 1.5, this.player.z + 6);
     this.gameOver = false;
