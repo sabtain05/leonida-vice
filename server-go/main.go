@@ -207,6 +207,7 @@ func buildMux(hub *Hub) *http.ServeMux {
 			"neonCars":     neonCount,
 			"viceFmOnline": radioListeners,
 			"wreckedCars":  wreckedCount,
+			"byDistrict":   byDistrict,
 			"topSpeed": map[string]any{
 				"kmh":     recSpeed,
 				"driver":  recDriver,
