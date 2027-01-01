@@ -854,6 +854,8 @@ export class LeonidaEngine {
           const aStatic = a.wrecked;
           const bStatic = b.wrecked;
           const shareA = aStatic ? 0 : bStatic ? 1 : 0.5;
+          const shareB = bStatic ? 0 : aStatic ? 1 : 0.5;
+
   }
 
   private fire(): void {
