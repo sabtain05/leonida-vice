@@ -1016,7 +1016,7 @@ export class LeonidaEngine {
       c.bodyGroup.rotation.z += (rollTarget - c.bodyGroup.rotation.z) * Math.min(1, 9 * dt);
       c.bodyGroup.rotation.x += (pitchTarget - c.bodyGroup.rotation.x) * Math.min(1, 9 * dt);
 
-      c.mesh.position.set(c.x, 0, c.z);
+      c.mesh.position.set(c.x, c.y, c.z);
       c.mesh.rotation.y = c.angle;
       c.wheelSpins.forEach(w => {
         w.rotation.x += c.speed * dt * 1.15;
