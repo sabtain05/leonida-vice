@@ -794,6 +794,8 @@ export class LeonidaEngine {
       }
     }
     if (!this.player.car) {
+      const dx = this.player.x - car.x;
+      const dz = this.player.z - car.z;
   }
 
   private fire(): void {
