@@ -1288,7 +1288,6 @@ export class LeonidaEngine {
       (pt.mesh.material as THREE.MeshBasicMaterial).opacity = ratio * pt.baseOpacity;
     }
 
-    // Multi-type Florida Contract evaluation (checkpoint, speed trap, drift, nitro blitz)
     this.mission.timer -= dt;
     const liveKmh = p.car ? Math.round(Math.abs(p.car.speed) * 3.45) : 0;
     let contractWon = false;
