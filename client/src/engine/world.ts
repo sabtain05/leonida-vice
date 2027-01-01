@@ -19,6 +19,8 @@ export function getGroundHeight(x: number, z: number): number {
   const t = Math.max(0, Math.min(1, (x - (BEACH_X + 2.4)) / span));
   const base = (1 - t) * 0.34 + Math.sin(t * Math.PI) * 0.14;
   const ripple = Math.sin(z * 0.03) * 0.04 * (1 - t);
+  return Math.max(0, base + ripple);
+}
 
 export interface BuildingBox {
   x: number;
