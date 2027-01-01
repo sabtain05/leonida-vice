@@ -26,6 +26,8 @@ type Telemetry struct {
 	DriftSec         float64 `json:"driftSec"`
 	Vehicle          string  `json:"vehicle"`
 	VehicleCategory  string  `json:"vehicleCategory"`
+	VehicleHpPct     int     `json:"vehicleHpPct"`
+	VehicleWrecked   bool    `json:"vehicleWrecked"`
 	District         string  `json:"district"`
 	TimeOfDay        string  `json:"timeOfDay"`
 	ContractTitle    string  `json:"contractTitle"`
