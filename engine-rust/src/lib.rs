@@ -451,6 +451,8 @@ mod tests {
             nitro_active: 0,
             drift_accum: 0.0,
             on_sand: 0,
+            hp: 100.0,
+            wrecked: 0,
             exhaust_pop: 0,
         }
     }
