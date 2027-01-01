@@ -111,6 +111,8 @@ pub extern "C" fn sample_ground_height(x: f32, z: f32) -> f32 {
     (base + ripple).max(0.0)
 }
 
+#[no_mangle]
+pub extern "C" fn has_forward_traffic_obstacle(
     }
 }
 
