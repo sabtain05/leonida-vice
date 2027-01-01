@@ -1431,6 +1431,7 @@ export class LeonidaEngine {
 
     for (const c of this.cars) {
       if (c === p.car) continue;
+      mc.fillStyle = c.wrecked ? '#ef4444' : '#38bdf8';
       mc.fillRect((c.x - p.x) * sc - 1.5, (c.z - p.z) * sc - 1.5, 3, 3);
     }
 
