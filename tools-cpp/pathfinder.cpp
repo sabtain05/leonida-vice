@@ -68,6 +68,8 @@ static double road_segment_cost(
     if (has_red_signal(col, row, sim_sec)) {
         cost += nitro_mode ? 0.15 : 0.45;
     }
+    if (avoid_wrecks && has_wreck_obstruction(col, row)) {
+        cost += 3.5;
     return cost;
 }
 
