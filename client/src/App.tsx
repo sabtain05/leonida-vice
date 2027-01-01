@@ -124,6 +124,8 @@ export default function App() {
               </div>
               {driving && (
                 <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 6 }}>
+                  <span style={{ fontSize: 9, fontWeight: 900, color: carHpColor, letterSpacing: '0.08em' }}>BODY</span>
+                  <div style={{ flex: 1, height: 4, background: 'rgba(255,255,255,0.1)', borderRadius: 99, overflow: 'hidden' }}>
               <div style={{ fontSize: 12, color: '#f8fafc', fontWeight: 800 }}>{hud.vehicleName}</div>
               <div style={{ fontSize: 10, color: '#f472b6', fontWeight: 700, letterSpacing: '0.07em' }}>{hud.vehicleCategory}</div>
             </div>
