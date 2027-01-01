@@ -494,7 +494,7 @@ mod tests {
 
     #[test]
     fn nitrous_boost_surpasses_base_top_speed_and_recharges_on_drift() {
-        let spec = chiron_spec();
+        let spec = thrax_spec();
         let mut st = base_state(258.0);
         for _ in 0..60 {
             st = step_hypercar_physics(st, spec, 1.0, 0.0, 0, 1, 0.05);
