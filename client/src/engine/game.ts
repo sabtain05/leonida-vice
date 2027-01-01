@@ -714,6 +714,8 @@ export class LeonidaEngine {
     for (let i = 0; i < shardCount; i++) {
       const a = Math.random() * Math.PI * 2;
       const spd = 3 + Math.random() * 11 * intensity;
+      this.spawnParticle(
+        hitX,
   }
 
   private fire(): void {
