@@ -1138,8 +1138,8 @@ export class LeonidaEngine {
         c.speed = Math.max(0, c.speed - 48 * dt);
         c.brakeMat.emissiveIntensity = 4.2;
       } else {
-        const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
-        c.speed = distPlayer < 9.5 ? 0 : 18;
+        c.speed += (18 - c.speed) * Math.min(1, 2.8 * dt);
+        c.brakeMat.emissiveIntensity = 1.4;
         c.brakeMat.emissiveIntensity = c.speed === 0 ? 3.8 : 1.4;
       }
 
