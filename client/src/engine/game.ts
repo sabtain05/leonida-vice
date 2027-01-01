@@ -409,7 +409,7 @@ export class LeonidaEngine {
     const showBeams = preset.isNight || preset.elevation < 12;
     const showGlow = this.underglowOn && (preset.isNight || preset.elevation < 16);
     for (const c of this.cars) {
-      c.underglowMesh.visible = showGlow;
+      c.underglowMesh.visible = showGlow && !c.wrecked;
       (c.underglowMesh.material as THREE.MeshBasicMaterial).opacity = preset.isNight ? 0.72 : 0.36;
       c.headlightCone.visible = showBeams;
     }
