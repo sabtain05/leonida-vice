@@ -131,6 +131,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
             return 1;
         }
     }
+    0
+}
     }
 }
 
