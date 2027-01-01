@@ -449,6 +449,8 @@ export class LeonidaEngine {
 
   public repairVehicle(): void {
     const p = this.player;
+    if (!p.car) return;
+    if (p.car.hp >= p.car.maxHp && !p.car.wrecked) return;
   public summonHypercar(): void {
     const p = this.player;
     const idx = Math.floor(Math.random() * 6);
