@@ -810,6 +810,8 @@ export class LeonidaEngine {
     const minDist = sphereRad * 2;
     const offsets = [1.4, -1.4];
 
+    for (let i = 0; i < n; i++) {
+      const a = this.cars[i];
   }
 
   private fire(): void {
