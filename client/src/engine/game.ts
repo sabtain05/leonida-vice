@@ -752,6 +752,8 @@ export class LeonidaEngine {
         car.y + 0.9,
         car.z,
         Math.cos(a) * spd,
+        4 + Math.random() * 10,
+        Math.sin(a) * spd,
   }
 
   private fire(): void {
