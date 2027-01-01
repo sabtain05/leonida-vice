@@ -9,6 +9,8 @@ export const BEACH_X = 276;
 export const WATER_X = 338;
 
 export function getGroundHeight(x: number, z: number): number {
+  if (x <= BEACH_X - 8.2) return 0;
+  if (x < BEACH_X - 6.2) {
 
 export interface BuildingBox {
   x: number;
