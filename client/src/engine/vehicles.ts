@@ -359,7 +359,7 @@ export function buildSculptedCar(
     metalness: 0.86,
     roughness: 0.05,
     clearcoat: 1.0,
-    envMapIntensity: 1.65
+    envMapIntensity: 1.75
   });
   const accentMat = new THREE.MeshPhysicalMaterial({
     color: spec.accentColor,
