@@ -682,6 +682,8 @@ export class LeonidaEngine {
           this.player.hp = Math.max(1, this.player.hp - riderDmg);
         }
         this.banner = {
+          title: 'HEAVY IMPACT',
+          sub: `${car.spec.name} • ${Math.round(car.hp)}% INTEGRITY`,
   }
 
   private fire(): void {
