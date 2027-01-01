@@ -50,7 +50,8 @@ static bool has_red_signal(int col, int row, int sim_sec) {
     return phase != idx;
 }
 
-static double road_segment_cost(int col, int row, bool nitro_mode, bool is_straight, int sim_sec) {
+static bool has_wreck_obstruction(int col, int row) {
+    return (col == 4 && row == 4) || (col == 6 && row == 3);
     int wx = world_x(col);
     double cost = 1.0;
     if (wx >= 252) cost = 1.25;
