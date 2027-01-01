@@ -123,6 +123,8 @@ pub extern "C" fn has_forward_traffic_obstacle(
     let fx = a_heading.sin();
     let fz = a_heading.cos();
     let dx = bx - ax;
+    let dz = bz - az;
+    let forward = dx * fx + dz * fz;
     }
 }
 
