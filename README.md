@@ -24,7 +24,7 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `V` | Summon a random GTA V/VI Exotic |
 | `C` | Cycle Camera (Chase / Wide / Hood) |
 | `T` | Cycle Time of Day (Golden Hour / Noon / Night / Dawn) |
-| `Right-Drag` | Orbit camera around character or hypercar |
+| `Right-Drag` | Orbit camera around character or vehicle |
 | `1` – `4` + `Left-Click` | Switch & fire weapons |
 | `P` / `Esc` | Pause menu |
 
