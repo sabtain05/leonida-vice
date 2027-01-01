@@ -60,6 +60,8 @@ pub struct HypercarState {
     pub nitro_active: u8,
     pub drift_accum: f32,
     pub on_sand: u8,
+    pub hp: f32,
+    pub wrecked: u8,
     pub exhaust_pop: u8,
 }
 
