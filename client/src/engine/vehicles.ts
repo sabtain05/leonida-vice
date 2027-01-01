@@ -702,4 +702,6 @@ export function buildSculptedCar(
     hoodPivot,
     paintMat,
     wheelSpins,
+    frontSteerPivots,
+    brakeMat,
 }
