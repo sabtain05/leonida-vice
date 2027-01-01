@@ -798,6 +798,8 @@ export class LeonidaEngine {
       const dz = this.player.z - car.z;
       const forward = dx * fx + dz * fz;
       if (forward > 0.5 && forward < 9.0 && Math.abs(dx * fz - dz * fx) < 2.2) {
+        return true;
+      }
   }
 
   private fire(): void {
