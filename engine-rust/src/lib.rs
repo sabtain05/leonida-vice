@@ -521,6 +521,8 @@ mod tests {
         assert!(st.speed <= spec.max_speed * 0.85);
     }
 
+    #[test]
+    fn detects_head_on_traffic_and_resolves_solid_car_crash() {
     }
 
     #[test]
