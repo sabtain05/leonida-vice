@@ -704,6 +704,8 @@ export class LeonidaEngine {
         Math.sin(a) * spd,
         i % 2 === 0 ? 0xffb800 : 0xff5a00,
         0.35 + Math.random() * 0.25,
+        0.4,
+        'flame',
   }
 
   private fire(): void {
