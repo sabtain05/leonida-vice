@@ -599,7 +599,7 @@ export function buildSculptedCar(
 
     for (const ex of [-1.15, 1.15]) {
       const endplate = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.28, 0.52), accentMat);
-      endplate.position.set(ex, 1.3, -2.44);
+      endplate.position.set(ex, 1.32, -2.46);
       bodyGroup.add(endplate);
     }
   }
