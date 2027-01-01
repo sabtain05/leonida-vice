@@ -1116,6 +1116,8 @@ export class LeonidaEngine {
         continue;
       }
 
+      if (!c.driver) {
+        c.speed *= Math.pow(0.08, dt);
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
