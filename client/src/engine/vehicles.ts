@@ -235,8 +235,8 @@ function buildLowerBodyShape(style: CarStyle): THREE.Shape {
 
   const noseLow = style === 'hypercar' || style === 'track' ? 0.5 : 0.6;
   const deckY = style === 'convertible' ? 0.92 : 0.95;
-  s.quadraticCurveTo(2.74, 0.38, 2.64, noseLow);
-  s.quadraticCurveTo(2.1, 0.84, 1.15, deckY);
+
+  s.moveTo(-2.6, 0.3);
   s.lineTo(-1.85, deckY + 0.04);
   s.quadraticCurveTo(-2.48, deckY + 0.02, -2.62, 0.82);
   s.lineTo(-2.62, 0.44);
