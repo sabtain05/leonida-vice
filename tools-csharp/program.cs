@@ -162,7 +162,7 @@ async Task ShowPursuitsAsync()
         }
         foreach (var p in data.Pursuits)
         {
-            Console.WriteLine($"  [ALERT {p.Wanted}★] {p.Player} in {p.Vehicle} ({p.SpeedKmh} KM/H) @ {p.District}");
+            Console.WriteLine($"  [ALERT {p.Wanted}★] {p.Player} in {p.Vehicle} ({p.SpeedKmh} KM/H, HP {p.VehicleHpPct}%) @ {p.District}");
         }
     }
     catch (Exception ex)
