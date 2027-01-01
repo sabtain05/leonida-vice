@@ -424,7 +424,7 @@ pub extern "C" fn sample_ocean_wave(world_x: f32, world_z: f32, time: f32) -> f3
 mod tests {
     use super::*;
 
-    fn chiron_spec() -> HypercarSpec {
+    fn thrax_spec() -> HypercarSpec {
         HypercarSpec {
             max_speed: 108.0,
             accel: 64.0,
