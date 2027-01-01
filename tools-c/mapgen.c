@@ -86,6 +86,7 @@ int main(void) {
         printf("{\"x\":%d,\"y\":%.3f}", sx, sample_ground_height((double)sx, 0.0));
     }
     printf("],");
+
     printf("\"palms\":[");
     first = 1;
     for (int z = -310; z <= 310; z += 22) {
