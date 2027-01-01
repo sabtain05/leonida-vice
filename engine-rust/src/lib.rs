@@ -113,6 +113,8 @@ pub extern "C" fn sample_ground_height(x: f32, z: f32) -> f32 {
 
 #[no_mangle]
 pub extern "C" fn has_forward_traffic_obstacle(
+    ax: f32,
+    az: f32,
     }
 }
 
