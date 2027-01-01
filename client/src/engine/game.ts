@@ -872,6 +872,8 @@ export class LeonidaEngine {
             const hitY = getGroundHeight(hitX, hitZ);
 
             if (impactSpeed > 11) {
+              this.applyCarCrash(a, impactSpeed, hitX, hitY, hitZ);
+              this.applyCarCrash(b, impactSpeed, hitX, hitY, hitZ);
   }
 
   private fire(): void {
