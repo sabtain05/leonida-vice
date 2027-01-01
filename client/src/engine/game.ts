@@ -698,6 +698,8 @@ export class LeonidaEngine {
       this.spawnParticle(
         hitX,
         hitY + 0.65,
+        hitZ,
+        Math.cos(a) * spd,
   }
 
   private fire(): void {
