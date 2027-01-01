@@ -1004,6 +1004,8 @@ export class LeonidaEngine {
         if (impactSpeed > 14) {
           const bx = c.x + Math.sin(c.angle) * 2.2;
           const bz = c.z + Math.cos(c.angle) * 2.2;
+          this.applyCarCrash(c, impactSpeed, bx, c.y, bz);
+        }
       }
 
       const rollTarget = -turn * Math.min(1, Math.abs(c.speed) / 48) * (drift ? 0.085 : 0.048);
