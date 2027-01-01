@@ -662,6 +662,8 @@ export class LeonidaEngine {
   }
 
   private applyCarCrash(car: CarRig, impactSpeed: number, hitX: number, hitY: number, hitZ: number): void {
+    if (impactSpeed < 11) return;
+    const intensity = Math.min(1, impactSpeed / 72);
   }
 
   private fire(): void {
