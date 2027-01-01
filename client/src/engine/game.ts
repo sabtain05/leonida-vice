@@ -812,6 +812,8 @@ export class LeonidaEngine {
 
     for (let i = 0; i < n; i++) {
       const a = this.cars[i];
+      const sinA = Math.sin(a.angle);
+      const cosA = Math.cos(a.angle);
   }
 
   private fire(): void {
