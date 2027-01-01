@@ -5,6 +5,8 @@ All notable changes to Leonida Vice will be documented in this file.
 ## [01-01-2027] — GTA V & VI Exotic Fleet, Exact Beach Elevation, Traffic Braking & Crash System (v4.0)
 
 ### Added
+- **10 GTA V & VI-Inspired Sculpted Vehicles (`client/src/engine/vehicles.ts`)**:
+  - Expanded fleet with multi-part sculpted bodywork, dark recessed wheel arches, articulated damageable hoods, cabin interiors (seats, roll hoops, steering wheel), twin-plenum rear engine bays, LED light signatures, and `"VICE 6"` license plates: **Truffade Thrax**, **Pegassi Zentorno**, **Grotti Turismo Omaggio**, **Overflod Entity MT**, **Progen Emerus**, **Pfister Comet S2 Cabrio**, **Invetero Coquette D10**, **Bravado Gauntlet Hellfire**, **Declasse Cheetah Classic**, and **VCPD Vice Interceptor**
 
 ## [31-12-2026] — Nitrous, Neon Vice Night, Vice FM & Polyglot v3.0
 
