@@ -42,6 +42,8 @@ export default function App() {
                 {hud.topSpeedKmh > 0 && (
                   <div style={{ ...pillStyle, color: '#f472b6' }}>TOP {hud.topSpeedKmh} KM/H</div>
                 )}
+                {hud.crashCount > 0 && (
+                )}
               </div>
               <div style={{ background: 'rgba(10, 14, 24, 0.78)', backdropFilter: 'blur(10px)', borderLeft: '3px solid #f59e0b', borderRadius: 10, padding: '10px 14px', maxWidth: 295, boxShadow: '0 8px 24px rgba(0,0,0,0.35)' }}>
                 <div style={{ fontSize: 10, color: '#fbbf24', fontWeight: 800, letterSpacing: '0.08em' }}>{hud.missionTag}</div>
