@@ -43,8 +43,8 @@ type Telemetry struct {
 type Hub struct {
 	mu               sync.RWMutex
 	players          map[string]Telemetry
-	topSpeedKmh   int
-	topDriver     string
+	topSpeedKmh      int
+	topDriver        string
 	topVehicle    string
 	bestDriftSec  float64
 	bestDriftUser string
