@@ -102,6 +102,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     profile: 'v8'
   },
   {
+    id: 'coquette',
+    name: 'Invetero Coquette D10',
     color: 0xfacc15,
     accentColor: 0x111827,
     caliperColor: 0xef4444,
