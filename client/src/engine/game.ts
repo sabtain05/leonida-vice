@@ -647,6 +647,7 @@ export class LeonidaEngine {
     gravity = 0
   ): void {
     if (this.particles.length > 140) return;
+    const baseOpacity = kind === 'flame' ? 0.94 : kind === 'debris' ? 0.95 : 0.48;
     const mat = new THREE.MeshBasicMaterial({
       color,
       transparent: true,
