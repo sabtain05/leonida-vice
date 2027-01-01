@@ -121,8 +121,8 @@ async Task ShowFleetAsync()
         }
         foreach (var d in fleet.Drivers)
         {
-            var flags = $"{(d.NitroActive ? "NITRO " : "")}{(d.UnderglowOn ? "NEON " : "")}{(d.RadioOn ? "FM" : "")}".Trim();
-            Console.WriteLine($"  • {d.Player,-14} {d.SpeedKmh,3} KM/H | N2O {d.NitroPct,3}% | {d.Vehicle,-22} | {d.District} | {flags}");
+            var flags = $"{(d.VehicleWrecked ? "WRECKED " : "")}{(d.NitroActive ? "NITRO " : "")}{(d.UnderglowOn ? "NEON " : "")}{(d.RadioOn ? "FM" : "")}".Trim();
+            Console.WriteLine($"  • {d.Player,-14} {d.SpeedKmh,3} KM/H | HP {d.VehicleHpPct,3}% | N2O {d.NitroPct,3}% | {d.Vehicle,-24} | {d.District} | {flags}");
         }
     }
     catch (Exception ex)
