@@ -726,6 +726,8 @@ export class LeonidaEngine {
         0.1,
         'debris',
         20
+      );
+    }
   }
 
   private fire(): void {
