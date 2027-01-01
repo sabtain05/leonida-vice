@@ -257,8 +257,8 @@ export class LeonidaEngine {
     };
 
     spawnCar(0, 258, 12, 0, null);
-    spawnCar(1, 258, 23, 0, null);
-    spawnCar(2, 258, 34, 0, null);
+    spawnCar(1, 258, 24, 0, null);
+    spawnCar(2, 258, 36, 0, null);
     spawnCar(3, 258, -10, 0, null);
     spawnCar(4, 258, -22, 0, null);
     spawnCar(5, 246, 18, Math.PI, null);
