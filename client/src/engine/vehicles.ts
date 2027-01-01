@@ -466,6 +466,7 @@ export function buildSculptedCar(
     const mirrorArm = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.045, 0.06), carbonMat);
     mirrorArm.position.set(fx * 1.06, 0.99, 0.66);
     const mirrorCap = new THREE.Mesh(new THREE.BoxGeometry(0.23, 0.1, 0.16), paintMat);
+    mirrorCap.position.set(fx * 1.19, 1.03, 0.63);
     bodyGroup.add(mirrorArm, mirrorCap);
   }
 
