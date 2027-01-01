@@ -1136,6 +1136,7 @@ export class LeonidaEngine {
         c.speed += (34 + p.wanted * 5 - c.speed) * Math.min(1, 3.5 * dt);
       } else if (blocked) {
         c.speed = Math.max(0, c.speed - 48 * dt);
+        c.brakeMat.emissiveIntensity = 4.2;
       } else {
         const distPlayer = Math.hypot(c.x - p.x, c.z - p.z);
         c.speed = distPlayer < 9.5 ? 0 : 18;
