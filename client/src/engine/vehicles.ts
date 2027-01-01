@@ -92,8 +92,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
   {
     id: 'comets2',
     name: 'Pfister Comet S2 Cabrio',
-    category: 'SUPERCAR • FLAT-6',
-    style: 'track',
+    category: 'SPORTS • FLAT-6',
+    style: 'convertible',
     color: 0xfacc15,
     accentColor: 0x111827,
     caliperColor: 0xef4444,
