@@ -117,6 +117,8 @@ func (h *Hub) record(t Telemetry) Telemetry {
 		h.nitroActivations++
 	}
 	if existed {
+		if t.Crashes > prev.Crashes {
+			h.totalCrashes += t.Crashes - prev.Crashes
 	}
 	h.mu.Unlock()
 	return t
