@@ -70,6 +70,7 @@ static double road_segment_cost(
     }
     if (avoid_wrecks && has_wreck_obstruction(col, row)) {
         cost += 3.5;
+    }
     return cost;
 }
 
