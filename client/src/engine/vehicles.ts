@@ -371,7 +371,7 @@ export function buildSculptedCar(
   const drlMat = new THREE.MeshStandardMaterial({
     color: 0xf8fafc,
     emissive: new THREE.Color(0xeef6ff),
-    emissiveIntensity: 2.0,
+    emissiveIntensity: 2.2,
     roughness: 0.1
   });
   const brakeMat = new THREE.MeshStandardMaterial({
