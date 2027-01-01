@@ -1220,7 +1220,7 @@ export class LeonidaEngine {
         pd.stride += dt * (6.2 + pedRatio * 3.4);
       }
       animateHumanRig(pd.rig, pd.stride, pedRatio, this.worldTime, false);
-      pd.rig.root.position.set(pd.x, 0, pd.z);
+      pd.rig.root.position.set(pd.x, getGroundHeight(pd.x, pd.z), pd.z);
       pd.rig.root.rotation.y = pd.angle;
     }
 
