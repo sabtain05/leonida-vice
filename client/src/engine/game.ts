@@ -876,6 +876,8 @@ export class LeonidaEngine {
               this.applyCarCrash(b, impactSpeed, hitX, hitY, hitZ);
             }
 
+            const aAlign = sinA * bestNx + cosA * bestNz;
+            const bAlign = -(sinB * bestNx + cosB * bestNz);
   }
 
   private fire(): void {
