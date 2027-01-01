@@ -784,6 +784,8 @@ export class LeonidaEngine {
     for (const other of this.cars) {
       if (other === car) continue;
       const dx = other.x - car.x;
+      const dz = other.z - car.z;
+      const forward = dx * fx + dz * fz;
   }
 
   private fire(): void {
