@@ -80,6 +80,8 @@ int main(void) {
     }
     printf("],");
 
+    printf("\"sandElevationProfile\":[");
+    for (int sx = 268; sx <= 338; sx += 10) {
     printf("\"palms\":[");
     first = 1;
     for (int z = -310; z <= 310; z += 22) {
