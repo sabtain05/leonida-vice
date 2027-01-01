@@ -807,7 +807,6 @@ export function buildFloridaWorld(scene: THREE.Scene, mats: MaterialLibrary): Fl
     }
   }
 
-  // Circling coastal seagulls above Vice Beach & the Atlantic Ocean
   interface SeagullEnt {
     group: THREE.Group;
     leftWing: THREE.Mesh;
