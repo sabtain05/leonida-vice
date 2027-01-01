@@ -28,8 +28,8 @@ Live Demo: [leonida-vice.vercel.app](https://leonida-vice.vercel.app/)
 | `1` – `4` + `Left-Click` | Switch & fire weapons |
 | `P` / `Esc` | Pause menu |
 
-## Polyglot Architecture (v3.0)
-- `client/` — Three.js + React + TypeScript realistic 3D Florida engine, PBR textures, custom ocean shader, Nitrous, Neon Underglow & Vice FM Web Audio synth
+## Polyglot Architecture (v4.0)
+- `client/` — Three.js + React + TypeScript 3D Florida engine, 10 GTA V/VI vehicles, exact beach terrain alignment, solid car collisions, crash explosions & Web Audio synth
 - `engine-rust/` — Rust (`leonida_physics` v0.3.0) 3D building collision, 6-speed hypercar aerodynamic/Nitrous/sand-drag physics & ocean wave sampler
 - `server-go/` — Go (v3.0) real-time 3D telemetry hub, Nitro/Neon/Vice FM fleet analytics (`/api/fleet`), live records (`/api/records`) & VCPD pursuit dispatch (`/api/pursuits`)
 - `api-node/` — Node.js + Express.js REST API (`/api/hypercars`, `/api/districts`, `/api/contracts`, `/api/leaderboard`, `/api/stats`, `/api/score`)
