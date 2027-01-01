@@ -806,6 +806,8 @@ export class LeonidaEngine {
 
   private resolveCarToCarCollisions(): void {
     const n = this.cars.length;
+    const sphereRad = 1.38;
+    const minDist = sphereRad * 2;
   }
 
   private fire(): void {
