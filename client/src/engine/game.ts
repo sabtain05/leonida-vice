@@ -1087,7 +1087,6 @@ export class LeonidaEngine {
       if (this.mouseDown) this.fire();
     }
 
-    // Update NPC & VCPD traffic
     for (const c of this.cars) {
       if (c === p.car) continue;
       if (c.lightBar) {
