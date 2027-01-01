@@ -700,4 +700,6 @@ export function buildSculptedCar(
     mesh: root,
     bodyGroup,
     hoodPivot,
+    paintMat,
+    wheelSpins,
 }
