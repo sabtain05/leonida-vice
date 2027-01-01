@@ -1360,7 +1360,7 @@ export class LeonidaEngine {
 
     const sunDir = this.world.oceanUniforms.uSunDir.value;
     this.sunLight.position.set(p.x + sunDir.x * 160, Math.max(38, sunDir.y * 160), p.z + sunDir.z * 160);
-    this.sunLight.target.position.set(p.x, 0, p.z);
+    this.sunLight.target.position.set(p.x, p.y, p.z);
 
     this.audio.updateAmbient(dt, 0, Math.max(0, Math.min(1, (p.x - 180) / 105)), p.wanted > 0 ? 0.55 : 0, this.worldTime);
     this.audio.updateRadio(dt);
