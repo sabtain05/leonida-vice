@@ -710,6 +710,8 @@ export class LeonidaEngine {
       );
     }
 
+    const shardCount = Math.min(8, Math.max(2, Math.floor(impactSpeed / 12)));
+    for (let i = 0; i < shardCount; i++) {
   }
 
   private fire(): void {
