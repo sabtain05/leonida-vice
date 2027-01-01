@@ -658,7 +658,8 @@ export class LeonidaEngine {
     const m = new THREE.Mesh(geo, mat);
     m.position.set(x, y, z);
     this.scene.add(m);
-    this.particles.push({ mesh: m, vx, vy, vz, life, maxLife: life, grow });
+    this.particles.push({ mesh: m, vx, vy, vz, gravity, life, maxLife: life, grow, baseOpacity });
+  }
   }
 
   private fire(): void {
