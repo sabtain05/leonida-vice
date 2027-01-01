@@ -666,6 +666,8 @@ export class LeonidaEngine {
     const intensity = Math.min(1, impactSpeed / 72);
     const dmg = Math.round(impactSpeed * 0.52);
     car.hp = Math.max(0, car.hp - dmg);
+
+    const dmgRatio = 1 - car.hp / car.maxHp;
   }
 
   private fire(): void {
