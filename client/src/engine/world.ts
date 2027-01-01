@@ -13,6 +13,8 @@ export function getGroundHeight(x: number, z: number): number {
   if (x < BEACH_X - 6.2) {
     return ((x - (BEACH_X - 8.2)) / 2.0) * 0.32;
   }
+  if (x <= BEACH_X + 2.4) return 0.32;
+  if (x >= WATER_X + 6) return -0.35;
 
 export interface BuildingBox {
   x: number;
