@@ -16,6 +16,8 @@ const HYPERCARS = [
   { id: 'comets2', name: 'Pfister Comet S2 Cabrio', category: 'SPORTS • FLAT-6', topSpeedKmh: 324, nitroTopKmh: 415, accel: 56, style: 'convertible', color: '#2dd4bf', neonColor: '#ef4444' },
   { id: 'coquette', name: 'Invetero Coquette D10', category: 'SUPERCAR • V8', topSpeedKmh: 342, nitroTopKmh: 437, accel: 58, style: 'supercar', color: '#facc15', neonColor: '#ef4444' },
   { id: 'hellfire', name: 'Bravado Gauntlet Hellfire', category: 'MUSCLE • SUPERCHARGED', topSpeedKmh: 331, nitroTopKmh: 424, accel: 61, style: 'muscle', color: '#7c3aed', neonColor: '#f43f5e' },
+  { id: 'cheetah', name: 'Declasse Cheetah Classic', category: 'CLASSIC • FLAT-12', topSpeedKmh: 328, nitroTopKmh: 420, accel: 55, style: 'classic', color: '#f4f6f9', neonColor: '#ff3b9a' },
+  { id: 'vcpd', name: 'VCPD Vice Interceptor', category: 'PURSUIT • INTERCEPTOR', topSpeedKmh: 362, nitroTopKmh: 463, accel: 63, style: 'police', color: '#0f172a', neonColor: '#38bdf8' }
 ];
 
 const FLORIDA_DISTRICTS = [
