@@ -183,6 +183,7 @@ func buildMux(hub *Hub) *http.ServeMux {
 		byDistrict := make(map[string]int)
 		neonCount := 0
 		radioListeners := 0
+		wreckedCount := 0
 		for _, p := range active {
 			byDistrict[p.District]++
 			if p.UnderglowOn {
