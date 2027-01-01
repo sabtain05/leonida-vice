@@ -744,6 +744,8 @@ export class LeonidaEngine {
     car.headlightCone.visible = false;
     this.audio.playExplosion();
 
+    for (let i = 0; i < 24; i++) {
+      const a = Math.random() * Math.PI * 2;
   }
 
   private fire(): void {
