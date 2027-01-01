@@ -1088,8 +1088,7 @@ export class LeonidaEngine {
     }
 
     for (const c of this.cars) {
-      if (c === p.car) continue;
-      if (c.lightBar) {
+      if (c.lightBar && !c.wrecked) {
         const fl = Math.sin(this.worldTime * 16) > 0;
         c.lightBar[0].emissiveIntensity = fl ? 4.5 : 0.2;
         c.lightBar[1].emissiveIntensity = fl ? 0.2 : 4.5;
