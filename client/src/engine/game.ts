@@ -137,7 +137,8 @@ export class LeonidaEngine {
   private bulletGeo = new THREE.SphereGeometry(0.11, 8, 8);
   private bulletMat = new THREE.MeshBasicMaterial({ color: 0xffe484 });
   private smokeGeo = new THREE.SphereGeometry(0.28, 7, 7);
-  private flameGeo = new THREE.SphereGeometry(0.16, 6, 6);
+  private flameGeo = new THREE.SphereGeometry(0.18, 6, 6);
+  private debrisGeo = new THREE.BoxGeometry(0.22, 0.08, 0.28);
 
   constructor(canvas: HTMLCanvasElement, onHud: (hud: HudSnapshot) => void) {
     this.containerCanvas = canvas;
