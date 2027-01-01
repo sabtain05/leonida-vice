@@ -171,6 +171,8 @@ pub extern "C" fn resolve_car_to_car_collision(
                     nx = dx / d;
                     nz = dz / d;
                 }
+            }
+        }
     }
 }
 
