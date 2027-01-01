@@ -74,7 +74,8 @@ static double road_segment_cost(
     return cost;
 }
 
-static std::vector<GridPos> find_vcpd_pursuit_route(GridPos start, GridPos goal, bool nitro_mode, int sim_sec) {
+static std::vector<GridPos> find_vcpd_pursuit_route(
+    GridPos start, GridPos goal, bool nitro_mode, bool avoid_wrecks, int sim_sec
     auto heuristic = [&](int c, int r) {
         double scale = nitro_mode ? 0.78 : 1.0;
         return static_cast<double>(std::abs(c - goal.col) + std::abs(r - goal.row)) * scale;
