@@ -344,8 +344,8 @@ export function buildSculptedCar(
     metalness: spec.style === 'police' ? 0.5 : 0.8,
     roughness: 0.19,
     clearcoat: 1.0,
-    clearcoatRoughness: 0.07,
-    envMapIntensity: 1.25
+    clearcoatRoughness: 0.06,
+    envMapIntensity: 1.3
   });
   const carbonMat = new THREE.MeshStandardMaterial({
     map: mats.carbonMap,
