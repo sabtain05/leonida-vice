@@ -14,8 +14,8 @@ const HYPERCARS = [
   { id: 'entitymt', name: 'Overflod Entity MT', category: 'MEGACAR • V8 TT', topSpeedKmh: 386, nitroTopKmh: 494, accel: 66, style: 'hypercar', color: '#dbe3ee', neonColor: '#f59e0b' },
   { id: 'emerus', name: 'Progen Emerus', category: 'HYPERCAR • TRACK', topSpeedKmh: 362, nitroTopKmh: 463, accel: 62, style: 'track', color: '#f97316', neonColor: '#22d3ee' },
   { id: 'comets2', name: 'Pfister Comet S2 Cabrio', category: 'SPORTS • FLAT-6', topSpeedKmh: 324, nitroTopKmh: 415, accel: 56, style: 'convertible', color: '#2dd4bf', neonColor: '#ef4444' },
-  { id: 'portofino', name: 'Enus Vice Spyder', category: 'LUXURY • DROP-TOP', topSpeedKmh: 304, nitroTopKmh: 389, accel: 50, style: 'convertible', color: '#ec4899', neonColor: '#ef4444' },
-  { id: 'vcpd', name: 'VCPD Vice Interceptor', category: 'PURSUIT • HYPER', topSpeedKmh: 352, nitroTopKmh: 450, accel: 62, style: 'police', color: '#0f172a', neonColor: '#38bdf8' }
+  { id: 'coquette', name: 'Invetero Coquette D10', category: 'SUPERCAR • V8', topSpeedKmh: 342, nitroTopKmh: 437, accel: 58, style: 'supercar', color: '#facc15', neonColor: '#ef4444' },
+  { id: 'hellfire', name: 'Bravado Gauntlet Hellfire', category: 'MUSCLE • SUPERCHARGED', topSpeedKmh: 331, nitroTopKmh: 424, accel: 61, style: 'muscle', color: '#7c3aed', neonColor: '#f43f5e' },
 ];
 
 const FLORIDA_DISTRICTS = [
