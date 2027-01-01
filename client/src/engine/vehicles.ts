@@ -424,6 +424,7 @@ export function buildSculptedCar(
     }
   }
 
+  const fenderGeo = new THREE.CapsuleGeometry(0.36, 0.74, 6, 10);
   fenderGeo.rotateX(Math.PI / 2);
   for (const fx of [-0.94, 0.94]) {
     const frontFender = new THREE.Mesh(fenderGeo, paintMat);
