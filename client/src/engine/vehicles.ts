@@ -257,6 +257,8 @@ function buildCanopyProfileShape(style: CarStyle): THREE.Shape {
     s.lineTo(-1.72, 0.96);
     s.closePath();
     return s;
+  }
+  const roofY = style === 'hypercar' ? 1.32 : style === 'track' ? 1.35 : style === 'classic' ? 1.28 : 1.4;
   s.closePath();
   return s;
 }
