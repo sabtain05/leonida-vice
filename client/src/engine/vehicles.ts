@@ -494,7 +494,7 @@ export function buildSculptedCar(
     steeringWheel.rotation.x = -0.4;
     const dash = new THREE.Mesh(new THREE.BoxGeometry(1.64, 0.22, 0.44), carbonMat);
     dash.position.set(0, 0.98, 0.52);
-    bodyGroup.add(dash);
+    bodyGroup.add(dash, steeringWheel);
   } else {
     const canopyShape = buildCanopyProfileShape(spec.style);
     const canopyGeo = new THREE.ExtrudeGeometry(canopyShape, {
