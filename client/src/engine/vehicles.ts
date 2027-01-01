@@ -64,6 +64,8 @@ export const HYPERCAR_SPECS: CarSpec[] = [
     profile: 'v10'
   },
   {
+    id: 'entitymt',
+    name: 'Overflod Entity MT',
     category: 'MEGACAR • V8 TT',
     style: 'hypercar',
     color: 0xd8e0eb,
