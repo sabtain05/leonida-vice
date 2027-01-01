@@ -49,6 +49,8 @@ type Hub struct {
 	bestDriftSec     float64
 	bestDriftUser    string
 	nitroActivations int
+	totalCrashes     int
+	totalWrecks      int
 }
 
 func newHub() *Hub {
