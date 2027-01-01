@@ -1152,6 +1152,7 @@ export class LeonidaEngine {
       const slope = getGroundSlope(c.x, c.z, c.angle);
       c.bodyGroup.rotation.x = slope.pitch;
       c.bodyGroup.rotation.z = slope.roll;
+      c.mesh.position.set(c.x, c.y, c.z);
       c.mesh.rotation.y = c.angle;
       c.wheelSpins.forEach(w => {
         w.rotation.x += c.speed * dt * 1.1;
