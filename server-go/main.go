@@ -45,8 +45,8 @@ type Hub struct {
 	players          map[string]Telemetry
 	topSpeedKmh      int
 	topDriver        string
-	topVehicle    string
-	bestDriftSec  float64
+	topVehicle       string
+	bestDriftSec     float64
 	bestDriftUser string
 	nitroActivations int
 }
