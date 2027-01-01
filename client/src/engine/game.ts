@@ -1159,7 +1159,8 @@ export class LeonidaEngine {
       });
     }
 
-    // Update Florida pedestrians
+    this.resolveCarToCarCollisions();
+
     for (const pd of this.peds) {
       if (pd.fleeTimer > 0) {
         pd.fleeTimer -= dt;
