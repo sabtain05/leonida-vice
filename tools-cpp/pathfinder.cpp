@@ -56,6 +56,7 @@ static bool has_wreck_obstruction(int col, int row) {
 
 static double road_segment_cost(
     int col, int row, bool nitro_mode, bool avoid_wrecks, bool is_straight, int sim_sec
+) {
     int wx = world_x(col);
     double cost = 1.0;
     if (wx >= 252) cost = 1.25;
