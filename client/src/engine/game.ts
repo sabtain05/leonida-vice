@@ -774,6 +774,8 @@ export class LeonidaEngine {
       if (this.player.hp <= 0) {
         this.gameOver = true;
         this.paused = true;
+      }
+    }
   }
 
   private fire(): void {
