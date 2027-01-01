@@ -1285,7 +1285,7 @@ export class LeonidaEngine {
       const ratio = pt.life / pt.maxLife;
       const s = 1 + (1 - ratio) * pt.grow;
       pt.mesh.scale.setScalar(s);
-      (pt.mesh.material as THREE.MeshBasicMaterial).opacity = ratio * 0.45;
+      (pt.mesh.material as THREE.MeshBasicMaterial).opacity = ratio * pt.baseOpacity;
     }
 
     // Multi-type Florida Contract evaluation (checkpoint, speed trap, drift, nitro blitz)
